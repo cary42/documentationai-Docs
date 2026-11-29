@@ -20,14 +20,14 @@ Logins lists sign-ins to your account, newest first. Use it to check whether som
 ### Date range
 
 <ParamField body="Date range" param-type="date range" required="false" deprecated="false">
-  When the URL has no dates, the page opens on the last 30 days (matching what the picker already shows). Pick another range with the date picker at the top of the page. Invalid start or end dates show a warning instead of listing every login. The list can include up to 10,000 sign-ins in the range.
+  When the URL has no dates, the page opens on the last 30 days (matching what the picker already shows). Pick another range with the date picker at the top of the page. The start and end dates are your camp's calendar days, based on the **Time zone** in **Admin → Business Info & Logo**. Invalid start or end dates show a warning instead of listing every login. The list can include up to 10,000 sign-ins in the range.
 </ParamField>
 
 ### Columns
 
 - **Name** - who signed in. Click the name to open their profile.
 - **Client Info** - the browser, operating system, and device type, for example `Chrome Generic on Win10 - Desktop`.
-- **Date / Time** - when they signed in.
+- **Date / Time** - when they signed in, shown in your camp's time zone.
 - **Site** - where they signed in: **CampiumDB** (the admin site), **Parent Site** (your parent portal), or **App** (the Campium mobile app).
 
 Type in the **Filter** box above the table to find a person, and use the **Copy**, **Excel**, **CSV**, **PDF**, or **Print** buttons to export the list.
