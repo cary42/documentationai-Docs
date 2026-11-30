@@ -87,11 +87,11 @@ ACH that is sent after the 8:00 PM Eastern cutoff typically accrues into the **n
 
 #### ACH void window in Campium
 
-While a Finix ACH payment is still **Queued**, **void** cancels it before any debit reaches the bank. After the evening send, Finix ACH cannot be voided; wait for settlement, then use **refund**.
+While a Finix ACH payment is still **Queued**, **void** cancels it before any debit reaches the bank. After the evening send, Finix ACH cannot be voided; wait for settlement, then the **5 bank business day** return window, then use **refund** (or **Schedule refund** on the profile **Sales** tab).
 
-On some other processors or older flows (for example canteen), Campium may also enforce a **same-calendar-day window until 6:00 PM Eastern**. After that, or on a later day, void may no longer be available and a refund/reversal path may apply.
+On other processors, **void** stays available until that processor has settled or batched the charge. Campium checks settlement markers and the live processor, and fails closed if it cannot confirm. After void is gone, use **refund**.
 
-Before voiding or refunding ACH on Finix after it has been sent, Campium checks whether the transfer is already attached to a Finix settlement. If it is, the UI warns that a reversal becomes a separate ACH credit (often 3–5 business days) rather than canceling the original debit in place.
+Before voiding or refunding ACH on Finix after it has been sent, Campium checks whether the transfer is already attached to a Finix settlement. If it is, the UI warns that a reversal becomes a separate ACH credit (often several business days) rather than canceling the original debit in place. See [Processing Refunds and Voids](/processing-refunds-and-voids#when-refunds-are-available).
 
 ### Bank deposit timing (payouts)
 

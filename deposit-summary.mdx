@@ -14,7 +14,7 @@ The Deposit Summary report shows your payments in two parts:
 Use this report to reconcile check and cash activity, group payments into deposits, and compare what Campium shows to your bank and processor statements.
 
 <Callout kind="info" collapsed="false">
-  On Payabli, USIO, and Finix, the Deposit Summary uses the **date the payment was entered in Campium**, not the date funds moved at the bank or processor. On other processors, card and ACH batches use the settled date, and cash and check deposits use the deposit's **Effective Date**.
+  On Payabli, USIO, and Finix, the Deposit Summary uses the **date the payment was entered in Campium**, measured in your camp's calendar days from **Admin → Business Info & Logo → Time zone**, not the date funds moved at the bank or processor. The last day of your range is included. A footer can read **Days and times are in your camp's time zone** with that zone name. Unsettled batches and pending cash/check dates also use camp time. On other processors, card and ACH batches keep bank settlement dates, and cash and check deposits use the deposit's **Effective Date**.
 </Callout>
 
 ## Sections in the Deposit Summary
@@ -75,7 +75,7 @@ Choose the dates with the date range picker at the top of the page.
 - The range defaults to the current month. After you pick a range, Campium keeps it for the rest of your session.
 
 <Callout kind="alert" collapsed="false">
-  On Payabli, USIO, and Finix, the date filter looks at **when the payment was entered in Campium**. It does not use bank settlement dates or processor cut-offs. If a payment was entered outside your chosen range, it does not appear in the Deposit summary for that period, even if it settled during those dates.
+  On Payabli, USIO, and Finix, the date filter looks at **when the payment was entered in Campium**, using your camp's calendar days. It does not use bank settlement dates or processor cut-offs. If a payment was entered outside your chosen range, it does not appear in the Deposit summary for that period, even if it settled during those dates.
 </Callout>
 
 <Callout kind="info" collapsed="false">

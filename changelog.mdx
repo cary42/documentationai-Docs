@@ -10,6 +10,41 @@ description: >-
   Campium releases updates regularly to enhance camp management features like registration, billing, attendance, and reporting. Check this page for the latest changes and migration guidance.
 </Callout>
 
+<Update label="2026-11-30" description="Schedule bank refunds, shared capacity, camp time zones, Forms Display Columns, print blank form" tags={["feature","improvement","bugfix"]}>
+  ## New
+
+  - **Schedule refund** - On a bank (ACH) payment still in its return window, the profile **Sales** tab offers **Schedule refund** for the clear date, or **Add a credit instead**. The family is told only when the refund goes out. See [Processing Refunds and Voids](/processing-refunds-and-voids#schedule-a-bank-refund).
+  - **Shared capacity** - On Guided Season Setup **Sessions**, group sessions that share one enrollment pool. Product Rollup and the dashboard show **Shared:** fill and **Group full**. See [Shared capacity](/guided-season-setup#shared-capacity).
+  - **Failed Tries** - On **Admin → Discounts**, review codes parents typed that did not apply. See [Discounts](/discounts).
+  - **Print blank form** - From the form **Preview** menu, Responses, Guided Season Setup, or Quick Access Forms. See [Forms](/forms#print-a-blank-form).
+  - **Profile Photos filters** - **All** / **Has photo** / **Missing photo**, plus **Send Message** when you have email access.
+  - **W-4 Email the link again** - Resend an open W-4 request instead of creating a second one. See [W-4 Collection](/w4-collection#email-the-link-again-when-a-w-4-is-already-open).
+  - **Copy Season closed forms** - After copy, **Season copied** lists forms that came out closed. **Copy Form** keeps age cutoffs and before-due reminders. See [Seasons & Sessions](/seasons-and-sessions#copy-an-existing-season).
+  - **Active Seasons countdown** - Season cards lead with days until camp starts.
+  - **SMS shared-number pricing** - Through Dec 31, 2026 at $10 per 1,000 texts; from Jan 1, 2027 at $15 per 1,000. See [SMS pricing](/sms#sms-pricing).
+  - **Central Locations** - Map bus Express stops in **Bus Settings**. See [Transportation](/transportation).
+  - **Staff Hub New / New hires** - Dashboard cards for **Submitted** applications and **Hired** staff.
+
+  ## Updates
+
+  - **Void until settle** - **void** stays available until the processor settles or batches the charge; ACH refunds wait **5 bank business days** after settlement. See [Processing Refunds and Voids](/processing-refunds-and-voids#when-refunds-are-available).
+  - **Camp time zones** - Set **Time zone** on **Admin → Business Info & Logo**. Date filters and displayed times use your camp's days across admin screens, Logins, Payments, Deposit Summary/Detail, AR, and Credits. See [Business Info & Logo](/business-info-and-logo).
+  - **Forms Responses Display Columns** - Add profile fields as columns with **Save Columns**. Profile **View Responses** opens over the person. See [Forms](/forms#display-columns-on-responses) and [Profiles](/profiles#forms).
+  - **Attendance from By Session** - Opening a session shows the **Session** dropdown so you can switch groups in place. See [Attendance](/attendance).
+  - **Account access** - Grant cross-account roles only where you are **Administrator**. See [CampiumDB Users](/campiumdb-users#manage-account-access-across-organization-accounts).
+  - **Contracts locked status** - **Not signed yet** / **Not sent** on locked Application Status; portal shows expired for locked people. See [Contracts](/contracts).
+  - **Sequences, Forms, Staff Hub, All People, Product Rollup, Wait List, Zero Out, Retention, Text**, and related polish from the week (guided nav, Starts/waiting, End session, Jump to field, Unarchive Discount, and more).
+
+  ## Fixes
+
+  - **Form Responses Columns** - A newly saved profile-field column gets its own header (values no longer sit under **Primary Email**).
+  - **Camp time conversion** - Halifax and Phoenix offsets convert correctly in both directions.
+  - **Canteen register** - Account and cash sales reset for the next sale without a full page reload.
+  - **Parent phone fields** - Start on your camp's country (Canada or US) without a third-party lookup.
+  - **Spotlight** - System report search words match sidebar aliases; opening a profile adds that person to Recent.
+  - **People Search Include Active**, Bus one email per family, Wait List empty fatal, Stats empty chart, parent Make a Payment, calendar keyboard, Export menus, Zero Out timeout, tip report headers, birthday ordinals, and related list polish from the week.
+</Update>
+
 <Update label="2026-11-23" description="Finix ACH evening queue, mass email and news templates, contract staff copies, Forms No dates" tags={["feature","improvement","bugfix"]}>
   ## New
 

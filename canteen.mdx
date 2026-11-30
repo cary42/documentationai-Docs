@@ -98,17 +98,16 @@ Use **Deposits** to review money added to canteen accounts and related activity.
 
 #### Void and refund windows
 
-Use **Void** only while the original payment is still inside its allowed processing window.
+Use **Void** only while the processor has not settled or batched the original payment.
 
-- **Credit card payments** - Void them the same day, before the batch settles. After that window closes, use **Refund** instead. Confirming a refund asks **Refund $X.XX?** with body **The money goes back to the card or bank account, and the canteen balance goes down by** that amount.
-- **ACH payments** - On processors that allow it, void unsettled ACH deposits to cancel the debit. **refund** appears only after the ACH payment settles. If you open **refund** too early, Campium shows that the ACH payment has not settled yet and offers **Void this payment** when void is available. On **Finix**, a deposit can show **Queued** until Campium sends it between **7 and 8 PM Eastern**; **void** cancels it while it is queued and no money moves. After that evening send, wait for settlement, then use **Refund**.
-- **ACH after settle** - For a few banking days after settlement, the deposit row can still show a **Pending** badge. Hover for: **This bank (ACH) debit settled, but the bank can still return it (for example, for insufficient funds) until** the clear date. Instead of **refund**, the row shows muted **Refund on** that date. Opening a blocked refund shows: **The bank can still return this payment until** the clear date. **You can refund it on that day.**
-- **Same-day card deposits** - **refund** is not offered on a card deposit charged today. Use **void** while the void window is open; **refund** appears the next day.
-- **Eastern timezone** - The system uses Eastern time to determine when a void window closes.
-- **Past the void window** - If **Void** no longer appears, the payment has passed its allowed window and staff should use **Refund** instead.
+- **Credit card payments** - Void while the charge is still unsettled at the processor. After settlement, use **Refund** instead. Confirming a refund asks **Refund $X.XX?** with body **The money goes back to the card or bank account, and the canteen balance goes down by** that amount.
+- **ACH payments** - On processors that allow it, void unsettled ACH deposits to cancel the debit. **refund** appears only after the ACH payment settles and the return window ends. If you open **refund** too early, Campium shows when refunds open and offers **Void this payment** when void is available. On **Finix**, a deposit can show **Queued** until Campium sends it between **7 and 8 PM Eastern**; **void** cancels it while it is queued and no money moves. After that evening send, wait for settlement, then the 5 bank-business-day wait, then use **Refund**.
+- **ACH after settle** - For **5 bank business days** after settlement, the deposit row can still show a **Pending** badge. Hover for: **This bank (ACH) debit settled, but the bank can still return it (for example, for insufficient funds) until** the clear date. **Refund becomes available that day.** Instead of **refund**, the row shows muted **Refund on** that date. Canteen does not offer **Schedule refund**; use the profile **Sales** tab for that on tuition payments. See [Processing Refunds and Voids](/processing-refunds-and-voids#schedule-a-bank-refund).
+- **Same-day card deposits** - **refund** is not offered on a card deposit charged today. Use **void** while it is still unsettled; **refund** appears after settlement.
+- **Past void** - If **Void** no longer appears, the processor has settled or batched the payment and staff should use **Refund** instead.
 
 <Callout kind="info" collapsed="false">
-  Void windows prevent reversals on transactions that have already settled. For ACH, settlement status (not only the same-day void window) controls when **refund** is available. See [Processing Refunds and Voids](/processing-refunds-and-voids#when-refunds-are-available).
+  Void is only available until the processor settles or batches the payment. For ACH, settlement status plus the 5 bank-business-day return window controls when **refund** is available. See [Processing Refunds and Voids](/processing-refunds-and-voids#when-refunds-are-available).
 </Callout>
 
 When staff need to load funds in the office — for example, a parent pays at the front desk and you need to credit their camper — use the **Add Funds** modal in **Deposits**.
