@@ -23,11 +23,10 @@ Without **Process Payments**, those payment action links stay hidden. If someone
 
 Refunds become available once the original charge has fully settled to your merchant account.
 
-- For **credit card payments**, this is usually the next day.
-
-- For **ACH payments**, settlement usually takes **3-5 business days**. Until an ACH payment settles, the row shows **Refund (after settle)** in place of the **refund** link. On processors other than Finix, use **void** to cancel the debit instead. On **Finix**, a bank debit that has already gone to Finix cannot be voided; wait for settlement, then use **refund**. Hover **Refund (after settle)** for: **Bank (ACH) payments can't be voided. Refund unlocks once this payment settles.**
-- After an ACH debit settles, the profile **Sales** tab can still show a **Pending** badge for three banking days. Hover for: **This bank (ACH) debit settled, but the bank can still return it (for example, for insufficient funds) until** the clear date. **refund** stays blocked until that clear date so you are not out both the return and a refund.
-- If you try **refund** during that return window, Campium shows a modal (Close only): **The bank can still return this payment until** the clear date. **You can refund it on that day.** On **Canteen → Deposits**, the row shows muted **Refund on** that date instead of a refund link.
+- For **credit card payments**, this is usually the next day. While the charge is still unsettled, the row can show **void**. Campium checks settlement with the processor that took the payment, so **void** stays available until that processor has settled or batched the charge (not only until a fixed clock time).
+- For **ACH payments**, settlement usually takes **3-5 business days**. Until an ACH payment settles, the row shows **Refund (after settle)** in place of the **refund** link. When **void** is still offered, hover **Refund (after settle)** for: **Refund unlocks once this ACH settles. Until then, use Void to cancel the charge.** When void is not offered: **Refund unlocks once this ACH settles.**
+- After an ACH debit settles, **refund** stays blocked for **5 bank business days** (US Federal Reserve holidays, or Canadian bank holidays for Canada camps). The **Sales** tab can still show a **Pending** badge. Hover for: **This bank (ACH) debit settled, but the bank can still return it (for example, for insufficient funds) until** the clear date. **Refund becomes available that day.**
+- If you open **refund** during that return window (or before settlement), Campium explains when refunds open. On the profile **Sales** tab you can **Schedule refund** for that day or **Add a credit instead** (see [Schedule a bank refund](#schedule-a-bank-refund)). On **Canteen → Deposits**, the row shows muted **Refund on** that date instead of a refund link (no schedule option there).
 
 ### Finix ACH queued before the evening send
 
@@ -42,29 +41,44 @@ Donations on Finix still debit at once (they have no void path). Campium can tur
 
 If the bank declines the debit at that evening send, no money moves. Families can get the **ACH payment declined** automated email (or **PAD payment declined** in Canada), and staff get an **ACH declined** alert. That is different from a settled ACH return. See [Automated Emails](/automated-emails#payments) and [What is an ACH return?](/what-is-an-ach-return).
 
-Before settlement, the payment is pending. On card payments (and on ACH for processors other than Finix), the row shows **void**. Voiding cancels the payment before it completes. A card payment can show **void** and **refund** side by side during this window.
+Before settlement, the payment is pending. On card payments, and on ACH while **void** is still offered, the row shows **void**. Voiding cancels the payment before it completes. A card payment can show **void** and **refund** side by side while it is still voidable. A full refund of a still-voidable card is submitted as a void.
 
-On an ACH payment that has not settled, the **Sales** tab also shows a **Pending** badge. Hover it for: **This bank (ACH) debit has not settled yet. Void it to cancel the charge; Refund becomes available once it settles.** On Finix after the evening send (when void is not offered), the tip is: **This bank (ACH) debit has not settled yet. Refund becomes available once it settles.** On Finix, the tip also includes **Estimated deposit:** and the weekday date Campium expects the funds (same estimate as **Est. deposit** on Payments).
+On an ACH payment that has not settled, the **Sales** tab also shows a **Pending** badge. Hover it for: **This bank (ACH) debit has not settled yet. Void it to cancel the charge; Refund becomes available once it settles.** When void is not offered: **This bank (ACH) debit has not settled yet. Refund becomes available once it settles.** On Finix, the tip can also include **Estimated deposit:** and the weekday date Campium expects the funds (same estimate as **Est. deposit** on Payments).
+
+Blocked ACH refund copy can also read: **This bank (ACH) payment has not settled yet. You can refund it 5 business days after it settles**, with an approximate clear date. When void is offered, that message can add **Until then, Void cancels it.** After settlement, during the return window: **This bank (ACH) payment settled, but the bank can still return it. You can refund it on** that date.
 
 <Callout kind="info" collapsed="false">
-  If you open **refund** on an ACH payment that has not settled yet on a processor that still allows ACH void, Campium shows: **This ACH payment has not settled yet. Void it to cancel the debit. You can refund only after it settles.** Use **Void this payment** (or **Close**), then issue a refund after settlement. On Finix ACH that is still **Queued**, use **void** before the evening send. After it has been sent to Finix, wait for settlement, then **refund**. The same rules apply on profile payments and on **Canteen** → **Deposits**.
+  If you open **refund** on an ACH payment that has not gone to the bank yet, Campium can show: **This bank (ACH) payment has not gone to the bank yet, so it can't be refunded. Void it instead.** Use **void** (or **Void this payment**), then issue a refund only after settlement and the 5 bank-business-day wait. On Finix ACH that is still **Queued**, use **void** before the evening send. The same void and refund timing rules apply on profile payments and on **Canteen** → **Deposits**.
 </Callout>
 
 <Callout kind="info" collapsed="false">
-  The **void** link disappears after your daily batch cutoff. If you open **void** on an ACH payment that has already settled, Campium shows **This transaction has already been settled and can't be voided. You must refund at this point.** Click **Refund this payment instead**.
+  **void** disappears once the processor has settled or batched the charge. Campium also checks the processor live and fails closed if it cannot confirm. If you open **void** after settle, Campium shows **This charge has already settled at the processor, so it can't be voided. Refund it instead.** (or that the processor has already batched it). Use **Refund this payment instead** when that link appears.
 </Callout>
 
-Once the void window closes, only **refund** remains for that transaction.
+Once **void** is gone, only **refund** (or **Schedule refund** for ACH still in the return window) remains for that transaction.
 
 ### Finix card Auth and Refund (after capture)
 
 On Finix, many card payments authorize first and capture later (around **9 PM Eastern**). While the charge is authorized:
 
 - An **Auth** badge appears on the profile **Sales** tab. Hover for: **Card authorized. The funds are held but not yet captured. Captured automatically around 9 PM Eastern, ahead of the 10 PM settlement cutoff.**
-- **refund** is replaced by a grey **Refund (after capture)** label. Hover for: **Refund unlocks once this charge is captured. Until then, use Void to cancel the charge, or Capture to capture it now.**
+- **refund** is replaced by a grey **Refund (after capture)** label. Hover for: **Refund unlocks once this charge is captured. Until then, use Void to cancel the charge, or Capture to capture it now.** When void is not offered: **Refund unlocks once this charge is captured. Use Capture to capture it now.**
 - Use **void** to cancel the hold, or **capture** if you need the funds captured before the nightly job.
 
 After capture, **refund** works as usual. See [Payment Processors](/payment-processors#auth-only-card-flow-in-campium).
+
+## Schedule a bank refund
+
+When an ACH (bank) payment cannot be refunded yet, the profile **Sales** tab can show **Schedule refund** instead of **refund**. You need **Process Payments**.
+
+1. Hover the payment row and click **Schedule refund** (or open **refund** when the blocked note appears).
+2. Campium explains: **Refunds for this payment open on** the clear date. **You can add a credit to the family's account now, or schedule the refund for that day. The family is not told until the refund goes out.**
+3. Enter **Refund amount** and **Reason**.
+4. Click **Schedule refund for** that date, or **Add a credit instead** (opens **Add Payment** so you can post a credit now).
+
+After you schedule, the row shows a chip such as **Refund of $X.XX scheduled for** that date, with **Cancel**. Confirm **Cancel this scheduled refund? No money moves.** with **Yes, cancel it** or **Keep it**. Success: **Scheduled refund canceled.**
+
+Campium sends the refund on that day. The family is not notified until the refund goes out. **Canteen → Deposits** does not offer **Schedule refund**; use muted **Refund on** that date there, or schedule from the profile **Sales** tab for tuition payments.
 
 ## Imported payments
 
@@ -174,12 +188,13 @@ In the **Payments** list on the profile **Sales** tab, the main payment line sho
 
 ## Refund vs void
 
-Use a void for same-day or not-yet-settled card payments when you need to cancel the entire transaction. Use a refund after settlement or any time you need to return only part of the camp amount.
+Use a void while the processor has not settled or batched the charge and you need to cancel the entire transaction. Use a refund after settlement, after the ACH return window, or any time you need to return only part of the camp amount. For ACH still waiting on the return window, use **Schedule refund** or add a credit.
 
 | Action | When to use it | What it does | Surcharge behavior |
 | --- | --- | --- | --- |
-| Void | Same day or before settlement | Cancels the entire original transaction | Always reverses the full surcharge automatically; no checkbox |
-| Refund | After settlement or when returning only part of the payment | Sends money back after the original transaction has settled | **Also Refund Surcharge** is checked by default; on Finix there is no checkbox and the surcharge is always refunded |
+| Void | Until the processor settles or batches the charge | Cancels the entire original transaction | Always reverses the full surcharge automatically; no checkbox |
+| Refund | After settlement (and after the ACH 5 bank-business-day wait), or when returning only part of the payment | Sends money back after the original transaction has settled | **Also Refund Surcharge** is checked by default; on Finix there is no checkbox and the surcharge is always refunded |
+| Schedule refund | ACH only, while refund is blocked until a clear date | Queues the refund for that day; family is told when it goes out | Same surcharge rules as a refund when it runs |
 
 <Callout kind="info" collapsed="false">
 
@@ -289,7 +304,7 @@ The original payment probably did not include a surcharge. This is common for AC
 | Refund amount seems too high | **Also Refund Surcharge** is checked by default. Uncheck it on non-Finix processors if you meant to keep the fee. |
 | Refund amount seems too low | Confirm you entered the full camp portion you intended. On Finix the surcharge is always included when the original payment had one. |
 | Refunded fee doesn't match original fee | Surcharge refunds prorate the **original** fee on that payment. Confirm the original surcharge line on the payment, and that you entered the camp **Amount** you intended. |
-| Can't refund | Payments more than 365 days old cannot be refunded: the form shows **This transaction is more than 365 days old and can not be refunded.** An ACH payment that has not settled yet cannot be refunded; void it instead. Otherwise contact support. |
+| Can't refund | Payments more than 365 days old cannot be refunded: the form shows **This transaction is more than 365 days old and can not be refunded.** An ACH payment that has not settled yet cannot be refunded; void it instead when void is offered. During the ACH return window, use **Schedule refund** or wait until the clear date. Otherwise contact support. |
 | ACH refund warning | On USIO, Finix, and Paysafe, **Heads up before refunding this ACH** means the debit already went to the bank, so the refund posts as a separate ACH credit. Read the warning before you click **Refund**. |
 
 ## Related settings
