@@ -45,6 +45,16 @@ Use the admin search tools, family views, or **People → All People** to open a
 
 When the profile opens successfully, you see the person’s name at the top, a status badge, and a row of tabs such as Data Views, Notes, Sales, Forms, Emails, Files, and more.
 
+### Move through a list of people
+
+When you open a profile by clicking a name on a list (People, rosters, custom reports, Chronological registration, Account balance, and similar), Campium remembers the people on that page. Above the profile you get:
+
+- **Back to** the list title (or **Back to list**)
+- **N of M** for where this person sits in that remembered set
+- **Previous** and **Next** to walk the list without returning to it each time
+
+Opening a profile from Spotlight or the main search does not start this walk. Only the people on the current page of a paged list are remembered.
+
 ## Find a person's Person ID
 
 **Person ID** is not a number Campium assigns. It is a profile field your camp has, usually because you moved from another system (such as CampMinder) and imported each person's ID from there. Campium's imports use it to match rows to the right profile. If your camp never imported one, you do not have this field.
@@ -709,7 +719,7 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     <Steps>
       <Step title="Open New Payment" icon="plus" title-type="p">
-        On the **Sales** tab, click **Add Payment**. The **New Payment** window opens.
+        On the **Sales** tab, click **Add Payment**. The **New Payment** window opens. **Apply Multi-Session Discount** appears only when your camp has an enabled multi-session discount under **Admin → Discounts → Multi-Session**. If none is set up, that control (and the empty **Discounts (0)** strip on the new layout) stays hidden.
       </Step>
 
       <Step title="Choose the Payment Type" icon="list" title-type="p">
@@ -789,7 +799,7 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     - See which forms are complete, pending, or missing.
 
-    - Click **View Responses** on a form row to open that response in a dialog over the profile so you stay on the person. Saving in the dialog returns you to the Forms list. Hold Ctrl, Cmd, or Shift (or middle-click) to open the full page in a new tab instead. **PDF** and **Parent link** still open in a new tab.
+    - Click **View Responses** on a form row to open that response in a dialog over the profile so you stay on the person. Use **Save Only**, **Save & Pending Approval**, **Save & Approve**, or **Save & Reject**. Saving closes the dialog, reloads only the **Forms** tab (same season and scroll), and shows a toast such as **Saved.**, **Set to Pending Approval.**, **Approved.**, or **Rejected.** When the current table has more than one response, the dialog also shows **N of M**, **Previous**, and **Next** so you can walk those responses in table order. Hold Ctrl, Cmd, or Shift (or middle-click) to open the full page in a new tab instead. **PDF** and **Parent link** still open in a new tab.
 
     - Open the gear menu on a form row to **Reset to In Progress**, **Approve**, **Pending Approval**, **Reject**, or **Delete**. **Approve** asks **Approve this form?** with **Set their account status to** (**Active**, **Pending**, **Inactive**, or **Leave as is**), then **Yes, approve**. **Reject** names the person and form, asks for account status (**Archived** only defaults on a main registration form; otherwise **Leave as is**), can warn about guardians, and takes an optional reason, then **Yes, reject**. See [Forms](/forms#change-status-and-open-a-response).
 
