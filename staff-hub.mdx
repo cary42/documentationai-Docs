@@ -99,7 +99,7 @@ Each staff member is one row. From left to right, the roster shows:
 
 - **Profile field columns** - the staff profile fields you chose to display. You can edit text fields and dropdowns in the table; changes save on their own. **Choose Many** fields edit as a searchable multi-select that shows every selected answer.
 
-- **Forms** - **Started** and **Completed** counts. When the person has reference requests, a **References** done/total line appears too. Click the cell to expand a panel: **References** first (**View answers**, and **Resend** when you have **Forms** tab access and the reference can be resent), then each staff form by season with its status. A season with no forms shows **No staff forms for this season.** with **Pick them in Staff Hub Settings**. See [References](/references#track-references-on-a-profile).
+- **Forms** - **Started** and **Completed** counts. When the person's application collects references, a **References** done/total line appears too. Click the cell to expand a panel: **References** first (**View answers**, **Resend**, and the row menu for change email, remove, and reopen when you have **Forms** tab access), then each staff form by season with its status. A season with no forms shows **No staff forms for this season.** with **Pick them in Staff Hub Settings**. See [References](/references#track-references-on-a-profile) and [See form progress for one person](#see-form-progress-for-one-person).
 
 - **W-4** / **I-9** / **W-4 & I-9** - hiring document status when [W-4 collection](/w4-collection) or [I-9 verification](/i9-verification) is on (I-9 also needs the **I-9 Records** permission). Download the filled PDF from the cell once a form is signed. On a W-4 line that still shows **Not requested**, click **Send** to request that one person without using the bulk bar. If they already have a W-4 open, **Request W-4** offers **Email the link again** instead of creating a second request. See [W-4 collection](/w4-collection#email-the-link-again-when-a-w-4-is-already-open).
 
@@ -182,7 +182,15 @@ You can rename built-in options such as **Submitted** or **Hired** under **Admin
 
 Click the **Forms** cell in any row to expand a panel titled **Forms for** that person. The Forms and Contracts panels load when you first open them.
 
-When references exist, a **References** section lists them first. Use **View answers** to open the responses, or **Resend** to email the reference request again (title **Email [name] the reference request again**). While sending, the button reads **Sending**. Success: **Reference request sent.** Failure: **The reference request could not be sent.** **Resend** needs **Forms** tab access and is hidden when the reference is already completed or removed. For **Reopen** on a completed reference, use the profile **References** card instead. See [References](/references#track-references-on-a-profile).
+When the person's application collects references, a **References** section appears first (even when none are entered yet). Empty state: **No references entered yet. They show here once [Name] adds them to the application.** When some exist, you see a count such as **[Form]: N entered of M required** and a **N missing** badge when needed.
+
+For each reference you can:
+
+- **View answers** - opens the completed responses in a modal titled **Reference from [name]** (Ctrl/Cmd/Shift or middle-click still opens a new tab). Saving in that modal closes it and refreshes the Forms panel.
+- **Resend** - emails the reference request again (title **Email [name] the reference request again**). While sending, the button can read **Sending** or **Working...**. Success: **Reference request sent.** Failure: **The reference request could not be sent.** A cooldown can show **You can resend in N min.**
+- Row menu (needs **Forms** tab access): **Change email address** (new layout: **Change email**), **Remove reference**, and **Reopen and resend invitation** (new layout: **Reopen and resend**) for a completed reference. Success toasts include **Email address updated. Resend the invitation to reach the new address.**, **Reference removed.**, and **Reference reopened and a new invitation sent.**
+
+**Resend** is hidden when the reference is already completed or removed. See [References](/references#track-references-on-a-profile).
 
 Below that, the panel groups the person's staff forms by season (forms you chose in Settings, forms they already started, and active staff forms) and shows each one's status, with the completion date once a form is finished. Empty season: **No staff forms for this season.** with **Pick them in Staff Hub Settings**. No seasons available: **No seasons available to list forms.**
 

@@ -153,9 +153,22 @@ If your week structure is similar to another season, use **Copy from season** to
 
 This is especially useful when your camp repeats the same week pattern year to year. Always confirm the copied dates match the current season's calendar before you rely on attendance rosters.
 
+## Limit which weeks a session offers
+
+On a session's edit form, under **Dates and schedule**, use **Weeks families can pick** when that session should only offer some of the season's week options. Helper text: **Leave blank to offer every week. For a session that always runs Weeks 1 to 4, pick those four.**
+
+- Leave the field blank to keep offering every week option for the season.
+- Pick a subset when a session always runs the same weeks (for example 1st 4 Weeks = Weeks 1-4, 2nd 4 Weeks = Weeks 5-8).
+- The count of weeks you pick must be at least **Number of weeks**. If it is short, Campium refuses the save with a message that names both counts.
+- **Copy Session** and season copy carry the allowed weeks. Season copy also keeps each session's **Number of weeks** (it no longer resets every session to 1).
+
+Parents registering for that session only see the weeks you allow. When the allowed set matches **Number of weeks**, Campium can pre-check those weeks. Under the week boxes they also see: **To request changes, contact the camp. If you're unsure, just select and continue.** Saving a different week set is refused with **Pick only the weeks your session runs.**
+
+Staff editing weeks on the camper **Sales** tab stay unrestricted, so you can still handle office exceptions. See [Edit weeks on a camper profile](#edit-weeks-on-a-camper-profile).
+
 ## Week choices on registration
 
-When Special Weeks is enabled and the `weeks` field has options, families pick weeks on the registration products step. They see the heading **Which weeks will you attend?** and a checkbox for each week option.
+When Special Weeks is enabled and the `weeks` field has options, families pick weeks on the registration products step. They see the heading **Which weeks will you attend?** and a checkbox for each week option (or only the weeks that session allows; see [Limit which weeks a session offers](#limit-which-weeks-a-session-offers)).
 
 When a session or week option has start and end dates, those dates can appear under the name on the products page (for example `Jun 22 - Jun 26, 2026`). Dropdown options can show the same range in parentheses after the name. Rows without dates show the name only.
 
@@ -167,7 +180,7 @@ Week checkboxes start disabled with the help text **Select a session first.** Af
 - The hint under Continue counts down, for example **Select 1 more week to continue.** When the count is right, the hint clears.
 - If they try to check another week after reaching the required count, Campium explains how to swap: **You've already picked all 4 weeks. Uncheck one to choose a different week.** (For a 1-week session: **You've already picked your week. Uncheck it to choose a different week.**)
 - Saving with the wrong count still shows **Select exactly N weeks.**
-- When a session's **Number of Weeks** equals every dated week for the season, Campium checks every week for the family automatically. The help text becomes **This session covers all 8 weeks, so every week is selected for you.** (For a one-week season: **This session covers the only week, so it's selected for you.**) If the family unchecks a week, the ordinary count copy returns, and Campium does not re-check weeks for them after that.
+- When a session's **Number of Weeks** equals every dated week for the season (or every week that session allows), Campium checks every available week for the family automatically. The help text becomes **This session covers all 8 weeks, so every week is selected for you.** (For a one-week season: **This session covers the only week, so it's selected for you.**) If the family unchecks a week, the ordinary count copy returns, and Campium does not re-check weeks for them after that.
 
 Staff see the same weeks block in form **Preview** and in Guided setup under **Preview → Sessions selection**, so you can verify the count gate before families register.
 

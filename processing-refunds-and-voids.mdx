@@ -78,6 +78,10 @@ When an ACH (bank) payment cannot be refunded yet, the profile **Sales** tab can
 
 After you schedule, the row shows a chip such as **Refund of $X.XX scheduled for** that date, with **Cancel**. Confirm **Cancel this scheduled refund? No money moves.** with **Yes, cancel it** or **Keep it**. Success: **Scheduled refund canceled.**
 
+While a refund is scheduled or being sent for that payment, a manual **refund** on the same payment is refused so the money cannot go out twice. Cancel the schedule on the **Sales** tab first, or wait for the scheduled date. Campium can show the scheduled chip text plus **Cancel it on the Sales tab first, or let it go out on its date.** If the send is already in progress: **A scheduled refund of this payment is being sent right now. Reload the Sales tab in a minute.**
+
+An ACH payment that was **returned** or **voided** (nothing left to reverse) refuses refund with: **This bank (ACH) payment was returned or voided, so there is nothing to refund.**
+
 Campium sends the refund on that day. The family is not notified until the refund goes out. **Canteen → Deposits** does not offer **Schedule refund**; use muted **Refund on** that date there, or schedule from the profile **Sales** tab for tuition payments.
 
 ## Imported payments

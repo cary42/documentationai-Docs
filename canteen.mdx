@@ -84,6 +84,9 @@ Use the main **Canteen** screen as your point-of-sale view during the season.
   - **Credit card** — May appear if your payment setup supports it. Staff enter the card directly on an embedded card field at the register (processed through Payabli or Finix, depending on your setup), rather than being sent to a separate payment page.
 - When charging a user account, staff can review the current **Balance**, **Order Total**, and remaining amount before confirming.
 - Confirm the purchase to complete the sale. If inventory tracking is enabled, the saved sale also reduces quantity on hand.
+- After a **User account** or **Cash** sale, a **Last sale** line appears under the register (for example **Last sale: Sam R. $3.50, balance left $12.00 · Undo**). Click **Undo** to reverse that sale (balance and stock go back). While it runs, the button reads **Undoing...**. Success: **Sale undone:** with the name and total.
+- **Undo** works only for the cashier who rang the sale, only within about 10 minutes, and only for account or cash sales. Card sales and balance-clearing sales do not show **Undo**; correct those from **Purchases**. If the window has passed, Campium can show **This sale can no longer be undone here. Use Purchases to delete it.**
+- If stock cannot refresh after a sale, Campium warns that counts may be out of date (classic can add **Reload the page to see them.**; the new layout can offer **Try again**).
 
 Depending on permissions, staff may also see links for **Manage Canteen Products**, **Purchases**, and **Canteen settings** at the top of the page.
 
