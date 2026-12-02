@@ -1,0 +1,87 @@
+---
+title: "TD1 collection"
+description: "Turn on TD1 collection for Canadian camps, request forms from Staff Hub, and download signed federal and provincial CRA tax forms."
+---
+
+Collect a signed federal Form TD1 from each hire on the staff portal, then download the filled CRA PDF from **Staff Hub**. When a staff member's federal claim is above the basic personal amount, they also complete the provincial TD1 for the province you set, and you download that form from the same cell.
+
+This page is for camps whose country is set to Canada. United States camps use [W-4 collection](/w4-collection) instead. The same paid Staff module powers both: Canadian camps see **TD1 collection** on **Modules**, and US camps see **W-4 collection**.
+
+## Turn on TD1 collection
+
+1. Open **Admin → Site Settings → Modules**.
+2. Under the **Staff** section, find the **TD1 collection** card.
+3. Click **Turn on** (or **Turn on for $X** when the add-on has a price). Campium charges your saved subscription payment method when one is on file. If payment is still owed, the card shows **Try my payment method again** and **Go to Billing**. Paying the invoice on the Billing page turns the module on.
+
+You need an **admin** login to turn the module on or off. Turning it off stops new requests. Staff can still finish forms already sent. There is no refund. Confirm off asks: **Turn off the TD1 module? No new TD1 requests will go out. Staff can still finish ones already sent. There is no refund.**
+
+Card description: **Collect a signed federal TD1, and the provincial TD1 when it is needed, from each staff member you hire. Staff fill them out on the portal, and you download the filled CRA forms from Staff Hub.**
+
+Quebec uses its own provincial form, so it is not offered under **Province for TD1**.
+
+## Set automatic requests and province
+
+1. Open **Admin → Staff Hub**.
+2. Open **Staff Hub Settings**.
+3. Under **Request a TD1 automatically when Application Status becomes...**, pick one or more **Application Status** values. With nothing picked, the control reads **By hand only**.
+4. Helper text: when you set someone's Application status to a selected choice, they get an email asking them to fill out a TD1 for their Staff Hub season. Moving them to an unselected choice cancels a TD1 they have not signed yet. Leave it empty to request TD1s only by hand.
+5. Under **Province for TD1**, pick the province your staff work in (default can read **Same as your camp's address** with your camp's province). Helper text: **The province your staff work in. When someone's federal TD1 claim is more than the basic personal amount, they also fill out this province's TD1, and you download it from the same cell. Each TD1 also collects their social insurance number (SIN). Quebec uses its own form, so it is not listed.**
+6. Click **Save Settings** (or wait for automatic save, depending on your Staff Hub Settings panel).
+
+If the camp address has no usable province and you have not picked one yet, Staff Hub can warn you to choose a province before TD1 requests can use a provincial form.
+
+Automatic status flips still create new TD1 requests when needed, but Campium emails a staff member at most once every 24 hours (same pattern as W-4). You need a staff profile field named **Application Status** for automatic triggers. See [Staff Hub](/staff-hub).
+
+## Request a TD1 by hand
+
+1. On **Staff Hub**, select one or more staff rows.
+2. Click **Request TD1** in the selection bar.
+3. Confirm with **Request TD1**. The result can note people **with no email address on their profile** so they are not counted as requested.
+
+Each selected person gets an email with a link to fill out the form(s). Manual request can fail with **Choose the province your staff work in under Staff Hub Settings first.** when no province is set.
+
+### Send from one row
+
+When someone shows **Not requested**, the TD1 line itself includes **Send** (button title **Send a TD1 request**). Confirm with **Request TD1**. That sends the same request as the bulk bar for that one person.
+
+### Email the link again when a TD1 is already open
+
+If you request a TD1 for someone who already has one open, Campium does not create a second request. Instead it offers **Email the link again**, the same way as W-4. Confirm to resend the open request's email.
+
+## Track status in Staff Hub
+
+When TD1 collection is on, the roster shows a **TD1** column (or **TD1 & I-9** when I-9 is also visible). Column tip: each person's federal TD1, and the provincial TD1 when their claim needs one. A temporary social insurance number (SIN) shows its expiry date here.
+
+Status badges include **Requested**, **In progress**, **Signed, SIN pending**, **Signed**, **Downloaded**, and **Signed, SIN deleted**. A person with no TD1 shows **Not requested** with **Send** when TD1 collection can request.
+
+Under a signed cell you may also see:
+
+- **PDF not available yet** when that CRA form year is not installed yet
+- **SIN expires** a date (emphasized within 30 days)
+- **SIN expired** a date
+
+After the form is signed, click the PDF icon in the cell to download the filled form when it is available. A provincial TD1 (for example Ontario **TD1ON**) appears on the same cell when the staff member's federal claim requires it.
+
+## What staff see on the portal
+
+On the portal home, staff see a **Fill out your TD1** card (or **Fill out your TD1ON** for the provincial form) and click **Fill out TD1** (or the matching provincial CTA). When a SIN is still needed after signing, the card can read **Add your social insurance number to your TD1** with **Add number**.
+
+The form page title is **Form TD1** (or **Form TD1ON** and similar for other provinces). Sections include **Your information**, **Residency**, **Home address**, **Social insurance number (SIN)**, **Your claim**, and **Sign**.
+
+### Sign the form
+
+1. Click **Email me a code**, then enter the code from the email.
+2. Complete the claim and SIN fields. For a temporary SIN that starts with 9, enter **SIN expiry date**. Or check **I have applied for a SIN but do not have it yet** when that applies.
+3. Click **Sign my TD1** (or **Sign my TD1ON** for the provincial form).
+
+Privacy note on the page: the SIN is encrypted and never shown on screen. Your camp downloads the completed form for payroll, and Campium deletes the number within 90 days of signing.
+
+If the provincial form is not ready yet, staff can see **Your TD1ON is not ready yet. Check back soon, or ask your camp.** (wording uses that form's label).
+
+## Related guides
+
+- [Staff Hub](/staff-hub) for roster requests and settings
+- [W-4 collection](/w4-collection) for United States camps
+- [I-9 verification](/i9-verification) when you also collect Form I-9
+- [Site Settings](/settings#tabs-and-settings-reference) for the Modules card
+- [Billing](/billing) for unpaid add-on invoices

@@ -123,7 +123,7 @@ The header gives you a quick snapshot of who you are looking at:
 
 - **Portal errors**: When this family saw any parent-portal error in the last 90 days, a **Portal errors (N)** control appears above the profile tabs (on Version 4 it can show as an alert chip). It opens **Portal errors this family saw**, with helper text that lists errors from the last 90 days and who saw them. Columns: **Time**, **Parent**, **User ID**, **Page**, **Message**. Empty state: **No Portal errors in the last 90 days.** Use **Close** when you are done. The control is hidden when there were no errors in that window.
 
-- **Family members**: Shows other profiles in the same family or account so you can move between siblings or guardians without going back to search. Under each member's phone, the pencil control (**Edit name, email, and phone**) opens **Edit contact**, where you update **First name**, **Last name**, **Email**, and phone, then **Save**. A short **Saved.** toast confirms the change, and the family-row email (and this profile's primary email when it matches) refresh in place. You need permission to edit profiles, and you can only edit members of the same family.
+- **Family members**: Shows other profiles in the same family or account so you can move between siblings or guardians without going back to search. Under each member's phone, the pencil control (**Edit name, email, and phone**) opens **Edit contact**, where you update **First name**, **Last name**, **Email**, and phone, then **Save**. A short **Saved.** toast confirms the change, and the family-row email (and this profile's primary email when it matches) refresh in place. On a guardian who is not already primary, the row menu includes **Make primary** (including on the guardian you are viewing). You need permission to view and edit profiles, and you can only edit members of the same family.
 
 - **Profile photo**: Lets you upload, crop, rotate, or delete a profile photo so staff can recognize the person easily. When a full-size photo is already on file, **Adjust Crop** reopens the crop tools on that image without uploading again. **Cancel** closes the modal. On a parent form photo step, **Adjust Crop** appears when a photo already exists.
 
@@ -635,13 +635,14 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     When Special Weeks is on and a session sale has two or more weeks, you can change which weeks the camper attends without changing the session product.
 
-    - On a session line that already has weeks, the week list is a dashed underline link. Hover title: **Edit weeks**.
+    - On a session line that already has weeks, the week list is a dashed underline link. Hover title: **Edit weeks**. Weeks outside that session's **Weeks families can pick** show an amber **Outside this session's weeks** chip (hover names the allowed weeks).
     - When no weeks are selected yet, use the **edit weeks** action link. Empty values can show **None set**.
     - Quick View **Weeks** uses the same link (or **None set**).
 
     The **Edit weeks** modal is titled with the camper name when available. It shows:
 
     - **Weeks for** and the season name, with a checkbox for each week option
+    - When the session limits weeks: **This session's weeks:** with that list, and **You can still pick others.** Outside weeks keep the amber chip
     - Hint: **Select exactly N weeks. M selected.** **Save** shows **Select exactly N weeks.** until the count matches the session
     - A **History** season dropdown and a table of **Week**, **Status**, and **Date** (for example Enrolled or Cancelled)
     - Empty history: **No week changes recorded yet.**
@@ -799,7 +800,7 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     - See which forms are complete, pending, or missing.
 
-    - Click **View Responses** on a form row to open that response in a dialog over the profile so you stay on the person. Use **Save Only**, **Save & Pending Approval**, **Save & Approve**, or **Save & Reject**. Saving closes the dialog, reloads only the **Forms** tab (same season and scroll), and shows a toast such as **Saved.**, **Set to Pending Approval.**, **Approved.**, or **Rejected.** When the current table has more than one response, the dialog also shows **N of M**, **Previous**, and **Next** so you can walk those responses in table order. Hold Ctrl, Cmd, or Shift (or middle-click) to open the full page in a new tab instead. **PDF** and **Parent link** still open in a new tab.
+    - Click **View Responses** on a form row to open that response in a dialog over the profile so you stay on the person. Use **Save Only**, **Save & Pending Approval**, **Save & Approve**, or **Save & Reject**. Saving closes the dialog, reloads only the **Forms** tab (same season and scroll), and shows a toast such as **Saved.**, **Set to Pending Approval.**, **Approved.**, or **Rejected.** When the current table has more than one response, the dialog also shows **N of M**, **Previous**, and **Next** so you can walk those responses in table order. If the open response has unsaved edits, **Previous** / **Next** asks **Discard your changes to this response?** with **Discard** / **Keep editing**. Hold Ctrl, Cmd, or Shift (or middle-click) to open the full page in a new tab instead. **PDF** and **Parent link** still open in a new tab.
 
     - Open the gear menu on a form row to **Reset to In Progress**, **Approve**, **Pending Approval**, **Reject**, or **Delete**. **Approve** asks **Approve this form?** with **Set their account status to** (**Active**, **Pending**, **Inactive**, or **Leave as is**), then **Yes, approve**. **Reject** names the person and form, asks for account status (**Archived** only defaults on a main registration form; otherwise **Leave as is**), can warn about guardians, and takes an optional reason, then **Yes, reject**. See [Forms](/forms#change-status-and-open-a-response).
 

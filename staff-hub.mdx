@@ -20,7 +20,9 @@ You still build and review the staff application itself on **Forms**. See [Staff
 
 Staff Hub is available from **Admin → Staff Hub**. You need the **Staff Hub** permission (under the **Admin** category). Administrators get it by default.
 
-When it loads, you see a **Season** filter, summary tiles (five by default; more when **Returning** or **Submitted** appears), and a roster table of staff for the seasons in the filter. Name search, **Application status**, export buttons, and pagination sit in the bar above the table.
+When it loads, you see a **Season** filter, summary tiles (five by default; more when **Returning**, **Submitted**, or **Hired** appears), and a roster table of staff for the seasons in the filter. Name search, **Application status**, export buttons, and pagination sit in the bar above the table.
+
+When staff finished your main staff application before that form's **Staff season assignment** was turned on, they can have no **Application Status** and stay out of **Submitted**. Staff Hub then shows a warning that names how many people are affected, with **Mark them Submitted** (or **Mark all N Submitted**). Confirm with **Yes, mark Submitted**. Each profile gets a note. You need permission to edit profiles for that bulk mark.
 
 ## Filter by season
 
@@ -41,15 +43,17 @@ Above the roster, tiles summarize the current season filter:
 
   - **Returning** - staff whose **Application Status** matches your Returning option. The tile title shows your renamed label when you changed it. This tile appears only when that option exists. Active filter note: **Showing N staff marked Returning. Click the tile again to show everyone.**
 
+  - **Hired** - staff whose **Application Status** is **Hired** or **Full Time** (using your renamed labels when you changed them). This tile appears only when those options exist on **Application Status**. Active filter note: **Showing N staff marked Hired. Click the tile again to show everyone.**
+
   - **Ready for Offer** - staff whose **Application Status** is one you marked as ready, and who still have no contract for the seasons in the filter (or, with no season filter, for any season that has not ended). Use the gear on this tile (**Choose which statuses count as Ready for Offer**) to open **Ready for Offer statuses**. Helper text: **Staff with one of these statuses and no contract for the season count as Ready for Offer.** Pick statuses, then **Save**. Until you save at least one status, the tile stays at zero and clicking it opens the same modal. Active filter note: **Showing N staff with a Ready for Offer status and no contract yet. Click the tile again to show everyone.**
 
-  - **Awaiting Forms** - staff who already have a signed contract and still have required staff forms unfinished. Required forms are the ones you connect for each season in **Staff Hub Settings**. In the Forms panel, those forms show a **Required** badge. Red statuses such as Rejected, DNR, or Fired are left out of this count. Active filter note: **Showing N staff with a signed contract who still have required forms to finish. Click the tile again to show everyone.**
+  - **Awaiting Forms** - staff who still have required staff forms unfinished. Required forms are the ones you connect for each season in **Staff Hub Settings**. In the Forms panel, those forms show a **Required** badge. A signed contract is not required for this count. Red statuses such as Rejected, DNR, or Fired are left out. Active filter note: **Showing N staff who still have required forms to finish. Click the tile again to show everyone.**
 
-  - **Contracts Sent** - the number of contracts sent to staff in the filter.
+  - **Contracts Sent** - the number of contracts sent to staff in the filter. Shown only when the **Contracts Module** is on.
 
-  - **Total Signed** - the number of signed contracts.
+  - **Total Signed** - the number of signed contracts. Shown only when the **Contracts Module** is on.
 
-  - **Signed This Week** - contracts signed in the last seven days.
+  - **Signed This Week** - contracts signed in the last seven days. Shown only when the **Contracts Module** is on.
 </Card>
 
 Tile counts reflect the full season filter until you apply a profile-field filter (below). Name search does not change the tiles. Click a tile to filter the roster to that group, and click it again to show everyone. With no tile filter on, the note above the roster says **Click a tile above to filter this list.** This browser remembers your tile choice. Clicking **Ready for Offer** or **Returning** also sets the **Application status** filter to match.
@@ -101,7 +105,7 @@ Each staff member is one row. From left to right, the roster shows:
 
 - **Forms** - **Started** and **Completed** counts. When the person's application collects references, a **References** done/total line appears too. Click the cell to expand a panel: **References** first (**View answers**, **Resend**, and the row menu for change email, remove, and reopen when you have **Forms** tab access), then each staff form by season with its status. A season with no forms shows **No staff forms for this season.** with **Pick them in Staff Hub Settings**. See [References](/references#track-references-on-a-profile) and [See form progress for one person](#see-form-progress-for-one-person).
 
-- **W-4** / **I-9** / **W-4 & I-9** - hiring document status when [W-4 collection](/w4-collection) or [I-9 verification](/i9-verification) is on (I-9 also needs the **I-9 Records** permission). Download the filled PDF from the cell once a form is signed. On a W-4 line that still shows **Not requested**, click **Send** to request that one person without using the bulk bar. If they already have a W-4 open, **Request W-4** offers **Email the link again** instead of creating a second request. See [W-4 collection](/w4-collection#email-the-link-again-when-a-w-4-is-already-open).
+- **W-4** / **TD1** / **I-9** / combined headers such as **W-4 & I-9** or **TD1 & I-9** - hiring document status when [W-4 collection](/w4-collection), [TD1 collection](/td1-collection), or [I-9 verification](/i9-verification) is on (I-9 also needs the **I-9 Records** permission). Canadian camps with the tax module on see **TD1** instead of **W-4**. Download the filled PDF from the cell once a form is signed. On a W-4 or TD1 line that still shows **Not requested**, click **Send** to request that one person without using the bulk bar. If they already have one open, **Request W-4** or **Request TD1** offers **Email the link again** instead of creating a second request. See [W-4 collection](/w4-collection#email-the-link-again-when-a-w-4-is-already-open) and [TD1 collection](/td1-collection).
 
 - **Contracts** - a **Total / Sent / Signed** rollup. Click it to expand the contract history and the send-a-contract panel.
 
@@ -126,8 +130,8 @@ Open **Staff Hub Settings** (top right) to control the dashboard:
     When **Application Status** has options, use **Keep these statuses at season close** (it reads **None** when empty). Helper text: **When you close a season, Hired staff become Returning, staff still Returning from last time are cleared, and every other Application status is cleared. Pick the statuses that should stay as they are. Full Time always stays. DNR, Fired and Dismissed always stay too: nothing changes them automatically, and changing one here asks you to confirm.** **Full Time**, **DNR**, **Fired**, and **Dismissed** stay checked and cannot be unchecked. Changing someone who is **DNR**, **Fired**, or **Dismissed** still asks you to confirm; changing **Full Time** does not. **Full Time** also counts like **Hired** for putting the staff season on the profile. If you have never saved a choice, Campium keeps common do-not-rehire options by default when they exist.
   </Step>
 
-  <Step title="Set W-4 and I-9 automatic requests" icon="file-text" title-type="p">
-    When **W-4 collection** is on, use **Request a W-4 automatically** to pick the Application Status values that send a W-4 request (it reads **By hand only** when empty). Moving someone to an unselected value cancels a W-4 they have not signed. Optionally check **Also collect New York Form IT-2104**. When **I-9 verification** is on and you have **I-9 Records**, use **Request an I-9 automatically** the same way. See [W-4 collection](/w4-collection) and [I-9 verification](/i9-verification).
+  <Step title="Set W-4 or TD1 and I-9 automatic requests" icon="file-text" title-type="p">
+    When **W-4 collection** is on, use **Request a W-4 automatically when Application Status becomes...** to pick the Application Status values that send a W-4 request (it reads **By hand only** when empty). Moving someone to an unselected value cancels a W-4 they have not signed. Optionally check **Also collect New York Form IT-2104**. Canadian camps with **TD1 collection** on see **Request a TD1 automatically when Application Status becomes...** instead, plus **Province for TD1**. When **I-9 verification** is on and you have **I-9 Records**, use **Request an I-9 automatically** the same way. See [W-4 collection](/w4-collection), [TD1 collection](/td1-collection), and [I-9 verification](/i9-verification).
   </Step>
 
   <Step title="Choose when staff are hired" icon="check-circle" title-type="p">
@@ -229,7 +233,7 @@ To send a contract:
 To send the same template to several people, use the roster checkboxes instead of opening each row.
 
 1. Check the box on each staff row you want, use the header checkbox for **Select all staff on this page**, or (when offered) **Select all N matching** for everyone in the current filter across pages.
-2. A bar appears with **N selected** (or **N selected across all pages**), **Send contracts**, **Clear**, and an export for the selected staff. Depending on your permissions and modules, it also shows **Send email**, **Send text**, **Resend references**, **Request W-4**, and **Request I-9**. When your **Application Status** profile field has options, the bar also includes **Set Application Status**. **Send email** and **Send text** need **Manage Email**.
+2. A bar appears with **N selected** (or **N selected across all pages**), **Send contracts**, **Clear**, and an export for the selected staff. Depending on your permissions and modules, it also shows **Send email**, **Send text**, **Resend references**, **Request W-4** or **Request TD1**, and **Request I-9**. When your **Application Status** profile field has options, the bar also includes **Set Application Status**. **Send email** and **Send text** need **Manage Email**.
 3. Click **Send contracts**. The **Send contract** modal opens (title becomes **Send contracts** when more than one person is selected). With everyone matching selected, confirm sending that template to N people across all pages, with **Send contracts** / **Cancel**.
 4. Choose a **Contract template** and **Season**.
 5. Review **Will be emailed** (across-pages wording when applicable). Anyone who already has that template for that season appears under **Already have this contract for this season** and is skipped.
@@ -281,6 +285,10 @@ You need the **Staff Hub** permission. The dropdown appears only when the staff 
 
   <Card title="W-4 collection" href="/w4-collection" icon="file-text" horizontal="false">
     Collect federal W-4s (and optional New York IT-2104) from Staff Hub.
+  </Card>
+
+  <Card title="TD1 collection" href="/td1-collection" icon="file-text" horizontal="false">
+    Collect federal and provincial TD1s from Staff Hub (Canadian camps).
   </Card>
 
   <Card title="I-9 verification" href="/i9-verification" icon="file-text" horizontal="false">
