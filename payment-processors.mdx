@@ -10,6 +10,8 @@ A payment processor is a third-party service that handles the actual movement of
 
 Campium integrates with payment processors, but processor-specific details such as settlement timing, fees, and transaction behavior depend on the provider you use. For those details, refer to the documentation for your specific payment processor.
 
+When Finix or Payabli needs something from you on the merchant application (or the application was not approved), **Dashboard** can show a banner with **Open your application**, using the same flags as the header merchant indicator. See [Dashboard](/dashboard#merchant-application-banner).
+
 <Callout kind="info" collapsed="false">
   Campium supports multiple processors, and the one your camp uses is set per camp. Your camp may be on Payabli, USIO, Finix, Payconex, Paysafe, NMI, or Stripe. Because of this, ACH timing, refund handling, and settlement windows depend on which processor your camp uses. The settlement details below are specific to Finix and do not apply if your camp is on a different processor.
 </Callout>

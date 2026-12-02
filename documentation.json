@@ -798,6 +798,11 @@
                 "icon": "file-text"
               },
               {
+                "title": "TD1 collection",
+                "path": "td1-collection",
+                "icon": "file-text"
+              },
+              {
                 "title": "I-9 verification",
                 "path": "i9-verification",
                 "icon": "file-text"
