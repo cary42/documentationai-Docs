@@ -17,7 +17,7 @@ You need an **admin** login to turn the module on or off. Turning it off stops n
 
 Card description: **Collect a signed federal TD1, and the provincial TD1 when it is needed, from each staff member you hire. Staff fill them out on the portal, and you download the filled CRA forms from Staff Hub.**
 
-Quebec uses its own provincial form, so it is not offered under **Province for TD1**.
+Quebec is offered under **Province for TD1**. Staff who work in Quebec fill out the federal TD1 only. Campium does not collect Quebec's provincial form (TP-1015.3-V); gather that outside Campium when you need it.
 
 ## Set automatic requests and province
 
@@ -25,7 +25,7 @@ Quebec uses its own provincial form, so it is not offered under **Province for T
 2. Open **Staff Hub Settings**.
 3. Under **Request a TD1 automatically when Application Status becomes...**, pick one or more **Application Status** values. With nothing picked, the control reads **By hand only**.
 4. Helper text: when you set someone's Application status to a selected choice, they get an email asking them to fill out a TD1 for their Staff Hub season. Moving them to an unselected choice cancels a TD1 they have not signed yet. Leave it empty to request TD1s only by hand.
-5. Under **Province for TD1**, pick the province your staff work in (default can read **Same as your camp's address** with your camp's province). Helper text: **The province your staff work in. When someone's federal TD1 claim is more than the basic personal amount, they also fill out this province's TD1, and you download it from the same cell. Each TD1 also collects their social insurance number (SIN). Quebec uses its own form, so it is not listed.**
+5. Under **Province for TD1**, pick the province your staff work in (default can read **Same as your camp's address** with your camp's province). Helper text: **The province your staff work in. When someone's federal TD1 claim is more than the basic personal amount, they also fill out this province's TD1, and you download it from the same cell. Each TD1 also collects their social insurance number (SIN). If your staff work in Quebec, they fill out the federal TD1 only; collect Quebec's own form (TP-1015.3-V) outside Campium.**
 6. Click **Save Settings** (or wait for automatic save, depending on your Staff Hub Settings panel).
 
 If the camp address has no usable province and you have not picked one yet, Staff Hub can warn you to choose a province before TD1 requests can use a provincial form.
@@ -51,6 +51,8 @@ If you request a TD1 for someone who already has one open, Campium does not crea
 ## Track status in Staff Hub
 
 When TD1 collection is on, the roster shows a **TD1** column (or **TD1 & I-9** when I-9 is also visible). Column tip: each person's federal TD1, and the provincial TD1 when their claim needs one. A temporary social insurance number (SIN) shows its expiry date here.
+
+Staff Hub also shows a **SIN expiring** tile when TD1 collection is on for a Canadian camp. Tip: **Staff whose SIN on their latest TD1 has expired or expires in the next 30 days.** Click the tile to filter the roster, then use **Request a new TD1 from them** (or **Request a new TD1 from all N**) to send a bulk request. See [Staff Hub](/staff-hub#read-the-summary-metrics).
 
 Status badges include **Requested**, **In progress**, **Signed, SIN pending**, **Signed**, **Downloaded**, and **Signed, SIN deleted**. A person with no TD1 shows **Not requested** with **Send** when TD1 collection can request.
 

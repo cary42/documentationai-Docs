@@ -1,6 +1,6 @@
 ---
 title: "Inquiry Forms"
-description: "Build website inquiry forms, embed them on your site, review submissions, and start a lead email sequence."
+description: "Build website inquiry forms, embed them on your site, track visitors and lead activity, review submissions, and start a lead email sequence."
 ---
 
 Inquiry Forms are the forms you put on your website so families can ask about camp. Each submission can create a lead, email your staff, and optionally start an email sequence.
@@ -18,6 +18,7 @@ The **Your forms** table shows:
 | Column | What it shows |
 | --- | --- |
 | **Form** | Form name (staff-only). A **Default** badge marks the form older embed codes still show. |
+| **Visitors** | People who loaded the form on your website (script embed). Title: **People who loaded the form on your website, counted from December 2, 2026. The iframe embed code is not counted.** |
 | **Submissions** | How many people have submitted |
 | **Last submission** | Date of the latest submission, or **Never** |
 | **Embed** | **Copy Code** for the recommended script embed |
@@ -90,9 +91,13 @@ The **Submissions** tab lists:
 | **Name** | Links to the profile when one exists |
 | **Email** | Address they entered |
 | **Outcome** | **New lead**, **Already a lead**, or **Existing person** |
-| **Answers** | **View** to open their answers |
+| **Source** | Where the visit came from (for example a campaign label, **Google Ads**, **Facebook**, or **Direct**). Blank visits can show **Unknown**. |
+| **Confirmation** | Confirmation status for that submission |
+| **Actions** | **View** for answers, **Resend** when allowed, and **Activity** when a profile exists |
 
 Empty state: **Nobody has used this form yet. Put it on your website from the Embed tab.**
+
+**Activity** opens **Lead Activity** for that person: where they first came from, pages and forms they viewed, each inquiry, confirmation and sequence emails, and their first registration. You can also open it from the profile header as **Lead activity** when the person inquired. See [Profiles](/profiles#lead-activity).
 
 ## Embed on your website
 
@@ -100,6 +105,7 @@ On the **Embed** tab:
 
 1. Prefer **Recommended: script**. Click **Copy Code** and paste it where the form should appear. Helper: **Paste this where you want the form on your website. It sizes itself to fit the form.**
 2. Use **iframe** if your website builder does not allow scripts. Change the height if the form is cut off.
+3. Optional: **Optional: track visits on your whole website**. Helper: **Paste this into the header of every page of your website, once. Each lead's Activity then shows the pages they viewed before and after they inquired, and where they first came from. It saves an anonymous visitor ID in the visitor's browser, so mention it in your website's privacy or cookie notice.**
 
 Both the script embed and the iframe code are meant to show on your camp website (including pages on another domain). If an older embed looked blank inside a frame, copy the code again from **Embed** and replace what is on your site.
 

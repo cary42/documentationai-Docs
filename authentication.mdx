@@ -373,6 +373,12 @@ Use these expandable sections to quickly diagnose and resolve the most common au
   </Expandable>
 </ExpandableGroup>
 
+## Admin idle timeout
+
+On campiumdb.com, an idle session signs you out after the idle limit (90 minutes for most staff, 12 hours for some longer sessions). Two minutes before that, classic admin shows **Still there?** with body **For your security, you will be signed out in 2 minutes. Anything you have not saved will be lost.** Choose **Stay signed in** to keep working, or **Not now**.
+
+If the timeout does sign you out, Campium sends you to sign-in with a return link for the page you had open on that tab, so signing back in lands you there. Activity in another open admin tab can push the prompt later. The Preview layout does not show this prompt yet.
+
 ## Staff two-step sign-in
 
 On campiumdb.com, staff with payment, refund, or health access set up a second step after their password (passkey, authenticator app, or text message). Manage methods, recovery codes, and remembered browsers from your name menu → **Settings** → **Sign-in security**. Setup must be finished by **November 25, 2026** to keep that access. The parent portal does not use two-step sign-in.
