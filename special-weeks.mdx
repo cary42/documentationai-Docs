@@ -162,7 +162,7 @@ On a session's edit form, under **Dates and schedule**, use **Weeks families can
 - The count of weeks you pick must be at least **Number of weeks**. If it is short, Campium refuses the save with a message that names both counts.
 - **Copy Session** and season copy carry the allowed weeks. Season copy also keeps each session's **Number of weeks** (it no longer resets every session to 1).
 
-Parents registering for that session only see the weeks you allow. When the allowed set matches **Number of weeks**, Campium can pre-check those weeks. Under the week boxes they also see: **To request changes, contact the camp. If you're unsure, just select and continue.** Saving a different week set is refused with **Pick only the weeks your session runs.**
+Parents registering for that session only see the weeks you allow. When the allowed set matches **Number of weeks**, Campium pre-checks those weeks and locks them so the family cannot uncheck them. Under the week boxes they also see **To request changes, contact the camp.** When Campium has turned on **Special Weeks: "I'm not sure which weeks yet"** for your camp, that note can also point families to the unsure checkbox (see [I'm not sure which weeks yet](#im-not-sure-which-weeks-yet)). Without that option, the note still ends with **If you're unsure, just select and continue.** Saving a different week set is refused with **Pick only the weeks your session runs.**
 
 When a family picks more than one session and any selected session has no week limit (blank **Weeks families can pick**), every week for the season is offered. A restricted session no longer limits the other unrestricted sessions in the same pick.
 
@@ -182,7 +182,19 @@ Week checkboxes start disabled with the help text **Select a session first.** Af
 - The hint under Continue counts down, for example **Select 1 more week to continue.** When the count is right, the hint clears.
 - If they try to check another week after reaching the required count, Campium explains how to swap: **You've already picked all 4 weeks. Uncheck one to choose a different week.** (For a 1-week session: **You've already picked your week. Uncheck it to choose a different week.**)
 - Saving with the wrong count still shows **Select exactly N weeks.**
-- When a session's **Number of Weeks** equals every dated week for the season (or every week that session allows), Campium checks every available week for the family automatically. The help text becomes **This session covers all 8 weeks, so every week is selected for you.** (For a one-week season: **This session covers the only week, so it's selected for you.**) If the family unchecks a week, the ordinary count copy returns, and Campium does not re-check weeks for them after that.
+- When a session's **Number of Weeks** equals every dated week for the season (or every week that session allows), Campium checks every available week for the family automatically and locks the boxes. The help text becomes **This session covers all 8 weeks, so every week is selected for you.** (For a one-week season: **This session covers the only week, so it's selected for you.**) Trying to uncheck a locked week is undone right away.
+
+### I'm not sure which weeks yet
+
+When Campium has turned on **Special Weeks: "I'm not sure which weeks yet"** for your camp (off by default), families who still need to choose weeks see a checkbox labeled **I'm not sure which weeks yet**. It appears only when the selected session leaves a real choice (more weeks on offer than **Number of weeks**). Full-cover sessions such as 1st 4 / 2nd 4 / Full stay locked as above and do not show the checkbox.
+
+Checking it:
+
+1. Picks the first N weeks on offer for that session and locks them.
+2. Updates the help text to **We've picked the first N weeks for now. The camp will follow up with you to confirm.**
+3. Adds a profile note on the camper: **Weeks to confirm: the family checked "I'm not sure which weeks yet" at registration, so the first weeks were picked for them.** Your office can change the weeks later on the camper **Sales** tab.
+
+The note under the week boxes then reads: **To request changes, contact the camp. If you're unsure, check "I'm not sure which weeks yet" and we'll pick the first weeks for you until the camp follows up.**
 
 Staff see the same weeks block in form **Preview** and in Guided setup under **Preview → Sessions selection**, so you can verify the count gate before families register.
 
