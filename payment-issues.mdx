@@ -26,9 +26,15 @@ Each tab badge shows that tab's count. The dashboard **Payment Follow-up** badge
 
 On every tab, **Send Message** (needs **Manage Email**) opens the shared Email / Text modal for the families on that tab. Default email subject: **About Your Camp Payment**. Default text: **Please log in to your camp account to review your payment. Reply STOP to opt out.** On **No payment method**, the defaults stay the payment-method wording for that tab.
 
+On **Everyone** and **ACH return**, you can tick family rows (including select-all). When any rows are ticked, the button reads **Message selected (N)** and only those families are in the Email / Text modal. Clear the ticks to message everyone on the tab again.
+
+### Returned payment (ACH return)
+
+On the **ACH return** tab, the **Returned payment** column shows the bank payment that came back (date, amount, and return reason under it). Click it to open that return on **Financials → ACH Returns & Rejects** (filtered to that payment, with **Showing one return. Show all returns**). See [ACH returns](/ach-returns).
+
 ### Family Note column
 
-Payment Follow-up tables include a **Note** column after **Balance** (the family's Accounts Receivable note). Click **Add note** or the existing note to edit. Classic opens **Family note** with **Save** / **Cancel**. The same note appears on [Payment Plans](/system-report-payment-plans), [Nothing scheduled](/system-report-scheduled-payments-missing), [Schedule at risk](/system-report-family-scheduled-payments), and related money lists, so one note serves the whole follow-up workflow.
+Payment Follow-up tables include a **Note** column after **Balance** (the family's Accounts Receivable note). Click **Add note** or the existing note to edit. Classic opens **Family note** with **Save** / **Cancel**. The same note appears on each family member's profile as **Family Note**, and on [Payment Plans](/system-report-payment-plans), [Nothing scheduled](/system-report-scheduled-payments-missing), [Schedule at risk](/system-report-family-scheduled-payments), and related money lists, so one note serves the whole follow-up workflow. See [Profiles](/profiles#family-note).
 
 ## Where to find it
 
@@ -72,7 +78,7 @@ For several links, CampiumDB shows a count on the right when there is something 
 - Some links intentionally never show a badge, even when the report contains records.
 
 <Callout kind="info" collapsed="false">
-  These links do not show count badges by design: **Payment plans**, **Card updates – families with failed payments**, and the **scheduled payment email log**. Open those items from the card when you need the full list.
+  These links do not show count badges by design: **Payment plans** and the **scheduled payment email log**. Open those items from the card when you need the full list. **Card Updates – Families with Failed Payments** is no longer listed under System Reports; open it from a card-update staff email, Sage, or a saved link when you still need that list. See [Payment Method Updates](/system-report-payment-method-updates-families-with-failed-payments).
 </Callout>
 
 ## Held by pending camper

@@ -1,11 +1,11 @@
 ---
 title: "Inquiry Forms"
-description: "Build website inquiry forms, embed them on your site, track visitors and lead activity, review submissions, and start a lead email sequence."
+description: "Build website inquiry forms under Leads, track visitors and conversion rate, review submissions by source, and embed forms with optional site-wide visit tracking."
 ---
 
 Inquiry Forms are the forms you put on your website so families can ask about camp. Each submission can create a lead, email your staff, and optionally start an email sequence.
 
-You need the **Site Settings** permission. Open **Admin → Inquiry Forms**.
+Inquiry Forms are part of the **Campium CRM** add-on. You need the **Site Settings** permission. Open **Leads → Inquiry Forms**. Without Campium CRM, that path opens the [Leads](/leads) teaser so you can add the add-on. Public website forms and inbound inquiries keep working either way.
 
 Subtitle on the page: **Forms you put on your website to collect inquiries**.
 
@@ -13,19 +13,26 @@ These are separate from portal **Forms** (registration and paperwork). Portal fo
 
 ## Your forms list
 
+Above the table, choose a range for **Visitors**, **Submissions**, and **Rate**: **Last 30 days**, **This season** (when a season resolves; the label can include the season name), or **All time**. **Last submission** always covers all time.
+
 The **Your forms** table shows:
 
 | Column | What it shows |
 | --- | --- |
 | **Form** | Form name (staff-only). A **Default** badge marks the form older embed codes still show. |
-| **Visitors** | People who loaded the form on your website (script embed). Title: **People who loaded the form on your website, counted from December 2, 2026. The iframe embed code is not counted.** |
-| **Submissions** | How many people have submitted |
+| **Visitors** | People who loaded the form on your website (script embed) in the range. Title explains that counting starts from the form's first counted visit (or the range start, whichever is later). The iframe embed code is not counted. |
+| **Submissions** | How many people have submitted in the range |
+| **Rate** | Submissions divided by visitors in the range. **None** when there are no visitors. Hover for the tip (for example **No visitors in this range.** or the counted-from date). |
 | **Last submission** | Date of the latest submission, or **Never** |
-| **Embed** | **Copy Code** for the recommended script embed |
+| **Actions** | **Duplicate** and **Copy Code** for the recommended script embed |
 
 Click **New Form** to create another form. Enter a **Name** (required). Helper text: **Only you and your staff see this name.**
 
 On a form's row, use **Duplicate** to open **Duplicate Form**. Enter a **Name** (prefilled as **Copy of** the source name). Helper text: **The new form starts with the same fields, look, after-submit setup and lead settings as** the source form. **It gets its own embed code.** Confirm with **Duplicate Form**.
+
+### Optional: track visits on your whole website
+
+Below the list, the panel **Optional: track visits on your whole website** has **Copy Code**. Helper: **Paste this into the header of every page of your website, once. It covers all your forms. Each lead's Activity then shows the pages they viewed before and after they inquired, and where they first came from. It saves an anonymous visitor ID in the visitor's browser, so mention it in your website's privacy or cookie notice.** Toast after copy: **Copied. Paste it into the header of every page of your website.** The Embed tab points here instead of offering a separate per-form site snippet.
 
 ## Edit a form
 
@@ -75,13 +82,15 @@ Optionally turn on **Also email them**. Helper: **Sends this email to the addres
 - **Mark where they came from** (optional): pick a profile field, or **Don't mark it**, then set a **Value** (for example Lead source = Rentals page).
 - **Start this email sequence**: pick a sequence, or leave **Your "New lead" sequences, as usual**. New leads from this form get the sequence you pick here instead of your usual New lead sequences, so nobody gets both. People who are already customers never get it. Session sequences are not listed.
 
-If Email Sequences are not on for your camp, the page says to contact Campium support. If the module is on but you have no lead-friendly sequences yet, create one under **Communications → Sequences** that starts on **New lead** or **Added from a list**, then pick it here. See [Sequences](/email-sequences).
+If Email Sequences are not on for your camp, the page says to contact Campium support. If the module is on but you have no lead-friendly sequences yet, create one under **Communications → Sequences** (or **Leads → Lead Sequences**) that starts on **New lead** or **Added from a list**, then pick it here. See [Sequences](/email-sequences).
 
 A live **Preview** sits beside the settings. **Open saved form** opens the public form in a new tab.
 
 Use **Save** on the action bar. **Make Default** marks this form for older embed codes. **Delete** removes a non-default form.
 
 ## Submissions
+
+Above the submissions list, **Leads by source** summarizes every inquiry from this form by where the family first came from: **Source**, **Inquiries**, **Registered**, **Rate**, plus a **Total** row. Helper: **Every inquiry from this form, by where the family first came from.**
 
 The **Submissions** tab lists:
 
@@ -97,7 +106,7 @@ The **Submissions** tab lists:
 
 Empty state: **Nobody has used this form yet. Put it on your website from the Embed tab.**
 
-**Activity** opens **Lead Activity** for that person: where they first came from, pages and forms they viewed, each inquiry, confirmation and sequence emails, and their first registration. You can also open it from the profile header as **Lead activity** when the person inquired. See [Profiles](/profiles#lead-activity).
+**Activity** opens **Lead Activity** for that person: where they first came from, pages and forms they viewed, each inquiry, confirmation and sequence emails, and their first registration. You can also open it from a family profile as **Lead activity** when Campium CRM is on. See [Profiles](/profiles#lead-activity).
 
 ## Embed on your website
 
@@ -105,7 +114,7 @@ On the **Embed** tab:
 
 1. Prefer **Recommended: script**. Click **Copy Code** and paste it where the form should appear. Helper: **Paste this where you want the form on your website. It sizes itself to fit the form.**
 2. Use **iframe** if your website builder does not allow scripts. Change the height if the form is cut off.
-3. Optional: **Optional: track visits on your whole website**. Helper: **Paste this into the header of every page of your website, once. Each lead's Activity then shows the pages they viewed before and after they inquired, and where they first came from. It saves an anonymous visitor ID in the visitor's browser, so mention it in your website's privacy or cookie notice.**
+3. For whole-site visit tracking, use the one header code on **Inquiry Forms** (**Optional: track visits on your whole website**), not a separate code per form.
 
 Both the script embed and the iframe code are meant to show on your camp website (including pages on another domain). If an older embed looked blank inside a frame, copy the code again from **Embed** and replace what is on your site.
 
@@ -115,6 +124,7 @@ You can also **Copy Code** from the list without opening the form.
 
 ## Related guides
 
+- [Leads](/leads) for Campium CRM, Overview, and All Leads
 - [Sequences](/email-sequences) for New lead and Added from a list sequences
 - [Forms](/forms) for portal registration and paperwork forms
 - [Profile Fields](/profile-fields) for fields you can save inquiry answers into

@@ -748,6 +748,11 @@
                 "icon": "file-text"
               },
               {
+                "title": "Leads",
+                "path": "leads",
+                "icon": "user-plus"
+              },
+              {
                 "title": "Inquiry Forms",
                 "path": "inquiry-forms",
                 "icon": "file-text"
