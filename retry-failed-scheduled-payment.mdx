@@ -76,7 +76,7 @@ If the **Retry** button is disabled, add a payment method in **Payment Methods**
 
 </Callout>
 
-If the saved card is expired, closed, or otherwise cannot be charged again, that method is left out of the **Retry** picker. Families see: **This payment method can't be used for this payment. Choose a different one, or add it again.** Add a new method or update the existing one before you retry.
+If the saved card is expired, closed, or otherwise cannot be charged again, that method is left out of the **Retry** picker. Families see: **This payment method can't be used for this payment. Choose a different one, or add it again.** Add a new method or update the existing one before you retry. On **Finix**, a decline mapped as a closed account or an invalid card number removes that card from the family's methods right away (the same way a dead bank account comes off file). Expired cards stay on file for the card updater.
 
 While a failed scheduled payment is still open, the control that adds a card or bank account can read **Save and retry $X** instead of **Register Card** or **Save Credit Card**. Saving that method also retries the oldest failed charge. On Finix, a card that failed CVV verification shows **Enter Card Again** and cannot be used for **Retry** until the family enters the card again with the correct security code.
 
@@ -103,7 +103,7 @@ While a failed scheduled payment is still open, the control that adds a card or 
   </Step>
 </Steps>
 
-You can retry with a different method than the one that originally failed. For example, you can switch from a declined card to a bank account.
+You can retry with a different method than the one that originally failed. For example, you can switch from a declined card to a bank account. When that parent retry succeeds, Campium moves the family's other pending charges that were still on the failed method to the method that just worked, and makes that method primary. A failed retry leaves the original method in place.
 
 ## Staff: retry from a family profile
 
@@ -210,7 +210,7 @@ You can also delete a failed scheduled payment with the **Delete This Record** i
 | Related report | Use |
 | --- | --- |
 | **Payment Follow-up → Schedule at risk** | Find families whose scheduled charges may need attention |
-| **Card Updates – Families with Failed Payments** | Find families who updated payment methods after failures |
+| **Card Updates – Families with Failed Payments** | Find families who updated payment methods after failures (not listed under System Reports; open from a card-update email or saved link) |
 
 ## What happens when you retry
 
@@ -302,5 +302,5 @@ Camp staff do not see **Clear lock**. If retries keep failing without a clear pr
 | Family retries their own failed charge | Parent portal → **Account** → **Payment Methods** → **Failed Payments** |
 | Staff retries one family's failed charge | Admin portal → **Profile** → **Sales** → **retry** on the failed line |
 | Staff retries from a list of failed charges | Admin portal → **Reports** → **System Reports** → **Scheduled Payments** → **Retry payment** icon |
-| Staff reviews families who updated cards after failures | **Reports** → **System Reports** → **Card Updates – Families with Failed Payments** |
+| Staff reviews families who updated cards after failures | Open **Card Updates – Families with Failed Payments** from a card-update staff email or saved link (not in the System Reports list) |
 | Staff emails a family about a failed charge | Profile or **Scheduled Payments** → send email icon |
