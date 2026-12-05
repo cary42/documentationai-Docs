@@ -90,12 +90,12 @@ While a failed scheduled payment is still open, the control that adds a card or 
   </Step>
   <Step title="Submit the retry" icon="play-circle">
 
-  Click **Retry**, then confirm. The prompt names the amount and the method you selected.
+  Click **Retry**, then confirm. The prompt names the amount and the method you selected (for example **Retry this $X payment using** that method **?**). When the method is different from the failed one and remaining scheduled payments will move with it, the confirm continues: **Your other scheduled payments will also move to it, and it will become your main payment method.**
 
   </Step>
   <Step title="Review the result" icon="check-circle">
 
-  The page shows **Payment Retry Successful!** or **Payment Retry Failed**.
+  Success can read **Payment was successful**, or when remaining scheduled payments moved: **Payment was successful. Your next scheduled payment will also use your** card or bank account **ending in ####, and it is now your main payment method.** (or **Your next N scheduled payments…** when more than one moved). Failure wording stays on the page when the retry does not go through.
 
   - **Success** - the charge went through, and the row disappears after the page refreshes.
   - **Failure** - the processor declined the charge again. Read the error and any next-step line, update the payment method if needed, and retry again or contact your camp office.

@@ -125,7 +125,7 @@ The header gives you a quick snapshot of who you are looking at:
 
 ### Lead activity
 
-When Campium CRM is on and someone in this family inquired through an [Inquiry Form](/inquiry-forms), the header shows **Lead activity** (or **Lead activity (Name)** when you are viewing another family member than the person who inquired). The **Lead Activity** page lists where they first came from, pages and forms they viewed on your site, each inquiry, confirmation and sequence emails, and their first registration. The same **Activity** link appears on the form's **Submissions** tab. Without Campium CRM, the link is hidden. See [Leads](/leads).
+When Campium CRM is on, you have the **Leads** permission, and someone in this family inquired through an [Inquiry Form](/inquiry-forms), the header shows **Lead activity** (or **Lead activity (Name)** when you are viewing another family member than the person who inquired). The **Lead Activity** page lists where they first came from, pages and forms they viewed on your site, each inquiry, confirmation and sequence emails, and their first registration. The same **Activity** link appears on the form's **Submissions** tab. Without Campium CRM or without **Leads**, the link is hidden. See [Leads](/leads).
 
 ### Family Note
 
@@ -301,7 +301,7 @@ On a family profile, each adult in the family list also has a small **Login** ba
 
 ### Campium admin (**Log in as** staff)
 
-To open Campium as another staff member at your camp (not the parent portal), use **Log in as** followed by their first name. That button appears only when your role has **Log in as staff** (under **Administration** in **Admin → Roles & permissions**; off by default), you are not already signed in as someone else or previewing a role, and their role does not hold permissions yours lacks.
+To open Campium as another staff member at your camp (not the parent portal), use **Log in as** followed by their first name. That button appears only when your role has **Log in as staff** (under **Administration** in **Admin → Roles & Permissions**; off by default for most roles, while the **Administrator** role always holds it), you are not already signed in as someone else or previewing a role, and their role does not hold permissions yours lacks.
 
 The session opens in a new tab on a separate host so your own login stays put. A banner shows **Signed in as** their name and that changes are recorded under you. Click **End session** on the banner when you are done. You cannot reach their password, two-step, or passkey pages, password and account-settings saves are blocked, and you stay locked to your camp. The visit is listed on their **Logins** tab.
 
@@ -616,6 +616,10 @@ Each tab focuses on a different part of the person’s record. Use these section
     - If the camper cannot open the form yet: their first name plus **can't open this form right now.**, with what they would see once they can
 
     Close the modal with **Close**.
+
+    ### Add Session
+
+    On the **Sales** tab, use **Add Session** to enroll someone in a session. When that session's price depends on profile answers that are still missing, Campium shows those fields in the **Add Session** modal (heading such as **Set** the person's **answers and add**) instead of sending you elsewhere. Choose each answer, then **Save and add**. You need **Edit User Data** for the fields you can set in place (same idea as **Fix** on **Availability**).
 
     ### Payment timeline
 
