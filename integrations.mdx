@@ -163,9 +163,15 @@ What sends to Slack:
     Click **Save Settings**, then use **Manual Sync** when needed.
   </Step>
   <Step title="Check status and logs">
-    Use **Connection Status** to verify the link and **View Logs** to review sync history.
+    Use **Connection Status** to verify the link and **View Logs** to review sync history (title **QuickBooks Online - Sync Logs**).
   </Step>
 </Steps>
+
+### Sync Logs
+
+Open **View Logs** from QuickBooks settings (Administrators, with an active connection). Filter by **Sync Type** (**All Types**, or types such as **Customer**, **Invoice**, **Payment**, **Item**, **Canteen deposit**, **Canteen purchase**, or **Cancel credit memo**) and **Status** (**All Statuses**, **Error**, **Success**, **Pending**, or **Skipped**).
+
+On an **Error** row, click **Sync again** to queue that record. When a specific sync type is selected, **Sync again all errors** asks **Yes, sync again**, then queues every error of that type (including canteen refund errors that share those types). Success wording is like **Queued 1 record to sync again. Check back in a few minutes.** or **Queued N records to sync again. Check back in a few minutes.**
 
 If QuickBooks stops accepting syncs (for example an ended QuickBooks subscription or an expired connection), staff see a banner on **Admin → Integrations** and on the **Dashboard**: **QuickBooks has not accepted syncs since** the date it stopped, plus (when any payments are waiting) how many **payments are waiting and will sync after you reconnect.** The link is **Open QuickBooks connection**. Campium also emails your **Contact Email Address** with subject **QuickBooks is not accepting syncs** and the same button. Reconnect from **Admin → Integrations → Configure** next to QuickBooks, or renew the subscription if that is the cause.
 
