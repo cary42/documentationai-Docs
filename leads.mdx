@@ -1,15 +1,15 @@
 ---
 title: "Leads"
-description: "Turn on Campium CRM, review your Leads Overview, and open Inquiry Forms, Lead Sequences, and All Leads."
+description: "Turn on Campium CRM, review lead heat and your Leads Overview, and open Inquiry Forms, Lead Sequences, and All Leads."
 ---
 
-**Leads** is the Campium CRM add-on for website inquiries: forms on your site, follow-up sequences, lead activity, and a funnel overview of visitors through registered families.
+**Leads** is the Campium CRM add-on for website inquiries: forms on your site, follow-up sequences, lead activity, lead heat, and a funnel overview of visitors through registered families.
 
 You need the **Leads** permission (under **Administration** in **Admin → Roles & Permissions**). The **Administrator** role always has it. Without that permission, the **Leads** menu stays hidden.
 
 ## Campium CRM add-on
 
-Without Campium CRM, **Leads** opens a teaser titled **Turn website visitors into campers**, with sample numbers under **Your Leads overview**, **Lead activity**, and **Follow-up sequence: New inquiry**. Sample panels show a **Sample data** badge.
+Without Campium CRM, **Leads** opens a teaser titled **Turn website visitors into campers**, with sample numbers under **Your Leads overview**, **Lead activity**, and **Follow-up sequence: New inquiry**. Sample panels show a **Sample data** badge. The sample **Lead activity** table includes a **Heat** column with example **Hot** and **Warm** badges.
 
 An admin can click **Add for $20/month** (your price may differ). Confirm with wording like **Add Campium CRM for $20 a month?** Your first month runs through a shown date. Non-admins see **Ask an admin at your camp to add Campium CRM** with the monthly price (or **Ask an admin to add it on the Leads page** on locked Inquiry Forms pages). Your public website inquiry form keeps working either way.
 
@@ -56,17 +56,32 @@ When you have sources and forms:
 
 - **Leads by source** - **Source**, **Inquiries**, **Registered**, **Rate**
 - **By form** - Same columns, with a link to **All forms**
-- **Newest inquiries** - **When**, **Name**, **Form**, **Source**, **Outcome**, **Registered**, and **Activity** (opens Lead Activity)
+- **Newest inquiries** - **When**, **Name**, **Form**, **Source**, **Outcome**, **Heat**, **Registered**, and **Activity** (opens Lead Activity)
+
+### Lead heat
+
+With Campium CRM on, each unregistered lead gets a **Hot**, **Warm**, or **Cold** badge from what they did with your emails and website (replies, clicks, return visits, logged calls and tours, and more). Older activity counts for less over about two weeks. Once they register, the badge becomes **Registered** instead of heat.
+
+When any lead in your range has heat, **Overview** shows a **Lead heat** panel. Hint: **From what each lead did with your emails and website. Points fade over two weeks.** Columns: **Heat**, **Not registered yet**, **Leads**, **Registered**, and **Rate** (how often leads that were that hot went on to register).
+
+On **Newest inquiries**, use **Show leads by heat** (**Any heat**, **Hot**, **Warm**, or **Cold**) next to the registered toggle. Empty heat cells show **–**.
+
+Open **Activity** on a row (or **Lead activity** on the profile) for the **Lead heat** card: the score, a breakdown of **What they did** / **When** / **Points** / **Counts now**, **Log it** for a **Call** or **Tour** (optional note), and **Pin Hot** or **Pin Cold** for 14 days (**Remove pin** when pinned). Helper: **A call counts 15 points and a tour 35. A pin changes only the badge your team sees, for 14 days.** Pins do not change sequence heat rules or the conversion-by-heat panel. The same badge appears next to **Lead activity** on the profile.
+
+Staff with **Leads** (or Administrators) can opt in to **Hot lead alerts** under your name (top right) → **Settings → Email Notifications**. See [Account](/account#email-notifications).
+
+On [Lead Sequences](/email-sequences), you can limit a step with **Who gets it** (**Only if the lead is Cold** or **Stop the sequence if the lead is Hot**) and start a sequence with **Lead went Cold**.
 
 ### Newest inquiries
 
-Above the table you can toggle **All (N)** and **Not registered yet (N)**. The full range of newest inquiries is listed (25 per page) with **Previous** / **Next**. When the list is capped: **Showing the newest N of M. Pick a shorter range to see the rest.** When every visible row has registered: **Everyone in this range has registered.**
+Above the table you can toggle **All (N)** and **Not registered yet (N)**, and filter with **Show leads by heat**. The list uses the usual table tools (**Filter**, **Export**, page size, and column visibility). The toolbar shows how many **inquiries** match. When the list is capped: **Showing the newest N of M. Pick a shorter range to see the rest.** When every visible row has registered: **Everyone in this range has registered.**
 
-Tick rows (or select all on the page). With **Manage Email**, **Send Message** opens Email, Text, or **Add to sequence** for everyone still shown by the toggle. When any rows are ticked, the button reads **Message selected (N)** and only those people are included. Clear the ticks to message the full filtered list again.
+Tick rows (or select all matching rows). With **Manage Email**, **Send Message** opens Email, Text, or **Add to sequence** for everyone still shown by the toggle, heat filter, and **Filter** box. When any rows are ticked, the button reads **Message selected (N)** and only those people are included. Clear the ticks to message the full filtered list again.
 
 ## Related guides
 
 - [Inquiry Forms](/inquiry-forms) for building embeds, rate, and Lead Activity
-- [Sequences](/email-sequences) for New lead follow-up emails
-- [Profiles](/profiles#lead-activity) for Lead activity on a family
+- [Sequences](/email-sequences) for New lead and Lead went Cold follow-up emails
+- [Profiles](/profiles#lead-activity) for Lead activity and heat on a family
+- [Account](/account#email-notifications) for **Hot lead alerts**
 - [Dashboard](/dashboard) for the **Leads (parents)** User Stats count
