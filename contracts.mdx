@@ -73,6 +73,8 @@ A template includes:
 <Steps>
   <Step title="Open Contract Templates" icon="folder" title-type="p">
     Go to **Admin → Contracts**. The list shows templates with status filters **All**, **Active**, and **Inactive**, plus a search box. Columns include **Required forms**, which lists the forms set under **Forms to finish first**, or **None**. Use **Edit default header** when you want one shared letterhead for new templates.
+
+    <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/contracts-templates-list.png" width="2080" height="680" alt="The Contract Templates list with the All, Active and Inactive filters, one active template with Sent and Unsigned counts, and the New Contract Template button" />
   </Step>
 
   <Step title="Add a new template" icon="plus" title-type="p">
@@ -103,6 +105,8 @@ A template includes:
     For staff contracts, you can also check **Require a guardian signature under 18**. Helper text: **Staff under 18, or with no birth date on file, must have a guardian sign this contract too.** When that applies, the portal shows a required **Guardian Signature** field (placeholder **Guardian full name**) before the staff member can finish signing.
 
     In the **Attachments** panel, under **Files to read** (hint: **PDF or Word, up to 5**), use **Attach file** to add a letter or handout people should read, not sign. Helper text: **A letter or handout to read, not sign. It is attached to the contract email.** You can attach up to 5 PDF or Word files, each up to 10 MB. Attachments save on their own (not with the template autosave). Until the template has a name and body, the chooser stays disabled with **Add a name and contract text first**. See [Attachments on a template](#attachments-on-a-template).
+
+    <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/contracts-template-panels.png" width="680" height="2235" alt="The Before signing, When sent, After signing and Notifications panels on the right side of the template editor" />
   </Step>
 
   <Step title="Let the template save" icon="check-circle" title-type="p">
@@ -222,6 +226,8 @@ Instances track:
 
 On **Admin → Contracts**, the template list includes **Sent** and **Unsigned** count columns (click a count to open those instances). **Unsigned** means sent but not signed yet (tooltip: **Sent but not signed yet**). Drafts are not included in **Sent** or **Unsigned**. When any template has drafts, a **Drafts** column also appears with the same clickable counts. Click the template **Name** to open **Contract Instances** for that template. The page subtitle shows the template name. Status chips filter the list: **All**, **Draft**, **Sent**, **Signed**, and **Waiting on form** (with a live count) when the template has **Forms to finish first** and anyone still owes a form. Search with **Search template, user, email, or season...**. The table shows **Season**, **User**, **Email**, **Status**, **Created**, **Signed**, and **Portal Views** (plus **Template** when you are not filtered to one template). Pagination shows 100 rows at a time.
 
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/contracts-instances.png" width="2080" height="1556" alt="Contract instances for one template with the All, Draft, Sent, Signed and Waiting on form filters, and the Edit Template and Send New Contract buttons" />
+
 When someone is on a locked **Application Status** such as **DNR**, **Fired**, or **Dismissed**, a sent but unsigned contract shows **Not sent:** plus that status name, with a **Change status** link that opens their profile **Application Status** menu. Those rows no longer show or count as **Waiting on form**, and the row menu no longer offers **Send to person**. You cannot resend until the status is unlocked. The same labels appear on the person's profile **Contracts** tab. On the portal, that person sees **This link has expired. Contact your camp with questions.** if they open an old signing link, and they cannot sign. See [Staff Hub](/staff-hub#track-and-send-contracts-from-the-hub).
 
 While **Waiting on form** is selected, **Email the form link (N)** appears. It opens **Email the form link** so you can review **Email subject** and **Email body** before sending (merge helpers include `{first_name}`, `{user_name}`, `{template_name}`, `{form_name}`, `{form_url}`, `{forms_list}`, `{forms_owed}`, `{contract_url}`, and `{agency_name}`). The default body can list every form still owed (headline such as **Finish 2 forms before you sign**, with a **Fill out** button per form). **Sending to** shows the person and address, or **N people waiting on a form** for a bulk send. Use **Preview** / **Back to editing**, **Reset to default**, **Save for this template** (success: **Saved. Every form-link email for this template starts from it now.**), then **Send**. That nudge emails only the form links. It does not resend the contract, and automatic contract reminders keep their schedule. Drafts, people without an email, and people who already submitted the form are skipped. After a send, the row can show **Form link emailed** with the date (and a send count when you nudge more than once). The same review modal is available from a person's Staff Hub **Contracts** panel (**Email the form link**).
@@ -243,6 +249,8 @@ On **Preview**, a **Sample person** control lets you pick anyone on your staff t
 
   <Step title="Choose template, season, and staff" icon="users" title-type="p">
     The modal title is **Send New Contract**. Select a **Contract Template** and **Season**. Under **Send to users**, choose one or more staff (placeholder **Select staff**). Helper text: **Select one or more staff. You can generate contracts for several people in one step.**
+
+    <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/contracts-send-new.png" width="1536" height="2608" alt="The Send New Contract window with a template and season chosen, two staff ticked, and the email subject and body filled in" />
   </Step>
 
   <Step title="Optionally email them" icon="mail" title-type="p">
