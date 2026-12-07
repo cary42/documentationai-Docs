@@ -24,7 +24,7 @@ Key parts of the list:
 
 - **Columns**
 
-  - **Subject** - The email title and main link to open or edit the email.
+  - **Email** - The email's subject and main link to open or edit the email.
 
   - **Status** - One of:
 
@@ -40,21 +40,23 @@ Key parts of the list:
 
   - **Opens / Sends** - At-a-glance open and send counts for emails that have gone out. Drafts and unsent rows show **Not sent**. While a send is still delivering, the cell shows **Sending**. After a send finishes with nobody delivered, it shows **None delivered** (not **Not sent**) next to the **Sent** status.
 
-  - **Date Sent** - When the email went out. Unsent rows show **Not sent**.
+  - **Sent** - When the email went out (or is scheduled to). Unsent rows show **None**.
+
+  - **Created** - When the email was created, with who created it.
 
 - **Filters and search**
 
   - Status buttons on one row: **All**, **Sent**, **Scheduled**, **Drafts**, **Auto-Sending**, **Archived** (each with a count badge). **Archived** shows archived history instead of the active list. It does not combine with the other status buttons.
 
-  - **Search subject or body...** to find emails by text in the subject or body.
+  - **Search subject or message** to find emails by text in the subject or message.
 
-  - Click a column header to sort. Campium remembers your sort for the next visit. While the list is not in its usual order, a chip such as **Sorted by Date Sent, newest first** appears with **Reset**. Sorting applies across every email that matches your filters (not only the page on screen), and unsent rows stay at the bottom when you sort by **Date Sent**.
+  - Click the **Email**, **Status**, or **Sent** column header to sort. Use **Columns** to show or hide columns.
 
 - **Common actions**
 
-  - **Open / Edit** - Click the **Subject** to open the email composer and edit settings, recipients, or content.
+  - **Open / Edit** - Click the subject in the **Email** column to open the email composer and edit settings, recipients, or content.
 
-  - **Copy** - Duplicate an existing email to reuse content and recipient filters.
+  - **Copy** (row's three-dot menu) - Duplicate an existing email to reuse content and recipient filters.
 
   - **Delete** - Remove an email you no longer need.
 
@@ -67,7 +69,7 @@ Use these steps to send a new email to a group of families or users.
 <Steps>
   <Step title="Start a new email" icon="plus" title-type="p">
 
-    - From **Communications → Mass Emails**, click **New Email**.
+    - From **Communications → Mass Emails**, click **New email**.
 
     - If your camp already has email templates, Campium opens **New email** and asks how to start:
       - **Blank email** - open an empty draft.
@@ -77,7 +79,7 @@ Use these steps to send a new email to a group of families or users.
       - **Cancel** closes the dialog without creating a draft.
       - If you pick **Start from a template** without choosing one, Campium warns **Choose a template, or pick Blank.**
       - If that template cannot load, Campium opens a blank draft and warns **That template couldn't be loaded. You're starting from a blank email.**
-    - If you have no templates yet, **New Email** opens a blank draft right away.
+    - If you have no templates yet, **New email** opens a blank draft right away.
 
     - The email composer opens on the **Settings** tab with a new Draft.
 
@@ -87,9 +89,9 @@ Use these steps to send a new email to a group of families or users.
 
   <Step title="Complete the Settings tab" icon="settings" title-type="p">
 
-    - Fill in the sender address, subject, and email body.
+    - Fill in **Subject**, **From**, and the **Email body**.
 
-    - Choose whether this is a marketing email and set when it should send.
+    - Under **Sending & appearance**, check **Marketing email** if it is promotional, and optionally set **Send at** to schedule it.
 
     - Optionally add attachments such as PDFs or images.
 
@@ -107,11 +109,11 @@ Use these steps to send a new email to a group of families or users.
 
     - Go to the **Recipients** tab.
 
-    - A new draft starts with nobody selected. Until you set filters, the summary can read **No filters set yet, so no one will receive this email**, and a warning says **You must set the filter below or there will be no recipients.**
+    - A new draft starts with nobody selected. Until you set filters, a warning says **Set the filters below or nobody gets this email.**
 
-    - Build or load filters to target the right families or users.
+    - Answer the questions under **Who gets this email**, or pick one of **Your saved lists**.
 
-    - Confirm the **Matches** count before sending.
+    - Confirm the match count (for example **20 matches**) at the top of **Who gets this email** before sending.
 
     <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/mass-emails-recipients-filter.png" width="1352" height="1444" alt="Who gets this email set to active campers in Summer 2027 who are in Week 2, with 20 matches, Guardian 1 and Guardian 2 checked, and Add a filter" />
 
@@ -131,9 +133,9 @@ Use these steps to send a new email to a group of families or users.
 
   <Step title="Send or schedule the email" icon="rocket" title-type="p">
 
-    - To send now, leave **When to send** on **Send immediately**, then click **Send**.
+    - To send now, leave **Send at** empty, then click **Send**.
 
-    - To send later, choose **Schedule for a date and time**, set **Send at** to a future date and time, then click **Save**. The email shows as **Scheduled** until it is sent.
+    - To send later, set **Send at** to a future date and time, then click **Save**. The email shows as **Scheduled** until it is sent.
 
     - After an email has been sent, the **Send** button becomes **Send to updated recipients**.
 
@@ -143,7 +145,7 @@ Use these steps to send a new email to a group of families or users.
 </Steps>
 
 <Callout kind="alert" collapsed="false">
-  Before you send, double-check the **Matches** count and the **When to send** setting. Mass emails cannot be unsent once they have gone out.
+  Before you send, double-check the match count and the **Send at** setting. Mass emails cannot be unsent once they have gone out.
 </Callout>
 
 ## Composer tabs: Settings, Recipients, Logs
@@ -157,7 +159,7 @@ Use the tabs at the top of the composer to move between content, audience, and h
 
     On this tab you:
 
-    - Set the **From email address**.
+    - Set **From**.
 
     - Enter the **Subject** line.
 
@@ -165,9 +167,9 @@ Use the tabs at the top of the composer to move between content, audience, and h
 
     - Check **Marketing email** to include an unsubscribe link.
 
-    - Set **When to send**, and use **Preview** and **Send preview**.
+    - Set **Send at** if you want to schedule it, and use **Preview** and **Send preview**.
 
-    - Add an **Attachment** if needed.
+    - Add files under **Attachments** if needed.
 
     - Use **Campaign tracking** to generate a tracked registration link for this email.
 
@@ -181,13 +183,13 @@ Use the tabs at the top of the composer to move between content, audience, and h
 
     On this tab you can:
 
-    - Use the filter builder to target specific groups (by session, status, payment state, and other criteria).
+    - Answer the questions under **Who gets this email** and use **Add a filter** to target specific groups (by session, status, payment state, and other criteria).
 
-    - Load one of your **Saved Filters**.
+    - Use one of **Your saved lists**.
 
-    - See the **Matches** count and click **View** to review the list.
+    - Check the match count and review everyone in the **People** list below.
 
-    Until you set recipients, the tab shows a warning: **You must set the filter below or there will be no recipients.**
+    Until you set recipients, the tab shows a warning: **Set the filters below or nobody gets this email.**
 
   </Tab>
 
@@ -207,7 +209,7 @@ Use the tabs at the top of the composer to move between content, audience, and h
 
     Empty state: **No emails sent yet**, with the note that delivery and open details appear here after you send.
 
-    When people were unchecked in the **Recipients** list (**View** on the **Recipients** tab) before send, **Logs** also shows **Skipped (N)** with **Name**, **Unchecked by**, and **When**. Helper text: **Unchecked in the recipient list, so they did not get this email and are not counted as sent.**
+    When people were unchecked in the **People** list on the **Recipients** tab before send, **Logs** also shows **Skipped (N)** with **Name**, **Unchecked by**, and **When**. Helper text: **Unchecked in the recipient list, so they did not get this email and are not counted as sent.**
 
     **Sent**, **Opened**, **Clicked**, and **Registered** appear on the **Settings** tab under **How this email performed** after the email is sent (see [Review send and campaign stats](#review-send-and-campaign-stats)).
 
@@ -221,7 +223,7 @@ Use the tabs at the top of the composer to move between content, audience, and h
 While an email is still a **Draft**, Campium saves your edits automatically after you pause typing. The note in the bottom action bar shows the status:
 
 - Resting: **Changes save automatically. Send yourself a preview before sending it out.**
-- While you have edits waiting: **You have unsaved changes.**
+- While you have edits waiting: **You have changes that are not saved.**
 - While saving: **Saving…**
 - After a successful save: **Saved at** followed by the local time (for example **Saved at 3:42 PM.**)
 - If auto-save fails: **Couldn't save automatically. Click Save to see why.** or **Couldn't save automatically. Check your connection, then click Save.**
@@ -230,10 +232,10 @@ Auto-save runs only when all of these are true:
 
 - The email is still a draft (not already sent)
 - **Auto-send** is off
-- **When To Send** is empty
+- **Send at** is empty
 - Both **Subject** and the email body have content
 
-If you turn on **Auto-send**, fill in **When To Send**, or open a sent email, the note goes back to asking you to save yourself, and you use **Save** (with its usual confirms) before changes stick. Buttons such as **Preview**, **Send preview**, **Save**, and **Send** stay available either way.
+If you turn on **Auto-send**, fill in **Send at**, or open a sent email, the note goes back to asking you to save yourself, and you use **Save** (with its usual confirms) before changes stick. Buttons such as **Preview**, **Send preview**, **Save**, and **Send** stay available either way.
 
 If you leave the composer with unsaved work, Campium asks before navigating away. Titles include **Your latest changes are not saved**, **This email is not saved yet**, or **This email has no subject**. Actions can include **Leave without saving**, **Stay**, **Save**, **Keep draft**, and **Discard**. A draft that already auto-saved with a body but no subject can be kept with **Keep draft**.
 
@@ -269,7 +271,7 @@ Use **View campaign results** under **Campaign tracking** for the full campaign 
 
 Use these field descriptions as a quick reference while you work on the **Settings** tab.
 
-### From email address (required)
+### From (required)
 
 The address that appears to recipients as the sender. Use a camp address families recognize.
 
@@ -287,9 +289,9 @@ A saved template to start from. Choose one to reuse a standard header, footer, o
 
 ### Insert Template
 
-You can also start from a template when you click **New Email** (see [Create and send a new mass email](#create-and-send-a-new-mass-email)). Inside an open draft, use **Insert template** above the email body to load a saved subject and body. Choose a template from the dropdown (**Search or choose a template**), then edit the message before sending. **Manage templates** opens **Admin → Email Templates** in a new tab.
+You can also start from a template when you click **New email** (see [Create and send a new mass email](#create-and-send-a-new-mass-email)). Inside an open draft, use **Insert template** above the email body to load a saved subject and body. Choose a template from the dropdown (**Search or choose a template**), then edit the message before sending. **Manage templates** opens **Admin → Email Templates** in a new tab.
 
-The visual **Template Library** (or **Library**) thumbnail browser is temporarily off. Per-template **Preview** on **Admin → Email Templates** still works, and you can still insert from the dropdown.
+Click **Library** beside the dropdown to open **Template Library** and click a template to use it.
 
 ### Import HTML
 
@@ -302,9 +304,9 @@ If you paste HTML into the message area instead of using **Import HTML**, Campiu
 Opposite the **Email body** heading, click **Save as template** to store the current subject and body in your templates.
 
 1. Enter a **Template name** (prefilled from the subject) and optional **Category** (first option **No category**).
-2. Helper text: **Saves the subject and body as they are now. Recipients and send settings are not included.**
-3. Click **Save template**. Success toast: **Saved "..." to your templates.**
-4. If that name already matches one of your organization's templates (including after you reopen a draft), Campium asks **Choose how you want to save changes to "..."** with **Overwrite "..."**, **Save as new**, or **Cancel**. Overwrite toast: **Updated "..." in your templates.** **Cancel** leaves the draft unlinked, so the next **Save as template** asks for a name again instead of jumping straight to Overwrite.
+2. Helper text: **Saves this subject and message as a template your team can insert into other emails.**
+3. Click **Save template**. Success toast: **Template saved.**
+4. If this draft is linked to one of your templates, Campium asks to **Overwrite "..." with this subject and message, or save them as a new template.** Choose **Overwrite "..."** or **Save as new**. Overwrite toast: **Updated "...".**
 
 If you inserted one of your organization's templates (not a Campium system template), the next **Save as template** click offers the same **Overwrite "..."** / **Save as new** choice.
 
@@ -368,9 +370,9 @@ Turn on for promotional or marketing emails. In the composer the checkbox label 
   Check **Marketing email** for newsletters, promotions, or announcements families might want to opt out of. Leave it off for operational notices where unsubscribing does not apply.
 </Callout>
 
-### When To Send (optional)
+### Send at (optional)
 
-Choose **Send immediately** to send when you click **Send**. Choose **Schedule for a date and time**, then set **Send at** to a future date and time and click **Save**. The email shows as **Scheduled** until that time. A time in the past is rejected with **Sent Date must be in the future.**
+Leave **Send at** empty to send when you click **Send**. To schedule, set **Send at** to a future date and time and click **Save**. Hint: **Optional: schedule it for later.** followed by your send timezone. The email shows as **Scheduled** until that time. A time in the past is rejected with **Sent Date must be in the future.**
 
 <Callout kind="info" collapsed="false">
   Send times shown on the composer, the Mass Emails list, and the Logs tab are displayed in your configured send timezone, not in each recipient's local time. Set your scheduled time against that timezone.
@@ -388,7 +390,7 @@ After the email has already gone out with Auto-send still on, the **Recipients**
 
 ### Attachments (optional)
 
-Under **Attachment**, click **Choose file** to attach files such as JPG, PNG, or GIF images, PDF documents, Word files, or QuickTime videos. Each file can be up to **10MB**, and you can attach several files per email.
+Under **Attachments**, click **Choose files** to attach a PDF, image, Office, text, or video file. Each file can be up to **10MB**, and you can attach several files per email.
 
 When you attach a Word file (`.doc` / `.docx`), Campium asks **Convert** that filename **to PDF? Families can open a PDF on any phone.** Choose **Convert to PDF** or **Keep as Word**. For a Word file already attached, use **Convert to PDF (easier to open on phones)**. The same upload prompt and in-place convert link appear on contract template attachments.
 
@@ -398,37 +400,38 @@ The **Recipients** tab is where you decide who receives your message. It leads w
 
 - **Emails go to** (on SMS: **Texts go to**; on News/Push: **Notifications go to**) with checkboxes **Guardian 1**, **Guardian 2**, and **The camper**. Check at least one. Who a camper's message reaches follows that choice.
 - **Who is this for?** person-type buttons (new drafts often start on campers).
-- **All or Filtered?**, then **Season**, sessions, and **Status**, with **Add a filter** for the rest.
-- **Your saved lists** sits beside the questions. Autocomplete tabs show **All changes saved.**
+- **Season**, then **Sessions** (**Everyone in the season** or **Only certain sessions**), and **Status**, with **Add a filter** for the rest.
+- **Your saved lists** sits beside the questions.
+- The top of **Who gets this email** sums it up in plain words (**Who** and **Delivery**) with the match count.
 
 - **Filter builder**
 
-  - After the plain questions, pick a field under **Choose a Field**, then click **Add Another Filter** for more conditions (for example, enrolled in a session, outstanding balance, camper age).
+  - After the plain questions, use **Add a filter** (placeholder **Add a filter: grade, bunk, any profile field**) for more conditions (for example, enrolled in a session, outstanding balance, camper age).
 
   - Join filters with **and** or **or** to narrow to the group you need.
 
   - When the Season filter names exactly one season with a ready snapshot (**is**, **contains any**, or **last attended is**), **Profile answers as of** appears under it (**Today** or that season's **close** / **frozen**). Extra **is not** or empty Season rows beside it do not hide the control. It chooses which profile answers the filters match against. The same control appears on form Recipients and custom reports (recipient screens omit the report editing notes). See [Custom Reports](/custom-reports#look-at-another-year-with-the-season-filter).
 
-  - Click **Save as New** to save filters you reuse.
+  - Click **Save as recipient template**, name the list, and click **Save** to save filters you reuse. Toast: **Saved. It is in Your saved lists.**
 
-- **Saved Filters**
+- **Saved lists**
 
-  - Choose a saved filter from **Your saved lists**, or the older **-- Select a Saved Filter --** / **Load Template** path when it still appears.
+  - Choose a list from **Your saved lists**.
 
   - Useful for regular sends like "All current-season families" or "Staff members."
 
 - **Recipient count and list**
 
-  - Review the **Matches** count for your current filters.
+  - Review the match count at the top of **Who gets this email** (for example **20 matches, 1 unchecked**).
 
-  - Click **See the list** (or **View**) to see each recipient when you need to verify who will receive the email. The list modal uses the house **Export** menu (Copy / Excel / CSV / PDF / Print).
+  - The **People** card under the filters lists each recipient. On **Settings**, **See the list** in the **Recipients** card jumps here. Use **Find a person** to search, and **Export** (Copy / Excel / CSV / PDF / Print).
 
-  - On that list, use the **Send** column to uncheck anyone who should not get this email. Helper text: **Uncheck anyone who should not get this email. Unchecking a camper skips both guardians. Use the Send box in the header to check or uncheck everyone, then pick who should get it. Changes save right away.** (For SMS the helper says **text** instead of **email**.) The header **Send** checkbox (aria-label **Send to everyone in this list**) checks or unchecks the whole list. Checking everyone asks **Check all N people? Everyone in this list will get it.** with **Yes, check all**. The summary shows how many people are unchecked and will be skipped. Unchecks also apply when a scheduled email or text sends later.
+  - Use the **Send** column to uncheck anyone who should not get this email. Helper text: **Uncheck anyone who should not get this email. Unchecking a camper skips both guardians. Use Send to everyone to check or uncheck everyone, then pick who should get it. Changes save right away.** (For SMS the helper says **text** instead of **email**.) The **Send to everyone** checkbox beside **People** checks or unchecks the whole list. Checking everyone asks **Check all N people?** with **Yes, check all**. The summary shows how many are unchecked and will be skipped (for example **1 unchecked and will be skipped**). Unchecks also apply when a scheduled email or text sends later.
 
 <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/mass-emails-recipient-list.png" width="1984" height="944" alt="The People list on the Recipients tab with one camper unchecked, the note that 1 unchecked person will be skipped, and the Send to everyone checkbox" />
 
 <Callout kind="tip" collapsed="false">
-  Check the **Matches** count and, when sending to a sensitive group, click **View** to spot-check the list before sending.
+  Check the match count and, when sending to a sensitive group, spot-check the **People** list before sending.
 </Callout>
 
 Campium shows a **Warning** on the Recipients tab if no recipients are set. Resolve it before you schedule or send the email.
@@ -492,7 +495,7 @@ Use these actions in the composer to control how and when your email goes out.
 
   - Use when you are ready to send immediately.
 
-  - Leave **When to send** on **Send immediately**.
+  - Leave **Send at** empty.
 
   - If anyone on the send has Application Status **DNR**, **Fired**, **Do Not Rehire**, **Dismissed**, or **Terminated**, Campium asks first. One person: **Alex is marked DNR. Send to them anyway?** Several people: **3 people on this send are marked DNR, Fired or similar. Send to them anyway?** with a short list of names and statuses (up to 10, then **and N more.**). Choose **Send anyway** or **Cancel**. The same confirm appears on group email and profile **Send Email**.
 
@@ -510,7 +513,7 @@ Use these actions in the composer to control how and when your email goes out.
 
 - **Scheduled**
 
-  - Under **When to send**, choose **Schedule for a date and time**, set **Send at**, and click **Save**.
+  - Set **Send at** to a future date and time, and click **Save**.
 
   - The email status shows as **Scheduled** on the list page.
 

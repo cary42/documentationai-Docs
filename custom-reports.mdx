@@ -31,7 +31,7 @@ Access Custom Reports from your Campium admin navigation.
 
 - Choose **All Custom Reports** to see your saved reports, or **New Custom Report** to start a new one.
 
-The **All Custom Reports** page lists existing reports and quick actions like **New Report** and **New Category**.
+The **Custom Reports** page lists your saved reports. At the top are **New Custom Report** and **Campers Who Didn't Return** (with your camper plural label), a starter report.
 
 ## Create a new custom report
 
@@ -41,25 +41,19 @@ Use a new custom report when you need a view you do not see in the standard repo
   <Step title="Start a new report" icon="bar-chart" title-type="p">
     - Go to **Reports** → **All Custom Reports**.
 
-    - Select **New Custom Report** or **New Report**.
+    - Click **New Custom Report**, or **Campers Who Didn't Return** to start from that starter report.
   </Step>
 
-  <Step title="Name your report" icon="edit" title-type="p">
-    - Enter a clear **Report Name** so you and your team can recognize it later, for example, "Campers – Session A with balance".
+  <Step title="Build the report" icon="edit" title-type="p">
+    - Campium opens the report builder, titled **New Custom Report**, where you add filters and choose display fields. A new report starts with **Choose Display Fields** open.
 
-    - (Optional) Choose a **Category** so you can find it easily in the list view.
+    - The bar at the bottom reads **This report isn't saved yet.** until you save.
   </Step>
 
-  <Step title="Choose access: Everyone vs Just Me" icon="users" title-type="p">
-    - Select **Everyone** to make the report visible to all admins who can access reports.
+  <Step title="Name it and choose access when you save" icon="users" title-type="p">
+    - Click **Save Report** to give the report a **Report Name** and an optional **Category**.
 
-    - Select **Just Me** to keep the report private to your own login.
-  </Step>
-
-  <Step title="Create the empty report" icon="check-circle" title-type="p">
-    - Click **Create Report**.
-
-    - Campium opens the report builder where you add filters, choose display fields, and save.
+    - Under **Who should have access to this report?**, choose **Everyone** to share it or **Just Me** to keep it private to your login. See [Save your custom report](#save-your-custom-report).
   </Step>
 </Steps>
 
@@ -75,7 +69,7 @@ Filters define **who** appears in the report. You can add one filter or many, de
 
 <Steps>
   <Step title="Add your first filter" icon="plus" title-type="p">
-    - In the report builder, select **Add Another Filter**.
+    - In the report builder, click the **Add a filter** box (it reads **Add a filter: grade, bunk, any profile field**).
 
     - Choose the field you want to filter by, such as **Session**, **Balance**, **Status**, **Years at camp**, or another data field. **Years at camp** uses operators **is at least**, **is at most**, and **is**. You can also add **Years at camp** as a display column.
 
@@ -85,9 +79,9 @@ Filters define **who** appears in the report. You can add one filter or many, de
   </Step>
 
   <Step title="Add more filters to narrow results" icon="settings" title-type="p">
-    - Use **Add Another Filter** again to stack additional conditions.
+    - Use **Add a filter** again to stack additional conditions.
 
-    - On each extra filter row, choose **and** or **or** (control label: **Join with the filter above**).
+    - On each extra filter row, choose **and** or **or**.
 
     - You can add the same field more than once (for example, one **Season is** row and separate **Season is not** rows). Each extra copy of a field is its own filter row.
 
@@ -99,7 +93,7 @@ Filters define **who** appears in the report. You can add one filter or many, de
   </Step>
 </Steps>
 
-As you change filters, a plain-language summary appears under the rows (for example, **Matches people where User Type is Camper and Season is Summer 2026.**). Groups joined with **or** read as **either … or …**. A row with no value yet is called out as not applied (for example, **Allergies has no value yet, so it is not applied.**).
+As you change filters, the count beside **Filters** updates (for example, **167 matches**).
 
 Saved text filters keep their values when you reopen the report. For example, a **Last Name** **contains** filter still shows the text you saved, so running the report again does not drop that condition.
 
@@ -188,9 +182,9 @@ Custom report filters cannot match a birth month across different years. To see 
 
 ## Choose display fields (which columns you see)
 
-Display fields control **what information** shows as columns in your report results. **Choose Display Fields** sits on the results table toolbar (on phones it may read **Display Fields**), next to the table rather than in the page header. The header keeps **Take a tour**. A one-time tip can say **Choose Display Fields has moved** with **Got it**.
+Display fields control **what information** shows as columns in your report results. **Choose Display Fields** sits on the results table toolbar, next to **Create Profile Sheets** and **Export**.
 
-If people match your filters but you have not picked columns yet, the results area still lists names and shows **You haven't chosen any display fields.** with a **Choose Display Fields** button. The empty **No results.** state also offers that button. New reports start with First and Last Name columns so a first run is not blank. Opening **New Custom Report** (without a starter) also opens **Choose Display Fields** right away so you can pick question and response columns before you run the report.
+If people match your filters but you have not picked columns yet, the results area still lists names and shows **We're showing names so you can see who matches. Choose the fields you want to see in this report.** with a **Choose Display Fields** button. The empty **No results.** state also offers that button. New reports start with First and Last Name columns so a first run is not blank. Opening **New Custom Report** (without a starter) also opens **Choose Display Fields** right away so you can pick question and response columns before you run the report.
 
 <Steps>
   <Step title="Open the display fields chooser" icon="columns" title-type="p">
@@ -220,9 +214,9 @@ If people match your filters but you have not picked columns yet, the results ar
   </Step>
 
   <Step title="Set the column order" icon="arrow-right" title-type="p">
-    - Adjust the order of selected fields so the most important details appear on the left.
+    - Use **Up** and **Down** beside each field under **Displayed Fields** so the most important details appear on the left.
 
-    - Confirm your changes to return to the report view.
+    - Click **Save Fields** to return to the report view.
   </Step>
 </Steps>
 
@@ -233,8 +227,6 @@ When **Hebrew Dates** is on under **Admin → Site Settings → Modules**, you c
 ### Group by
 
 Above the results table, **Group by** sections the report by one of your current display columns (first option **No grouping**). The grouped field must already be a display column. Saving the report keeps the grouping for everyone who opens it.
-
-On a new unsaved report that already has rows, a one-time tip titled **Group your report into sections** can point at **Group by**. Click **Got it** to dismiss it.
 
 Each section header shows the grouped answer and count (for example **Grade: 3rd (12)**). Use the collapse control (**Collapse** / **Expand**) to hide or show that section on screen. Collapse is display only: the full-report **Print** and toolbar exports still include every row. When you have **Manage Email**, each section also shows **Send Message** so you can email or text just the people in that section with the same group email and SMS modals used elsewhere.
 
@@ -254,11 +246,11 @@ Saving your report locks in the filters and display fields so you can reuse them
   </Step>
 
   <Step title="Set who can access the report" icon="lock" title-type="p">
-    - Choose whether the report is shared with **Everyone** or limited to **Just Me**.
+    - Under **Who should have access to this report?**, choose **Everyone** or **Just Me**.
 
-    - (Optional) Use **Allow Access For Specific Roles** to pick role groups that should see the report. This will be display a read only link to the report on the dashboard for these Roles.
+    - (Optional) Use **Allow access for specific roles (optional)** to pick roles. People in these roles see a read-only link to this report on their dashboard.
 
-    - (Optional) Use **Allow Access For Specific Staff** to choose individual staff users. This will be display a read only link to the report on the dashboard for these Staff users.
+    - (Optional) Use **Allow access for specific staff (optional)** to choose individual staff. These staff see a read-only link to this report on their dashboard.
   </Step>
 </Steps>
 
@@ -270,7 +262,7 @@ Saving your report locks in the filters and display fields so you can reuse them
 
 After you configure filters and display fields, the report view shows your results as a table.
 
-- Look for the record count near the top of the results, shown as **X matches**.\
+- Look for the count beside **Filters**, shown as **X matches**, and above the results table, shown as **X records**.\
   This tells you how many rows meet all of your filter conditions.
 
 - Scan the columns to confirm the fields look correct and the records are what you expect.
@@ -340,9 +332,9 @@ You need the same permission that lets you edit profiles. Without it, Batch Edit
 
 <Steps>
   <Step title="Select the rows to change" icon="check-circle" title-type="p">
-    - In the results table, tick the box beside each person you want to change. Tick the box in the header to select every row, or hold Shift and click to tick a range.
+    - In the results table, tick the box beside each person you want to change. Tick the box in the header to select every row.
 
-    - Check the **matches** count and your ticks. Only the rows you tick are changed.
+    - Check the **selected** count in the bar at the bottom. Only the rows you tick are changed.
 
     <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/custom-reports-rows-ticked.png" width="2080" height="1418" alt="Report results with four rows ticked and the bar at the bottom showing 4 selected and the Batch Edit button" />
   </Step>
@@ -362,7 +354,7 @@ You need the same permission that lets you edit profiles. Without it, Batch Edit
 
     - To empty the field instead, tick **Clear this answer for everyone selected**. Campium asks you to confirm before clearing.
 
-    - Click **Save**. You see **Batch update started**, the change runs in the background, and a **Success** message tells you how many people were updated. The report then refreshes.
+    - Click **Save**. You see **Batch update started** with the number of people, the change runs in the background, and a success message tells you when it is done. The report then refreshes.
   </Step>
 </Steps>
 
