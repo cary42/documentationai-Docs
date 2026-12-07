@@ -14,8 +14,10 @@ You reach Deposit Detail two ways:
 
 - **Batch view** – opened from a specific processor batch (for example **AMEX**, **Visa/MC**, **Visa/MC/Discover**, **ACH**, or **ACH Return**), showing only the payments in that batch, with a **Generate PDF** button.
 
+If your camp uses a newer processor (such as Finix or Payabli), Deposit Detail has no overview: opening it without a batch shows **Pick a batch to see its payments.** with a **Go to Deposit Summary** button.
+
 <Callout kind="info" collapsed="false">
-  Deposit Detail uses the **date each payment was entered in Campium**, in your camp's calendar days from **Admin → Business Info & Logo → Time zone**, not the date funds settled at the bank or processor. A footer can read **Days and times are in your camp's time zone** with that zone name.
+  Deposit Detail uses the **date each payment was entered in Campium**, in your camp's calendar days from **Admin → Business Info & Logo → Time zone**, not the date funds settled at the bank or processor.
 </Callout>
 
 ## Filters
@@ -64,8 +66,8 @@ Each row is one payment.
   The amount applied.
 </ParamField>
 
-<ParamField body="Fee" param-type="currency" required="true" deprecated="false">
-  The processor fee for the payment. On Payabli batch detail, the column may be labeled **Fees**, with a matching **Net** column.
+<ParamField body="Est. Processing Fee" param-type="currency" required="true" deprecated="false">
+  The estimated processor fee for the payment. On newer processors (Finix, Payabli) the batch view shows **Fees** and **Net** columns instead of this column and **Total**.
 </ParamField>
 
 <ParamField body="Total" param-type="currency" required="true" deprecated="false">
@@ -74,15 +76,15 @@ Each row is one payment.
 
 For **Payabli** batches, Deposit Detail can show estimated **Fees** and **Net** with a note such as: **Fees are estimated from your rates: card [rate], ACH [rate]. Payabli bills actual processing fees monthly, not per batch.** Finix camps continue to show settlement fees from the processor.
 
-On a Finix batch, when Finix has not posted fees yet, **Fees** and **Net** (including KPI tiles and footer totals) can show a **Pending** badge instead of a dash. Hover: **Finix has not posted fees for this settlement yet. They usually appear a few days after it closes, once Finix approves it.** Use **Back to Deposit Summary** to return to the summary list.
+On a Finix batch, when Finix has not posted fees yet, **Fees** and **Net** (including KPI tiles and footer totals) can show a **Pending** badge instead of a dash. Hover: **Finix has not posted fees for this settlement yet. They usually appear a few days after it closes, once Finix approves it.** Use the back arrow beside the page title to return to the summary list.
 
-On a Finix batch, when settlement fees exist that are not tied to any payment row (for example card authorizations or the bank payout), Deposit Detail adds a `$0` row with reason **Finix fees not tied to a payment (card authorizations, bank payout)**. That row carries the leftover fee amount so the **Fee** column adds up to the settlement total. Like other unmatched settlement rows, it has no **Reconcile** button.
+On a Finix batch, when settlement fees exist that are not tied to any payment row (for example card authorizations or the bank payout), Deposit Detail adds a `$0` row with reason **Finix fees not tied to a payment (card authorizations, bank payout)**. That row carries the leftover fee amount so the **Fees** column adds up to the settlement total. Like other unmatched settlement rows, it has no **Reconcile** button.
 
 <ParamField body="Reconciled" param-type="action" required="false" deprecated="false">
   A per-payment reconcile toggle. See below.
 </ParamField>
 
-The table footer totals the **Fee** and **Total** columns for the whole view. When a refund filter is active, the footer still totals the full batch; the note under the KPI band says so.
+The table footer totals the amount, fee, and total columns for the whole view. When a refund filter is active, the footer still totals the full batch; the note under the KPI band says so.
 
 ## Filter by refund KPIs (batch view)
 
@@ -114,11 +116,11 @@ Each row has a **Reconcile** button so you can track which payments you have che
 
 <Steps>
   <Step title="Mark reconciled" icon="check" title-type="p">
-    Select **Reconcile** on a row. You can add an optional note. The button turns green and shows a check mark, and hovering it shows who reconciled it and when, plus any note.
+    Select **Reconcile** on a row. You can add an optional note, then click **Reconcile** in the window. The button turns green and shows a check mark, and hovering it shows who reconciled it and when, plus any note.
   </Step>
 
   <Step title="Undo" icon="rotate-ccw" title-type="p">
-    Select a green **Reconciled** button and confirm to remove the reconciliation and clear the note.
+    Select a green **Reconciled** button and click **Yes, Remove** to remove the reconciliation and clear the note.
   </Step>
 </Steps>
 

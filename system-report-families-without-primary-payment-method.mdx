@@ -24,12 +24,15 @@ Use this workflow whenever you want a current list of families missing a payment
 <Step title="Open the report" icon="folder">
 
 - On the dashboard, open the **Payment Issues** card and select **Payment Follow-up**, or go to **Reports → System Reports → Money → Payment Follow-up**.
+- The tabs above the table are **Everyone**, **No payment method**, **Nothing scheduled**, **Schedule at risk**, and **ACH return**, each with a count.
 - Stay on the **No payment method** tab (or click it if you landed on another tab).
 - Confirm the page title shows **Payment Follow-up for** the selected season.
 
-When the page loads successfully, you see a **Season** dropdown in the page header and a results table with columns for **Primary Contact**, **Email**, **Campers**, **Payment Plan**, **Active Registrations**, **Balance**, and **Note**.
+When the page loads successfully, you see a season picker under the page title and a results table with columns for **Primary Contact**, **Email**, **Campers**, **Payment Plan**, **Active Registrations**, **Balance**, and **Note**.
 
-Use **Display Columns** to open **Primary contact profile fields to show**. Search with **Type to filter fields...**, check the fields you want as extra columns, then **Save Columns**. Helper text: **Selected fields appear as columns in the table below.** Your choices are remembered for your login.
+Use **Columns** to add profile fields. Search with **Find a column...**, check the fields you want under **Profile fields**, then click **Update table**. Helper text: **Only you see these choices.** Your choices are remembered for your login.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/system-report-families-without-primary-payment-method-list.png" width="2080" height="2198" alt="No payment method tab of Payment Follow-up: tabs with counts, the balance toggle, Excluded plans, and a table of families with Primary Contact, Email, Campers, Payment Plan, Active Registrations, Balance and Note columns, with a 47 families total" />
 
 The **Export** menu includes **Mailing labels** for the families showing (filters applied). Labels head each address with **The Zislin Family** (using that family's last name), print the apartment or unit line when one is on file, and start on the sheet's top row.
 
@@ -37,10 +40,12 @@ The **Export** menu includes **Mailing labels** for the families showing (filter
 
 <Step title="Set your filters" icon="settings">
 
-- In the page header, locate the **Season** dropdown.
-- Choose the season you want to review (for example, the current camp season).
+- Under the page title, open the season picker.
+- Choose the season you want to review (for example, the current camp season), or **All seasons**.
 - Use **Accounts with a balance** (default) or **Accounts with a $0 or less balance** to narrow the list. **Send Email** and **Send Text** only reach families on the balance view.
-- Use **Excluded plans** to leave families on certain payment plans off this report, its dashboard count, and its emails. A summary can show **Leaving out N families on:** (or **Leaving out 1 family on:**) followed by the plan names. **Custom** is left out by default. In the modal, check the plans to exclude, then **Save** (or **Cancel**). Helper text: **Families on a checked plan are left off this report, its dashboard count and its emails.**
+- Use **Excluded plans** to leave families on certain payment plans off this report, its dashboard count, and its emails. A summary can show **Leaving out N families on:** (or **Leaving out 1 family on:**) followed by the plan names. **Custom** is left out by default. In the **Excluded plans** dialog, check the plans to exclude, then **Save** (or **Cancel**). Helper text: **Families on a checked plan are left off this report and its dashboard count.**
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/system-report-families-without-primary-payment-method-excluded-plans.png" width="1024" height="616" alt="Excluded plans dialog with Custom checked and Deposit + Balance, Even Split-1st and 15th, and Even Split-Monthly unchecked, with Cancel and Save buttons" />
 
 After applying the filter, the results table updates and the page title includes the chosen season.
 
@@ -59,23 +64,26 @@ At the bottom of the page, use the footer totals to understand your overall expo
 
 <Step title="Email families from the report" icon="mail">
 
-1. Click **Send Message** in the page header, then choose Email. That opens the shared **Email this group** modal for families on this tab.
+1. Click **Send Message** in the page header, then choose **Email**. That opens **Email Families Without Primary Payment Method** for families on this tab.
 2. The audience line names how many families and addresses are on the list. Use **Show names** to review (households with no email are badged).
 3. Edit **Subject** (default **Please Add a Payment Method to Your Account**; your last subject is remembered) and **Message**.
 4. Optionally click **Open in full editor** to continue in **Mass Emails**. Recipients stay locked to that report list until you **Replace with a filter**.
-5. Click **Send Email**, then confirm with the sample message preview and **Yes, send it**.
+5. Click **Send email**, then confirm with the sample message preview and **Yes, send it**.
 
-The send becomes a normal mass email (Guardian 1 and Guardian 2 routing, login button when enabled, and a trail in Mass Emails). Use **Close** to dismiss the modal without sending.
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/system-report-families-without-primary-payment-method-send-message.png" width="896" height="792" alt="Send Message dialog asking How do you want to reach them, with Email (47 families, 47 addresses) and Text (47 families, 8 phones) choices" />
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/system-report-families-without-primary-payment-method-email.png" width="1536" height="1404" alt="Email Families Without Primary Payment Method dialog with the audience line, Show names, the Subject Please Add a Payment Method to Your Account, a Message editor, and Open in full editor, Cancel, Preview and Send email buttons" />
+
+The send becomes a normal mass email (Guardian 1 and Guardian 2 routing, login button when enabled, and a trail in Mass Emails). Use **Cancel** to close the dialog without sending.
 
 </Step>
 
 <Step title="Text families from the report" icon="message-square">
 
-1. Click **Send Message** in the page header, then choose Text. That opens a text modal for families on this tab.
+1. Click **Send Message** in the page header, then choose **Text**. That opens **Text Families Without Primary Payment Method** for families on this tab.
 2. Review the audience line (families and phones). Use **Show names** to see who will be skipped for no cell phone or texts turned off.
 3. Edit **Message** (a payment-method reminder is prefilled; your last text for this report is remembered). Optionally type a full `https://` link or an account setup placeholder. Long links are shortened when the message sends. See [SMS](/sms#insert-link-and-account-setup-link).
-4. Optionally click **Open in full editor** to continue in **Communications → SMS**.
-5. Click **Send Text**, then confirm with **Yes, send it**.
+4. Click **Send text**, then confirm with **Yes, send it**.
 
 Texts go to Guardian 1 and Guardian 2 cell phones. You need the same manage-email permission used for **Send Email** on this report.
 
@@ -85,7 +93,7 @@ Texts go to Guardian 1 and Guardian 2 cell phones. You need the same manage-emai
 
 ## Filters
 
-The **Season** dropdown in the page header controls which families are included.
+The season picker under the page title controls which families are included.
 
 ### Season
 
@@ -133,10 +141,10 @@ When one season is selected (not All Seasons) and your role has **Sales** tab ac
 
 With one season selected and **Sales** tab access:
 
-1. Check the families you want (or use the select-all checkbox).
+1. Check the families you want (or use **Select all shown**).
 2. Click **Assign plan to selected** (the badge shows how many are checked).
-3. In **Assign Payment Plan to N family** / **families**, pick the plan and click **Assign Plan**.
-4. Success opens **Payment Plan Assigned**, with a note that **Charges are scheduled once a family has a primary payment method.** Families still without a saved card or bank account are listed there.
+3. In **Assign payment plan to N family** / **families**, pick the plan and click **Assign plan**.
+4. Success shows **Payment plan assigned**, with a note that **Charges are scheduled once a family has a primary payment method.** Families still without a saved card or bank account are listed there.
 
 ### Active Registrations
 
@@ -148,7 +156,7 @@ Outstanding balance for the family account, shown as a currency value. This help
 
 ### Note
 
-The family's Accounts Receivable note. Click **Add note** or the existing text to edit. Classic opens **Family note** with **Save** / **Cancel**. The same note appears on other Payment Follow-up tabs and on the Family Payment Plans report. See [Payment Issues](/payment-issues#family-note-column).
+The family's Accounts Receivable note. Click **Add note** or the existing text to edit it in place, then press Enter to save. The same note appears on other Payment Follow-up tabs and on the Family Payment Plans report. See [Payment Issues](/payment-issues#family-note-column).
 
 <Callout kind="alert">
 
@@ -162,7 +170,7 @@ The footer of the report summarizes how many families match your filters and the
 
 ### Total families
 
-Displays as `Total: [X] family` or `Total: [X] families` and counts how many family accounts appear in the table for the selected season.
+Displays as `[X] family` or `[X] families` and counts how many family accounts appear in the table for the selected season.
 
 ### Total balance
 

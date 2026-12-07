@@ -10,9 +10,9 @@ Use the Revenue Summary report to see how much revenue your camp brought in for 
 
 At the top of the report, you see key figures such as total revenue, discounts, and how much money has been received versus still outstanding. The rest of the page is split into three tables:
 
-- **Products** – revenue by product.
+- **Revenue by session** – revenue by product. The heading uses your camp's term for products.
 
-- **Payments** – money received by payment type.
+- **Payments by type** – money received by payment type.
 
 - **Discounts** – discounts applied during the period.
 
@@ -29,16 +29,18 @@ You control which sales appear in the Revenue Summary with two main filters: sea
 Use these options at the top of the report to define the scope of your summary.
 
 <ParamField body="Season" param-type="selector" required="true" deprecated="false">
-  Season or program group whose revenue you want to review. The report only includes sales tied to this selection.
+  Season or program group whose revenue you want to review, picked in the season selector under the page title. The report only includes sales tied to this selection.
 </ParamField>
 
 <ParamField body="Date Range" param-type="date range" required="false" deprecated="false">
-  Optional start and end dates that limit which sales are included, based on the **date the sale was recorded in Campium**.
+  Optional **From** and **to** dates that limit which sales are included, based on the **date the sale was recorded in Campium**. Click **Apply** to use them, or **All dates** to clear them.
 </ParamField>
 
-<ParamField body="Group revenue by profile field" param-type="selector" required="false" deprecated="false">
-  Optional profile field used to break down revenue by each answer to that field. When you choose a field, the report adds a **Revenue by Grade** style table at the top (the heading uses the field you picked) showing campers, estimated net figures, and total revenue for each answer value. Leave it unset to skip the breakdown.
+<ParamField body="Group revenue by" param-type="selector" required="false" deprecated="false">
+  Optional profile field used to break down revenue by each answer to that field. Pick a field and click **Save**. The choice is saved for everyone at your camp. The report then adds a **Revenue by Grade** style table (the heading uses the field you picked) showing campers, estimated net figures, and total revenue for each answer value. Choose **None** to skip the breakdown.
 </ParamField>
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/revenue-summary-group-by.png" width="1984" height="182" alt="The Group revenue by card with a profile field picker set to None and a Save button" />
 
 <Callout kind="tip" collapsed="false">
   If you want to compare seasons, run the report once for each season or program group with the same date range.
@@ -48,7 +50,7 @@ Use these options at the top of the report to define the scope of your summary.
 
 The date range filters **which sales are included** in the summary. Campium looks at the date when each sale was recorded and includes only sales that fall between your start and end dates.
 
-- If you set a date range, the Products, Payments, and Discounts tables only include sales from that period.
+- If you set a date range, the Revenue by session, Payments by type, and Discounts tables only include sales from that period.
 
 - If you leave the date range blank, the report includes **all sales** for the selected season or program group.
 
@@ -60,7 +62,7 @@ Follow these steps to generate a Revenue Summary for the period you care about.
 
 <Steps>
   <Step title="Select the season or program group" icon="folder" title-type="p">
-    Choose the season or program group you want to analyze from the filter area at the top of the page. The report will only include sales tied to this selection.
+    Choose the season or program group you want to analyze in the season selector under the page title. The report will only include sales tied to this selection.
 
     <Callout kind="info" collapsed="false">
       You must choose a season or program group before the report can show any revenue. If the page looks empty, confirm you have a selection set.
@@ -68,11 +70,11 @@ Follow these steps to generate a Revenue Summary for the period you care about.
   </Step>
 
   <Step title="Set an optional date range" icon="calendar" title-type="p">
-    If you need to focus on a specific period, enter a start and end date. Use this to see revenue for a month, a session, or a custom reconciliation window. Leave the dates blank to see all sales for the season or program group.
+    If you need to focus on a specific period, enter the **From** and **to** dates and click **Apply**. Use this to see revenue for a month, a session, or a custom reconciliation window. Click **All dates** to see all sales for the season or program group.
   </Step>
 
   <Step title="Run and review the summary" icon="play-circle" title-type="p">
-    Refresh or run the report. Review the headline totals at the top, then scroll through the **Products**, **Payments**, and **Discounts** sections to understand where your revenue is coming from and how families are paying.
+    The report updates as soon as you change the season or apply dates. Review the headline totals at the top, then scroll through the **Revenue by session**, **Payments by type**, and **Discounts** tables to understand where your revenue is coming from and how families are paying.
   </Step>
 </Steps>
 
@@ -84,26 +86,30 @@ Typical metrics include:
 
 - **Gross revenue** – the total value of all sales before discounts and adjustments.
 
+- **Accounts receivable** – what families still owe for the season.
+
+- **Net revenue** – gross revenue less discounts, representing what you should collect for the period.
+
+- **Average sale per camper** – net revenue divided by the number of paying campers (your camper wording may differ). Campers whose balance after discounts is zero (for example a full staff scholarship) do not pull this average down.
+
+- **Money received** – the amount actually paid so far for the selected filters. Hover the card to see what percent of net revenue that is.
+
 - **Discounts** – the total value of discounts applied, which reduce what you expect to collect.
 
-- **Net revenue** – the amount after discounts and adjustments, representing what you should collect for the period.
+- **Adjustments** and **Balance transfers** – cards that appear when the season has them. Click the amount to list them. Balance transfers are season-to-season moves shown for visibility; they are not counted in Money received.
 
-- **Money received** – the amount actually paid so far for the selected filters. Adjustments can appear as a linked note under this card. **Balance Transfers** can also appear as a linked note with **(not included)**. Those season-to-season moves are shown for visibility but are not counted in Money Received.
+- **Scheduled payments** – when the selected season has upcoming scheduled payments, a card below the totals shows the total still expected and how many payments, a note such as **$910.00 (3) of these have failed before** when some have failed, and a **See the scheduled payments** link.
 
-- **Percent received** – how much of your net revenue has been collected as a percentage.
-
-- **Scheduled Payments** – when the selected season has at least one upcoming scheduled payment, a fifth card shows the total still expected. The card counts only pending scheduled payments (not failed ones). A link under the total opens the Scheduled Payments list for that season (for example **3 upcoming payments**). Failed scheduled amounts appear as a separate note such as **$91,138 in 12 failed payments (not included)** when any exist.
-
-- **Average Sale** – net revenue divided by the number of paying campers. The card is labeled **Average Sale** with **Per paying camper** and **Excludes campers attending for free**. Campers whose balance after discounts is zero (for example a full staff scholarship) do not pull this average down.
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/revenue-summary-totals.png" width="1984" height="324" alt="The summary cards: Gross revenue, Accounts receivable, Net revenue, Average sale per camper, Money received, and Discounts, with a Not counted as revenue note below" />
 
 <Callout kind="info" collapsed="false">
-  The **Scheduled Payments** card ignores the report date range, because scheduled payments are future-dated. When a date range is set, the card shows **All dates (the date range does not apply)** so the figure is not mistaken for the filtered period. If the season has no scheduled payments, the card is hidden and the top row stays four equal columns.
+  Scheduled payments are future-dated, so the date range does not narrow them. With all dates, the card notes that it counts every payment still scheduled.
 </Callout>
 
 Use this section to confirm that what you have **billed**, what you have **collected**, and the **remaining balance** all make sense for your reconciliation period.
 
 <Callout kind="info" collapsed="false">
-  If at least one active registration line belongs to a Session/Product marked as **Non-revenue session**, the top of the report shows a separate callout with the matching dollar total and registration count for the current season and date filters.
+  If at least one active registration line belongs to a Session/Product marked as **Non-revenue session**, the top of the report shows a separate **Not counted as revenue** card with the matching dollar total and registration count for the current season and date filters.
 </Callout>
 
 When non-revenue session lines are present:
@@ -112,15 +118,15 @@ When non-revenue session lines are present:
 
 - **Net revenue** subtracts those non-revenue session line totals so the net figure excludes them.
 
-- A short note appears on the **Net revenue** card to explain why the net value differs.
+- The **Not counted as revenue** card explains that those sessions are left out of the totals.
 
 <Callout kind="tip" collapsed="false">
-  When there is a remaining balance, you may see it as an underlined link labeled like "$4,250 A/R". Select this link to open the Accounts Receivable report for the same season or program group and review which accounts make up that balance.
+  The **Accounts receivable** card shows the remaining balance. Open the Accounts Receivable report for the same season to review which families make up that balance.
 </Callout>
 
 ## Revenue by profile field
 
-When you choose a field in **Group revenue by profile field**, the report adds a **Revenue by Grade** style table at the top (the heading uses the field you selected), above the Products, Payments, and Discounts sections.
+When you save a field in **Group revenue by**, the report adds a **Revenue by Grade** style table (the heading uses the field you selected), above the Revenue by session, Payments by type, and Discounts tables.
 
 Each row is one answer value for that field.
 
@@ -131,14 +137,14 @@ Each row is one answer value for that field.
 </ParamField>
 
 <ParamField body="Campers" param-type="number" required="true" deprecated="false">
-  Number of distinct campers that match this field value within the current season/program group and date range filters.
+  The heading uses your camp's term for campers. Number of distinct campers that match this field value within the current season/program group and date range filters.
 </ParamField>
 
-<ParamField body="Net Revenue" param-type="currency" required="true" deprecated="false">
+<ParamField body="Net revenue" param-type="currency" required="true" deprecated="false">
   Estimated revenue for the row after applying the season's overall discount rate to that row's gross.
 </ParamField>
 
-<ParamField body="Avg Net Revenue" param-type="currency" required="true" deprecated="false">
+<ParamField body="Avg net" param-type="currency" required="true" deprecated="false">
   That row's estimated net revenue divided by its camper count.
 </ParamField>
 
@@ -146,25 +152,25 @@ Each row is one answer value for that field.
   Total revenue attributed to registrations with this field value (before the season-wide discount estimate).
 </ParamField>
 
-A footnote under the table explains the estimate, for example: **Net Revenue and Avg Net Revenue are estimates: discounts are not tied to a Grade, so each row is reduced by the season's overall discount rate (12.3% of gross), and the average divides that by its campers.**
+Net revenue and Avg net are estimates: discounts are not tied to a profile answer, so each row is reduced by the season's overall discount rate. Hover the **Net revenue** heading to see the rate, for example **Estimated with your season's 12.3% discount rate.**
 
 Use this table to see how revenue and enrollment split across a profile answer, for example comparing revenue by grade, by session choice, or by any other profile field your camp collects.
 
-## Products table
+## Revenue by session table
 
-The Products table shows how revenue breaks down by the items you sell (for example, camp sessions, add-ons, or merchandise). Each row represents a single product.
+The **Revenue by session** table (the heading uses your camp's term for products) shows how revenue breaks down by the items you sell (for example, camp sessions, add-ons, or merchandise). Each row represents a single product.
 
 ### Columns
 
-<ParamField body="Product" param-type="text" required="true" deprecated="false">
-  Name or description of the product that was sold, such as "Week 1 Day Camp" or "Lunch Add-on".
+<ParamField body="Session" param-type="text" required="true" deprecated="false">
+  Name of the product that was sold, such as "Week 1 Day Camp" or "Lunch Add-on". The heading uses your camp's term for products. Click a name to see who bought it.
 </ParamField>
 
 <ParamField body="Quantity" param-type="number" required="true" deprecated="false">
   Total number of units sold for the product during the selected filters (for example, camper enrollments or items).
 </ParamField>
 
-<ParamField body="Average Cost" param-type="currency" required="true" deprecated="false">
+<ParamField body="Average cost" param-type="currency" required="true" deprecated="false">
   Average price paid per unit of the product, calculated from the sales included in the report.
 </ParamField>
 
@@ -174,21 +180,25 @@ The Products table shows how revenue breaks down by the items you sell (for exam
 
 Use this table to identify which products generate the most revenue and to spot pricing or enrollment trends across your offerings.
 
-The products table footer shows the total quantity sold and, beneath it, a unique-person count such as **42 unique campers** (your camper wording may differ). That count is distinct people across the products listed, so it can be lower than the sum of quantity when the same person appears on more than one product.
+The table footer shows the total quantity sold, and the line under the table heading shows a unique-person count such as **293 campers** (your camper wording may differ).
 
-## Payments table
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/revenue-summary-products.png" width="1984" height="830" alt="The Revenue by session table with a Type to filter box, Export button, and columns Session, Quantity, Average cost, and Total revenue, with a Total row" /> That count is distinct people across the products listed, so it can be lower than the sum of quantity when the same person appears on more than one product.
 
-The Payments table summarizes **money received** by payment type. Each row represents a type of payment or adjustment.
+## Payments by type table
+
+The **Payments by type** table summarizes **money received** by payment type. Each row represents a type of payment or adjustment.
 
 ### Columns
 
-<ParamField body="Payment Type" param-type="text" required="true" deprecated="false">
+<ParamField body="Payment type" param-type="text" required="true" deprecated="false">
   Category of payment, such as **Credit Card**, **Cash**, **Check**, **ACH**, **Refund**, **Void**, **Adjustment**, or **Balance Transfers**.
 </ParamField>
 
 <ParamField body="Amount" param-type="currency" required="true" deprecated="false">
-  Total amount for that payment type within the selected filters. Positive values usually indicate money received; negative values indicate money returned or reversed.
+  Total amount for that payment type within the selected filters. Positive values usually indicate money received; negative values indicate money returned or reversed. Click an amount to open the payments that make it up.
 </ParamField>
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/revenue-summary-payments.png" width="1984" height="1444" alt="The Payments by type table listing payment, refund, and void rows by method, Surcharge Fees with a note that they are not added into any total, Adjustments, Balance Transfers, and a Total row" />
 
 ### Understanding common payment types
 
@@ -208,13 +218,13 @@ You may also see:
 
 - **Adjustments** – Manual changes applied to balances, which can increase or decrease totals depending on the context.
 
-- **Balance Transfers** – Credits or balances moved from one season to another. The row is labeled **Balance Transfers (not included in Money Received)**. Select the label to open the Payments report filtered to **Balance Transfer** rows for the same season.
+- **Balance Transfers** – Credits or balances moved from one season to another. The row is labeled **Balance Transfers**. Click its amount to open the Payments report filtered to **Balance Transfer** rows for the same season.
 
 <Callout kind="alert" collapsed="false">
   Refunds, voids, and negative adjustments reduce your payment totals. When reconciling to bank deposits, be sure to account for these entries alongside positive payment types. Do not treat **Balance Transfers** as new cash collected.
 </Callout>
 
-Use the Payments table to confirm that the total money received for the period matches what you expect from your bank deposits and processor reports, once you consider timing and fees.
+Use the Payments by type table to confirm that the total money received for the period matches what you expect from your bank deposits and processor reports, once you consider timing and fees.
 
 ## Discounts table
 
@@ -240,21 +250,15 @@ Compare discounts here with the **Discounts** figure in the summary metrics to u
 
 Export options help you share the Revenue Summary, save it for your records, or analyze it further in other tools.
 
-Many accounts see export buttons directly above the tables for:
-
-- PDF
+Each table has its own **Export** button beside its **Type to filter...** box. The menu offers:
 
 - Excel
 
 - CSV
 
-- Print/copy
+- PDF
 
-Some setups also offer a dedicated export action that creates a full Revenue Summary file for download.
-
-<Callout kind="info" collapsed="false">
-  If you do not see the export option you expect, check with your Campium administrator. Export formats can vary by account.
-</Callout>
+- Print and Copy
 
 Use these tabs to choose the export format that fits your task:
 

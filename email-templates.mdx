@@ -34,7 +34,9 @@ Choose **Email Templates** from the available admin settings.
 </Step>
 <Step title="Review the template list">
 
-The Email Templates list opens with your saved templates and available actions. Use **Add New Template** to create one. Per-row **Preview** still opens a view of a template. The visual **Template Library** thumbnail browser is temporarily off.
+The Email Templates list opens with your saved templates. Use **Add New Template** to create one, or **Template Categories** to manage categories. Each row's three-dot menu has **Edit**, **Preview**, and **Delete**.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/email-templates-header.png" width="2080" height="170" alt="Email Templates page header with Template Categories and Add New Template buttons" />
 
 </Step>
 </Steps>
@@ -45,13 +47,15 @@ The main list helps you find the right template quickly and see how it is being 
 
 - **Template Name** shows the name of the template. Use clear names so staff can recognize the right template when choosing one in other parts of Campium.
 - **Category** groups related templates together. Categories are optional, but they help when your organization has many templates.
-- **Visibility** shows who can view or use the template: **Everyone at your organization** (shared with all staff) or **Only you** (private to your login). Super users may also see a system/global scope that publishes a template across all sites.
+- **Visibility** shows who can view or use the template: **Everyone** (shared with all staff) or **Only you** (private to your login). Super users may also see a system/global scope that publishes a template across all sites.
 - **Subject** shows the saved email subject line that will be used when the template is inserted into a message.
 - **Description** gives staff a short internal note about what the template is for.
-- **Usage** shows where the template is already assigned or referenced. This is especially helpful for spotting templates connected to form email settings.
-- **Status** shows whether the template is active or inactive.
-- **Preview** opens a view of the template so you can check the subject and message before editing or using it.
-- **Delete** removes the template if it is no longer needed.
+- **Usage** shows how many forms use the template. This is especially helpful for spotting templates connected to form email settings.
+- **Status** is a switch that turns the template on (active) or off (inactive).
+- **Preview** (in the row's three-dot menu) opens a view of the template so you can check the subject and message before editing or using it.
+- **Delete** (in the row's three-dot menu) removes the template if it is no longer needed. Templates that password reset and other automatic emails depend on cannot be deleted.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/email-templates-list.png" width="1984" height="424" alt="Email Templates table with Template Name, Category, Visibility, Subject, Description, Usage and Status columns, showing the Reference Request template with an Everyone badge and its Status switch on" />
 
 <Callout kind="alert">
 
@@ -61,7 +65,9 @@ Before you deactivate or delete a template, check its **Usage** value and any wo
 
 ## Add a new template
 
-Select **Add New Template** to open a blank template editor. Use the list view to sort and review details such as usage, status, or visibility. Visual thumbnail browsing (**Template Library**) is temporarily unavailable; use per-row **Preview** or open a template to review it.
+Select **Add New Template** to open **New Template**. Enter a **Template Name**, optionally pick a **Category**, choose **Who can use it** (**Everyone at your camp** or **Only you**), then click **Create** to open the template editor. Use the list view to sort and review details such as usage, status, or visibility.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/email-templates-new.png" width="896" height="824" alt="New Template dialog with Template Name, Category (optional), Who can use it set to Everyone at your camp, and Cancel and Create buttons" />
 
 ## Organize templates with categories
 
@@ -82,27 +88,33 @@ Create a template when you want a reusable message for a repeated process such a
 <Steps>
 <Step title="Open a blank template">
 
-Go to **Admin** and open **Email Templates**, then select **Add New Template**.
+Go to **Admin** and open **Email Templates**, then select **Add New Template**. Enter a name and click **Create**.
 
 </Step>
 <Step title="Enter the basic details">
 
-Add a template name, optional description, optional category, visibility, and subject line.
+In the **Template** panel, check the **Name** and add an optional **Description**, **Category**, and **Who can use this template**. Then add the **Subject** in the **Email body** panel.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/email-templates-editor-details.png" width="1352" height="608" alt="Template panel of the editor with Name, Description, Category with a Manage categories link, and Who can use this template set to Everyone" />
 
 </Step>
 <Step title="Build the email body">
 
-Write the email message and insert any merge fields needed for personalized content.
+Write the email message and use **Insert merge field** to add personalized content.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/email-templates-editor-body.png" width="1352" height="1486" alt="Email body panel with Import HTML, the Subject, the formatting toolbar with Insert merge field, the message, Display login button, and Attachments with Choose files" />
 
 </Step>
 <Step title="Add optional content">
 
-If needed, enable the login button, include images or attachments, and use AI Rewrite to adjust the wording.
+If needed, check **Display login button**, add images under **Attachments** with **Choose files**, and use **AI Rewrite** (when it is on for your camp) to adjust the wording.
 
 </Step>
 <Step title="Preview, send a test, and confirm the auto-save">
 
-The editor shows **Your template saves automatically.** As you edit, the status updates to **Saving...** and then **Saved just now.** Use **Preview** to open the message in a new tab. Use **Send preview** to email a test copy. Use **Save** when you want to force an immediate save.
+The bar at the bottom of the editor shows **Your template saves automatically.** As you edit, the status updates to **Saving…** and then **Saved just now.** Use **Preview** to see the message the way a recipient would. Use **Send preview** to email a test copy. Use **Save** when you want to force an immediate save.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/email-templates-editor-bar.png" width="2080" height="128" alt="Editor bottom bar reading Your template saves automatically, with Preview, Send preview and Save buttons" />
 
 A successful save leaves the template available in the Email Templates list and ready for use in supported areas of Campium.
 
@@ -114,7 +126,7 @@ A successful save leaves the template available in the Email Templates list and 
 Use **Import HTML** when you already have a designed email in Mailchimp, Constant Contact, or a similar tool and want to bring that layout into Campium.
 
 1. Open a template under **Admin → Email Templates**.
-2. Click **Import HTML** near the email body.
+2. Click **Import HTML** at the top right of the **Email body** panel.
 3. Paste the HTML (or upload an `.html` file). Helper text: **In Mailchimp, open the campaign and use Export as HTML. In other tools, look for Export, Download HTML or View source.**
 4. Click **Import**. Campium keeps the layout, inlines styles so Gmail and Outlook show it correctly, and swaps common first name, last name, and email tags for Campium merge fields.
 
@@ -127,11 +139,13 @@ If you paste HTML into the message area instead of using **Import HTML**, Campiu
 ### Send a test email from the editor
 
 1. Open a template and click **Send preview** in the bottom action bar (next to **Preview** and **Save**).
-2. In **Send Test Email**, choose a recipient under **To** (your signed-in admin address is offered), or enter one or more addresses in the optional field (**Optional - separate multiple addresses with commas**). You can send to up to 10 addresses.
+2. **Send Test Email** goes only to you: **To** shows your signed-in admin address.
 3. Note: **The test email uses the subject and body as they are on screen now. Merge fields are filled in from your own profile, so camper and guardian fields may come through blank.**
-4. Click **Send Test**. Success feedback: **Email Sent.**
+4. Click **Send Test**, then confirm. Success feedback: **Email Sent.**
 
-You need access to open the template (shared organization templates, or private templates you own). The side panel may still offer **Preview email** for an on-screen preview without sending.
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/email-templates-send-test.png" width="896" height="564" alt="Send Test Email dialog addressed to your own email, with the note about merge fields and Cancel and Send Test buttons" />
+
+You need access to open the template (shared templates, or private templates you own). The **Preview** panel beside the editor also has **Preview email** for an on-screen preview without sending.
 
 ## Edit template fields and options
 
@@ -142,16 +156,14 @@ Use the editor to update both the message itself and the details staff see when 
 - **Name** is the internal title staff see in lists and template pickers.
 - **Description** helps explain when to use the template.
 - **Category** helps keep templates organized.
-- **Visibility** controls who can access the template. Choose **Everyone at your organization** to share it with all staff, or **Only you** to keep it private to your login. Super users may also have a system/global scope that makes the template available across all sites.
+- **Who can use this template** controls who can access the template. Choose **Everyone** to share it with all staff, or **Only you** to keep it private to your login. Super users may also have a system/global scope that makes the template available across all sites.
 - **Subject** is the email subject line recipients will see.
 - **Email body** is the main content of the message.
 - **Merge fields** let you pull in details from the related person, form, or workflow. For campers, you can also insert **Camper Years at camp (5)** (`[Camper_years_at_camp]`) and **Camper Years at camp (5th)** (`[Camper_years_at_camp_ordinal]`).
-- **BCC** blind-copies one or more email addresses whenever this template is used to send a message. Recipients on the To line do not see the BCC addresses.
-- **Display Login button** adds a login button when the message needs one, so recipients get a clear link back to their portal.
-- **File attachment** lets you attach a supporting file that goes out with the template.
-- **Images and attachments** let you include visual content or supporting files.
+- **Display login button** adds a login button when the message needs one, so recipients get a clear link back to their portal.
+- **Attachments** let you add up to 5 images with **Choose files**.
 - **AI Rewrite** helps revise the wording of your message. Failure and **Clean formatting and try again** match [Mass Emails](/mass-emails#ai-rewrite).
-- Changes save automatically (**Your template saves automatically.** / **Saving...** / **Saved just now.**). **Save** still forces an immediate save.
+- Changes save automatically (**Your template saves automatically.** / **Saving…** / **Saved just now.**). **Save** still forces an immediate save.
 - **Preview** shows how the message will look before you use it.
 - **Send preview** emails a test copy of the subject and body as they appear on screen (see [Send a test email from the editor](/email-templates#send-a-test-email-from-the-editor)).
 

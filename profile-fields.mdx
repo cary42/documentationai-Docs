@@ -36,7 +36,9 @@ Signature fields are still **Text** fields with **Is this a signature field?** s
 
 Open **Admin → Profile Fields** at `/admin/profile-fields.php`. You need the **Profile Fields** permission, listed as `custom_module`, to access the page.
 
-The page opens to a searchable table of all profile fields in your database. From there, you can add fields, edit existing ones, manage options, review usage, and control access.
+The page opens to a searchable table of all profile fields in your database, with **All**, **Active**, **Inactive**, and **Limited access** filters above it.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/profile-fields-list.png" width="1984" height="1102" alt="The Profile Fields table with Search, the All, Active, Inactive and Limited access filters, and columns for Field Name, Status, User Type, Field Type, Health report and Description" /> From there, you can add fields, edit existing ones, manage options, review usage, and control access.
 
 ## Understand the main screen
 
@@ -45,13 +47,13 @@ The main Profile Fields screen gives you a high-level view of every field and ho
 | Column            | What it shows                                                            |
 | ----------------- | ------------------------------------------------------------------------ |
 | **Field Name**    | The label staff see for the field                                        |
+| **Status**        | Whether the field is Active or Inactive. The info icon explains: **Inactive hides the field from profiles and reports in every season. Answers are kept, so setting it back to Active restores them.** |
 | **User Type**     | Which people the field applies to: Campers, Parents, Staff, All Users, or **Family** (one shared answer) |
 | **Field Type**    | Text, Date, Choose One, Choose Many, Ranked Choice, Link to a User, or **Signature** when the field is a signature field |
 | **Health report** | A checkmark if the field appears on health reports                       |
 | **Description**   | An internal note about the field - not seen by families                  |
-| **Status**        | Whether the field is Active or Inactive. The info icon explains: **Inactive hides the field from profiles and reports in every season. Answers are kept, so setting it back to Active restores them.** |
 
-Each row also includes a dropdown menu (⋮) with actions for that field. Not every action appears on every row — visibility depends on the field type and whether it is a system field.
+Each row also includes a three-dot menu with actions for that field. Not every action appears on every row; visibility depends on the field type and whether it is a system field.
 
 | Action                          | What it does                                        | When it appears                              |
 | ------------------------------- | --------------------------------------------------- | -------------------------------------------- |
@@ -63,13 +65,17 @@ Each row also includes a dropdown menu (⋮) with actions for that field. Not ev
 | **Copy Field**                  | Duplicate the field setup without copying answers   | Non-primary fields only                      |
 | **Access Rights**               | Control which staff roles can see this field's data | When access rights are enabled for the field |
 
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/profile-fields-row-menu.png" width="558" height="562" alt="A field's three-dot menu with Edit Profile Field, Options, View Usage in Forms/Reports, Remove Everyone's Response, Delete Profile Field, Copy Field, and Access Rights" />
+
 ## Add a new field
 
 Create a new field when you need to track information that Campium does not provide as a built-in field.
 
 ### Field settings
 
-Use the Add New Field form to define the field.
+Click **Add New Field** to open the **New Profile Field** dialog.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/profile-fields-new-field.png" width="1344" height="2064" alt="The New Profile Field dialog with Field Name, Is this a signature field?, Type of Field, This field will be used for, Default Question Text, Default Field Formatting, Include on health report, Who has access?, and Description, plus Cancel and Save Field" />
 
 <ParamField body="Field name" param-type="string" required="true" deprecated="false" show-location="false">
   The label staff see. Keep it under 50 characters, do not use commas, and do not prefix the user type in the name. A field name cannot be **Family ID** and cannot start with **camper** or **staff**.
@@ -108,18 +114,18 @@ Use the Add New Field form to define the field.
 </ParamField>
 
 <ParamField body="Mask on screens" param-type="boolean" required="false" deprecated="false" show-location="false">
-  For text fields only. When on, profiles, Quick View, reports, and exports show only the last 4 characters as `xxxxx1234`. Staff can click the eye (**Show full value** / **Hide full value**) on a profile field to reveal the full answer; exports stay masked. New fields named like SSN or Social Security start with masking on. Helper on the switch: **Show only the last 4 characters (xxxxx1234) on reports and profiles. Click the eye to see the full value.**
+  For text fields only, when you edit the field. When on, profiles, Quick View, reports, and exports show only the last 4 characters as `xxxxx1234`. Staff can click the eye (**Show full value** / **Hide full value**) on a profile field to reveal the full answer; exports stay masked. New fields named like SSN or Social Security start with masking on. Helper on the switch: **Show only the last 4 characters (xxxxx1234) on reports and profiles. Click the eye to see the full value.**
 </ParamField>
 
 <ParamField body="Who has access" param-type="string" required="false" deprecated="false" show-location="false">
-  Limits field visibility by role. If left empty, all CampiumDB users can see the field data.
+  Limits field visibility by role. Roles you leave out cannot see this field. With no role picked, only Administrators can see it.
 </ParamField>
 
 <ParamField body="Description" param-type="string" required="false" deprecated="false" show-location="false">
   An internal-only note that helps staff understand the field's purpose.
 </ParamField>
 
-After you save, the field appears in the Profile Fields table.
+After you click **Save Field**, the field appears in the Profile Fields table.
 
 <Callout kind="info" collapsed="false">
   If you create a **Choose One**, **Choose Many**, or **Ranked Choice** field, the field is not ready for use until you add options.
@@ -196,7 +202,9 @@ On the parent portal and registration forms, families see one dropdown per rank 
 
 ## Manage options for choice fields
 
-Choose One, Choose Many, and Ranked Choice fields depend on an option list. After creating the field, open **Options** from the row menu to open the **Edit Options** dialog.
+Choose One, Choose Many, and Ranked Choice fields depend on an option list. After creating the field, open **Options** from the row menu (or click the list icon beside the field name) to open the **Edit Options** dialog, titled with the field's name.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/profile-fields-options.png" width="1024" height="1108" alt="The Edit Options dialog for a Choose One field with Add an option, Type to filter, Answers in Summer 2027, Select options to merge, Merge, Sort, and four options each showing No answers" />
 
 ### What you can do in Edit Options
 
@@ -206,9 +214,9 @@ Choose One, Choose Many, and Ranked Choice fields depend on an option list. Afte
 
 - **Sort options** with **A to Z** or **By number (0 to 9)**.
 
-- **Edit** an option from its ⋮ menu when a label needs to change.
+- **Edit** an option from its three-dot menu when a label needs to change.
 
-- **Hide option** / **Show option** from the ⋮ menu, so the choice stops (or starts again) appearing on the parent portal and in admin without deleting it.
+- **Hide option** / **Show option** from the three-dot menu, so the choice stops (or starts again) appearing on the parent portal and in admin without deleting it.
 
 - **Merge** selected options when two or more choices should become one. Check at least two options; the selection line reads **Select options to merge**, then **1 selected, pick one more**, then **N selected**. Merge combines them into the first checked option. Confirm with **Yes, merge**.
 
@@ -220,7 +228,7 @@ When the list is long, use **Type to filter...** beside **Answers in** to narrow
 
 ### Application Status colors
 
-For the staff **Application Status** field only, each option in **Edit Options** has a color control. Click the dot to pick a color. Helper text: **Click a dot to pick a color for that status on Staff Hub and the staff profile. Until you pick one, the color comes from the name: Hired is green, Returning is orange, DNR and Fired are red.** After you pick a custom color, the option's ⋮ menu offers **Reset to default color**. The same colors appear in **Admin → Staff Hub → Staff Hub Settings** under **Application Status colors**.
+For the staff **Application Status** field only, each option in **Edit Options** has a color control. Click the dot to pick a color. Helper text: **Click a dot to pick a color for that status on Staff Hub and the staff profile. Until you pick one, the color comes from the name: Hired is green, Returning is orange, DNR and Fired are red.** After you pick a custom color, the option's three-dot menu offers **Reset to default color**. The same colors appear in **Admin → Staff Hub → Staff Hub Settings** under **Application Status colors**.
 
 You can rename built-in statuses such as **Submitted**, **Hired**, **Returning**, **Full Time**, and **Contract Sent**. Staff Hub, contracts, and hiring rules still match them by their system name, so renaming the label does not break those flows. Reserved Application Status options cannot be deleted; Campium refuses with a message that the option is used by Staff Hub and the staff application, and that you can rename it instead.
 
@@ -228,8 +236,8 @@ You can rename built-in statuses such as **Submitted**, **Hired**, **Returning**
 
 Use this when a choice should stop appearing on the parent portal, registration forms, and admin profile pickers, but you still need the option on the Options list for history.
 
-1. Open **Options** for the field (modal title **Edit Options**).
-2. Open the option's ⋮ menu and select **Hide option**.
+1. Open **Options** for the field (the **Edit Options** dialog, titled with the field's name).
+2. Open the option's three-dot menu and select **Hide option**.
 3. Confirm with **Yes, hide it**. Campium explains that the option will no longer be offered on the parent portal or in admin, and that answers people already gave are kept.
 4. The option stays in your Options list with a **Hidden** badge.
 
@@ -315,7 +323,7 @@ System and primary fields cannot be deleted. If you need to stop using one of th
 Use **Remove Everyone's Response** when you want to wipe answers for a field without deleting the field itself. This is common at season change when parents should answer again.
 
 1. Open **Admin → Profile Fields**.
-2. Open the row menu (⋮) for the field and select **Remove Everyone's Response**.
+2. Open the row's three-dot menu for the field and select **Remove Everyone's Response**.
 3. In the **Remove responses** dialog, choose a scope:
    - **All responses** removes every saved answer for that field.
    - **Only responses last updated before:** removes answers whose last update is before the date you pick. Newer answers stay. Pick a date that is today or earlier.

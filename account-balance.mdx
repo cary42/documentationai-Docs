@@ -36,7 +36,7 @@ Use it with your scheduled payments and deposit reports to check that what is ow
 
 ### Season / program group
 
-The main filter is the season selector at the top of the page.
+The main filter is the season selector under the page title.
 
 - Select the season you want to review, or **All Seasons**. The report shows families with non-zero balances for that selection.
 
@@ -50,23 +50,27 @@ Above the family list, three summary cards total every row in the report. Click 
 
 - **Difference**: **Overall balance** minus **Overall scheduled**, which shows how much of what is owed is not yet scheduled. Click it to show the families where balance and scheduled differ.
 
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/account-balance-summary-cards.png" width="1984" height="308" alt="The three summary cards: Overall balance, Overall scheduled, and Difference, each with a total and a line saying which families it shows when clicked" />
+
 ## Columns in the Account Balance report
 
 Each family row has these columns.
 
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/account-balance-table.png" width="1984" height="1398" alt="The family list with columns Primary contact, Campers, Sessions, Reg. date, Revenue, Balance, Scheduled, and Note, with red-tinted Scheduled cells and a warning badge showing the difference" />
+
 ### Family and registration details
 
-- **Primary Contact**: The primary contact on the family account.
+- **Primary contact**: The primary contact on the family account.
 
-- **Users**: The users linked to this family’s registration for the selected season.
+- **Campers**: The campers on this family’s registration for the selected season. The header uses your camp's term for campers.
 
-- **Products**: The sessions, add-ons, or other products on the family’s registration. The header uses your camp's term for products, such as **Sessions**. When the list wraps past two lines, the cell shows a **more** link; click it to expand the list, then **less** to collapse it. Search, sort, and exports use the full list.
+- **Sessions**: The sessions, add-ons, or other products on the family’s registration. The header uses your camp's term for products, such as **Sessions**. When the list wraps past two lines, the cell shows a **More** link; click it to expand the list, then **Less** to collapse it. Search, sort, and exports use the full list.
 
-- **Reg. Date**: The date of the family's most recent registration for the season, shown in your camp's time zone (set under **Admin → Business Info & Logo**).
+- **Reg. date**: The date of the family's most recent registration for the season, shown in your camp's time zone (set under **Admin → Business Info & Logo**).
 
 ### Contact information
 
-- **Email**: The primary contact’s email address, with their phone number below it when one is on file.
+- **Email**: The primary contact’s email address, with their phone number below it when one is on file. On narrower screens this column is hidden and the email shows under the primary contact's name instead.
 
 ### Financial totals
 
@@ -78,9 +82,9 @@ Each family row has these columns.
 
 ### Notes and optional columns
 
-- **Note**: A free-text note for the family. Click the cell (**Click to add note** when empty) to edit it. Use it to record collection status, promises to pay, or other context.
+- **Note**: A free-text note for the family. Click the cell (**Add note** when empty) to edit it. Use it to record collection status, promises to pay, or other context.
 
-- **Profile-field columns** (optional): Columns for profile fields you choose with **Display Columns**. They appear only when you select them.
+- **Profile-field columns** (optional): Columns for profile fields you choose with **Columns**. They appear only when you select them.
 
 <Callout kind="info" collapsed="false">
   Compare **Revenue** with **Balance** to see how much of the family’s fees remain unpaid, and **Scheduled** with **Balance** to see whether future scheduled payments cover what is still owed.
@@ -88,11 +92,15 @@ Each family row has these columns.
 
 ## Choose which columns to show
 
-Click **Display Columns** above the table to add profile-field columns.
+Click **Columns** above the table to hide, move, or add columns. Only you see these choices.
 
-- Check the profile fields you want (type in the box to filter the list), then click **Save Display Columns**.
+- Under **Default columns**, uncheck a column to hide it, or use the arrows to move it.
+
+- Under **Profile fields**, check the fields you want (type in **Find a column...** to filter the list), then click **Update table**.
 
 - Fields you do not select stay hidden.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/account-balance-columns.png" width="640" height="1026" alt="The Columns menu with a Find a column box, the default columns checked with arrows to move them, and unchecked profile fields below" />
 
 ## Filter to mismatched balances
 
@@ -102,24 +110,26 @@ While a filter is on, a note reminds you that the cards always total every row, 
 
 ## Print mailing labels
 
-The **Export** menu includes **Mailing labels** for the families showing (summary card filter and search applied). Labels head each address with **The Zislin Family** (using that family's last name), print the apartment or unit line when one is on file, and start on the sheet's top row. If nobody qualifies, you see **There are no families to print labels for.**
+The **Export** menu includes **Mailing labels** for the families showing (summary card filter and search applied). Labels head each address with **The Zislin Family** (using that family's last name), print the apartment or unit line when one is on file, and start on the sheet's top row. Pick a **Printer type** (Avery sheet labels or Dymo roll labels), then click **Create labels**. If nobody qualifies, you see **There are no families to print labels for.**
 
 ## Send a message from the report
 
 The **Send Message** button at the top of the report opens the group message chooser (**How do you want to reach them?**) for **Email** or **Text** when you have those permissions. While counts load, each channel can show **Counting…**, then a reach line such as **N families · M addresses** or **N families · M phones**. A channel with nobody reachable stays disabled (for example **No one here has an email on file.**).
 
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/account-balance-send-message.png" width="896" height="792" alt="The Send Message window asking How do you want to reach them, with Email and Text choices and how many families, addresses, and phones each reaches" />
+
 1. Optionally click a summary card so the email list matches the families you are working with.
-2. Click **Send Message** and write your message. The default draft can include `[balance]` (that family's balance) and `[payment_method_button]` (a button that opens Payment Methods on the parent portal). Those tags fill in per family when the email sends.
-3. Click **Send Email** again in the composer when you are sending email. Campium loads the recipient list for the selected season and filter, then asks **Send account balance email?**
-4. Review the season name, the filter (**Mismatched only** or **Scheduled payments only**) when one is on, how many families and email addresses will receive the message, a short sample of names with balances, and any note about families skipped because neither guardian has an email address on file.
-5. Click **Send Email** to send, or **Cancel**.
+2. Click **Send Message**, then **Email**, and write your message. The default draft can include `[balance]` (that family's balance) and `[payment_method_button]` (a button that opens Payment Methods on the parent portal). Those tags fill in per family when the email sends.
+3. Review who it reaches: the number of families and email addresses (click **Show names** to list them) and any note about families skipped because they have no email on file.
+4. Click **Send email** to see a sample message filled in for one family. Click **Send me a sample** if you want a copy yourself.
+5. Click **Send email** again. Campium asks you to confirm how many families and addresses it goes to. Click **Yes, send it**, or **Back to editing**.
 
 Only families with a positive balance in the current filter are emailed. If nobody qualifies, you see a warning instead of the confirmation.
 
 ## Red-cell mismatch warning
 
 <Callout kind="alert" collapsed="false">
-  When a family’s scheduled payments do **not** equal their balance, that family's **Scheduled** cell is highlighted in red with a warning icon. Only that cell turns red, not the whole row. Hover the icon to see **Scheduled amount does not equal the balance.** The red tint on a **Balance** cell only means the family owes money.
+  When a family’s scheduled payments do **not** equal their balance, that family's **Scheduled** cell is highlighted in red with a warning badge that shows the difference. Only that cell turns red, not the whole row. Hover the badge to see **Scheduled amount does not equal the balance.** The red tint on a **Balance** cell only means the family owes money.
 </Callout>
 
 When you see a red **Scheduled** cell:
@@ -141,7 +151,7 @@ When you see a red **Scheduled** cell:
   </Step>
 
   <Step title="Choose the season / program group" icon="settings" title-type="p">
-    - In the season selector at the top of the page, choose the season you want to review, or **All Seasons**.
+    - In the season selector under the page title, choose the season you want to review, or **All Seasons**.
   </Step>
 </Steps>
 

@@ -13,14 +13,14 @@ Staff Hub shows where each staff member is in your hiring process. One table lis
 You still build and review the staff application itself on **Forms**. See [Staff Applications](/staff) for creating the form and how applicants log in and complete it. Use Staff Hub to track many people at once and move hires forward.
 
 <Callout kind="info" collapsed="false">
-  Staff Hub reads from the staff forms you connect to each season. If the table is empty, open **Staff Hub Settings** (top right of the page) and choose at least one staff form for each season. Changes in that panel save automatically. Until a season has a form, no one from that season appears. When another season is already set up, **Copy from another season** reuses its forms. That copy button (and **Staff Hub Settings**) needs Admin access. Without it, the button stays hidden.
+  Staff Hub reads from the staff forms you connect to each season. If the table is empty, open **Staff Hub Settings** (the panel beside the **Season** filter) and choose at least one staff form for each season. Changes in that panel save automatically. Until a season has a form, no one from that season appears. When another season is already set up, **Copy from another season** reuses its forms. That copy button (and **Staff Hub Settings**) needs Admin access. Without it, the button stays hidden.
 </Callout>
 
 ## Open Staff Hub
 
 Staff Hub is available from **Admin → Staff Hub**. You need the **Staff Hub** permission (under the **Admin** category). Administrators get it by default.
 
-When it loads, you see a **Season** filter, summary tiles (five by default; more when **Returning**, **Submitted**, or **Hired** appears), and a roster table of staff for the seasons in the filter. Name search, **Application status**, export buttons, and pagination sit in the bar above the table.
+When it loads, you see a **Season** filter, summary tiles (five by default; more when **Returning**, **Submitted**, or **Hired** appears), and a roster table of staff for the seasons in the filter. **Search staff**, **Application status**, **Columns**, **Export**, and pagination sit in the bar above the table.
 
 When staff finished your main staff application before that form's **Staff season assignment** was turned on, they can have no **Application Status** and stay out of **Submitted**. Staff Hub then shows a warning that names how many people are affected, with **Mark them Submitted** (or **Mark all N Submitted**). Confirm with **Yes, mark Submitted**. Each profile gets a note. You need permission to edit profiles for that bulk mark.
 
@@ -38,16 +38,18 @@ When your **Application Status** field has options, an **Application status** fi
 
 Above the roster, tiles summarize the current season filter:
 
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/staff-hub-tiles.png" width="1984" height="156" alt="Staff Hub summary tiles: Returning, Submitted, Ready for Offer with its gear, Awaiting Forms, Contracts Sent, Total Signed, Signed This Week, and Hired, each with a count" />
+
 <Card title="Summary tiles" icon="chart-bar" horizontal="false">
-  - **Submitted** - staff whose **Application Status** matches your Submitted option. The tile title shows the label you gave that option under **Admin → Profile Fields** (not always the word **Submitted**). This tile appears only when that option exists. Clicking it filters the roster the same way **Returning** does. Active filter note still says **Showing N staff marked Submitted. Click the tile again to show everyone.**
+  - **Submitted** - staff whose **Application Status** matches your Submitted option. The tile title shows the label you gave that option under **Admin → Profile Fields** (not always the word **Submitted**). This tile appears only when that option exists. Clicking it filters the roster the same way **Returning** does. Active filter note: **Showing N staff marked Submitted.** with a **Show all** link.
 
-  - **Returning** - staff whose **Application Status** matches your Returning option. The tile title shows your renamed label when you changed it. This tile appears only when that option exists. Active filter note: **Showing N staff marked Returning. Click the tile again to show everyone.**
+  - **Returning** - staff whose **Application Status** matches your Returning option. The tile title shows your renamed label when you changed it. This tile appears only when that option exists. Active filter note: **Showing N staff marked Returning.** with **Show all**.
 
-  - **Hired** - staff whose **Application Status** is **Hired** or **Full Time** (using your renamed labels when you changed them). Tile tip: **Staff whose Application Status is Hired or Full Time.** This tile appears only when those options exist on **Application Status**. Active filter note: **Showing N staff marked Hired or Full Time. Click the tile again to show everyone.**
+  - **Hired** - staff whose **Application Status** is **Hired** or **Full Time** (using your renamed labels when you changed them). Tile tip: **Marked Hired or Full Time.** This tile appears only when those options exist on **Application Status**. Active filter note: **Showing N staff marked Hired or Full Time.** with **Show all**.
 
-  - **Ready for Offer** - staff whose **Application Status** is one you marked as ready, and who still have no contract for the seasons in the filter (or, with no season filter, for any season that has not ended). Use the gear on this tile (**Choose which statuses count as Ready for Offer**) to open **Ready for Offer statuses**. Helper text: **Staff with one of these statuses and no contract for the season count as Ready for Offer.** Pick statuses, then **Save**. Until you save at least one status, the tile stays at zero and clicking it opens the same modal. Active filter note: **Showing N staff with a Ready for Offer status and no contract yet. Click the tile again to show everyone.**
+  - **Ready for Offer** - staff whose **Application Status** is one you marked as ready, and who still have no contract for the seasons in the filter (or, with no season filter, for any season that has not ended). Use the gear on this tile (**Choose which statuses count as Ready for Offer**) to open **Ready for Offer statuses**. Helper text: **Staff with one of these statuses and no contract for the season count as Ready for Offer.** Pick statuses, then **Save**. Until you save at least one status, the tile stays at zero and clicking it opens the same modal. Active filter note: **Showing N staff ready for an offer.** with **Show all**.
 
-  - **Awaiting Forms** - staff who still have required staff forms unfinished. Required forms are the ones you connect for each season in **Staff Hub Settings**. In the Forms panel, those forms show a **Required** badge. A signed contract is not required for this count. Red statuses such as Rejected, DNR, or Fired are left out. Active filter note: **Showing N staff who still have required forms to finish. Click the tile again to show everyone.**
+  - **Awaiting Forms** - staff who still have required staff forms unfinished. Required forms are the ones you connect for each season in **Staff Hub Settings**. In the Forms panel, those forms show a **Required** badge. A signed contract is not required for this count. Red statuses such as Rejected, DNR, or Fired are left out. Active filter note: **Showing N staff who signed and still owe forms.** with **Show all**.
 
   - **SIN expiring** - Canadian camps with [TD1 collection](/td1-collection) on. Tip: **Staff whose SIN on their latest TD1 has expired or expires in the next 30 days.** Click the tile to filter the roster, then use **Request a new TD1 from them** (or **Request a new TD1 from all N**) for a bulk request.
 
@@ -58,7 +60,7 @@ Above the roster, tiles summarize the current season filter:
   - **Signed This Week** - contracts signed in the last seven days. Shown only when the **Contracts Module** is on.
 </Card>
 
-Tile counts reflect the full season filter until you apply a profile-field filter (below). Name search does not change the tiles. Click a tile to filter the roster to that group, and click it again to show everyone. With no tile filter on, the note above the roster says **Click a tile above to filter this list.** This browser remembers your tile choice. Clicking **Ready for Offer** or **Returning** also sets the **Application status** filter to match.
+Tile counts reflect the full season filter until you apply a profile-field filter (below). Name search does not change the tiles. Click a tile to filter the roster to that group. Click it again, or click **Show all**, to show everyone. With no tile filter on, the note above the roster says **Click a tile above to filter this list.** This browser remembers your tile choice. Clicking **Ready for Offer** or **Returning** also sets the **Application status** filter to match.
 
 ## Filter by profile fields
 
@@ -68,6 +70,8 @@ Use **Filters** (top right of the roster) to narrow the roster by staff profile 
 2. In a row, **Pick a field**, choose an operator, then enter or pick a value.
 3. Only matching rows stay in the roster, and the tile counts update to match. Status shows **Updating...** while the filter applies.
 4. **Add filter** for more rows (every complete row must match). **Clear all** removes every row and chip.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/staff-hub-filters.png" width="1980" height="558" alt="The Filter staff by profile fields panel open under the Filters button, with a Pick a field row, Add filter, and Save as" />
 
 When the filter names exactly one season (with a ready snapshot), **Profile answers as of** appears under that Season row, the same control used on custom reports and Recipients:
 
@@ -84,9 +88,10 @@ Supported field types: Choose One, Choose Many, Ranked Choice, Text, and Date. O
 
 Above the table, the toolbar includes:
 
-- **Filter by staff name** - searches staff names only. Tile counts stay on the full season filter.
+- **Search staff** - searches staff names only. Tile counts stay on the full season filter.
 - **Application status** - see [Filter by application status](#filter-by-application-status).
-- Export buttons (`Copy`, `Excel`, `CSV`, `PDF`, `Print`, `Email`) - tooltip: **Exports every staff member in the current filter, not just this page**.
+- **Columns** - show or hide roster columns.
+- **Export** - tooltip: **Exports every staff member in the current filter, or only the selection when people are ticked**.
 - **Rows per page** - **50**, **100**, **200**, **500**, or **All**, with **Previous** / **Next** and **Showing first-last of total** (and **Page n of pages** when there is more than one page). Staff Hub always opens at **50** rows; a larger choice is for this visit only.
 
 The header checkbox (**Select all staff on this page**) checks every row on the page. When every row on the page is checked and more pages match your filters, the bar offers **Select all N matching**. While that runs, the button reads **Selecting...**. With everyone matching selected, the bulk bar shows **N selected across all pages**, and confirmations say **across all pages**. **Clear** drops the selection. Your filters (season, status, name, profile fields, tiles) decide who counts as matching. If a page fails to load, you see **The list could not be loaded. Try again.**
@@ -95,7 +100,11 @@ The header checkbox (**Select all staff on this page**) checks every row on the 
 
 Each staff member is one row. From left to right, the roster shows:
 
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/staff-hub-roster.png" width="1984" height="1800" alt="The Staff Hub roster with Search staff, All statuses, Columns, Export and paging above rows showing each person's Application status, name and contact details, Forms counts with View forms, and Contracts counts with View contracts" />
+
 - **Application status** - where the person is in your process (for example, applied, interviewing, hired). It always comes from the staff profile field named **Application Status** (any capitalization). When that field is a dropdown, you can change the status in the table and it saves right away. The same status appears as a strip under the person's profile header (**Change** when you have Staff Hub permission). Colors match what you set under **Application Status colors** in Staff Hub Settings (or Profile Fields **Edit Options**). **Rejected**, **Declined**, **Withdrawn**, **DNR**, and **Do Not Rehire** show in red on the roster and the profile when you leave them on the default colors. Changing someone who is **DNR**, **Do Not Rehire**, **Fired**, **Dismissed**, or **Terminated** asks you to confirm with their name and current status (for example **Alex is DNR. Are you sure you want to change their Application status?**), with **Yes, change it** / **Cancel**. Setting a status that also requests a W-4 or an I-9 asks first on that row, the same way bulk status does (for example **Set Alex to Hired? Hired requests a W-4…**), with **Set status** / **Cancel**. Other edit screens cannot change a locked status; they say it is locked and that you can change it from Staff Hub or the status at the top of the profile. When a season closes and its profile snapshot finishes (**Snapshot ready** on **Seasons**), Hired staff become **Returning**, people already **Returning** are cleared, and every other Application status is cleared, except the statuses you keep under **Keep these statuses at season close** in **Staff Hub Settings**. **DNR**, **Fired**, and **Dismissed** always stay. The snapshot keeps the old answer for reporting. When you set a season to Inactive in **Edit Season** and save, Campium opens a page titled **Close** plus the season name, which lists these changes under **Staff Hub application status** before you confirm. See [Manage Seasons](/manage-seasons#staff-hub-application-status-when-you-close-a-season).
+
+  <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/staff-hub-status-menu.png" width="848" height="1294" alt="The Application status menu open on a staff row, listing each status with its color dot and a check beside the current one" />
 
 - **Staff** - the person's name (a link to their profile), city and state when available, cell phone, email, and a **user status** badge (Active, Inactive, Pending, and so on). You can edit the user status in the table too. When the person has seasons on their profile, a muted **N season** / **N seasons** line appears at the bottom of the cell (hover for the full list).
 
@@ -105,15 +114,15 @@ Each staff member is one row. From left to right, the roster shows:
 
 - **Profile field columns** - the staff profile fields you chose to display. You can edit text fields and dropdowns in the table; changes save on their own. **Choose Many** fields edit as a searchable multi-select that shows every selected answer.
 
-- **Forms** - **Started** and **Completed** counts. When the person's application collects references, a **References** done/total line appears too. Click the cell to expand a panel: **References** first (**View answers**, **Resend**, and the row menu for change email, remove, and reopen when you have **Forms** tab access), then each staff form by season with its status. A season with no forms shows **No staff forms for this season.** with **Pick them in Staff Hub Settings**. See [References](/references#track-references-on-a-profile) and [See form progress for one person](#see-form-progress-for-one-person).
+- **Forms** - **Started** and **Completed** counts. When the person's application collects references, a **References** done/total line appears too. Click **View forms** in the cell to expand a panel: **References** first (**View answers**, **Resend**, and the row menu for change email, remove, and reopen when you have **Forms** tab access), then each staff form by season with its status. A season with no forms shows **No staff forms for this season.** with **Pick them in Staff Hub Settings**. See [References](/references#track-references-on-a-profile) and [See form progress for one person](#see-form-progress-for-one-person).
 
 - **W-4** / **TD1** / **I-9** / combined headers such as **W-4 & I-9** or **TD1 & I-9** - hiring document status when [W-4 collection](/w4-collection), [TD1 collection](/td1-collection), or [I-9 verification](/i9-verification) is on (I-9 also needs the **I-9 Records** permission). Canadian camps with the tax module on see **TD1** instead of **W-4**. Download the filled PDF from the cell once a form is signed. On a W-4 or TD1 line that still shows **Not requested**, click **Send** to request that one person without using the bulk bar. If they already have one open, **Request W-4** or **Request TD1** offers **Email the link again** instead of creating a second request. See [W-4 collection](/w4-collection#email-the-link-again-when-a-w-4-is-already-open) and [TD1 collection](/td1-collection).
 
-- **Contracts** - a **Total / Sent / Signed** rollup. Click it to expand the contract history and the send-a-contract panel.
+- **Contracts** - a **Total / Sent / Signed** rollup. Click **View contracts** to expand the contract history and the send-a-contract panel.
 
 ## Choose which fields and statuses appear
 
-Open **Staff Hub Settings** (top right) to control the dashboard:
+Open **Staff Hub Settings** (the panel beside the **Season** filter) to control the dashboard:
 
 <Steps>
   <Step title="Pick fields to display and edit" icon="list" title-type="p">
@@ -165,12 +174,12 @@ Open **Staff Hub Settings** (top right) to control the dashboard:
 
 ## Request an interview from the roster
 
-When **Interview scheduling** is on and an **Interview request email** is picked, each staff row can show **Request interview**.
+When **Interview scheduling** is on and an **Interview request email** is picked, each staff row can show **Request interview** (on narrower screens it sits in the row's three-dot menu).
 
 1. Click **Request interview** for that person.
-2. The **Request interview** modal opens with the template filled in for them. Edit **Email subject** and **Email body** if you need to. Attached files from the template are noted when present. A status note explains whether sending will set, leave, or keep a locked **Application Status**.
+2. The **Request interview** modal opens with the template filled in for them. Edit **Subject** and **Email body** if you need to. Attached files from the template are noted when present. A status note explains whether sending will set, leave, or keep a locked **Application Status**.
 3. Click **Send**. Campium emails them and, when configured, moves Application Status through the same save path as the status menu (so W-4 / I-9 automatic requests still fire). Locked statuses such as **DNR**, **Fired**, or **Dismissed** stay put.
-4. After a send, the row shows **Interview requested** with the date and **Request again** instead of the first **Request interview** link.
+4. After a send, the row shows **Interview requested** with the date, and the action reads **Request interview again**.
 
 To request interviews for several people at once, check the roster rows (or select matching across pages) and use **Request interview** on the bulk bar. The modal title is **Request interview:** with the template name. Progress reads **Sending interview requests**, with results **Sent**, **Skipped**, or **Failed**.
 
@@ -186,7 +195,7 @@ You can rename built-in options such as **Submitted** or **Hired** under **Admin
 
 ## See form progress for one person
 
-Click the **Forms** cell in any row to expand a panel titled **Forms for** that person. The Forms and Contracts panels load when you first open them.
+Click **View forms** in any row's **Forms** cell to expand that person's forms panel (click **Hide forms** to close it). The Forms and Contracts panels load when you first open them.
 
 When the person's application collects references, a **References** section appears first (even when none are entered yet). Empty state: **No references entered yet. They show here once [Name] adds them to the application.** When some exist, you see a count such as **[Form]: N entered of M required** and a **N missing** badge when needed.
 
@@ -200,11 +209,11 @@ For each reference you can:
 
 Below that, the panel groups the person's staff forms by season (forms you chose in Settings, forms they already started, and active staff forms) and shows each one's status, with the completion date once a form is finished. Empty season: **No staff forms for this season.** with **Pick them in Staff Hub Settings**. No seasons available: **No seasons available to list forms.**
 
-For a completed form, use the printer icon (title **Print form**, with the form name) to open the same print dialog as the profile **Forms** tab, including **Layout** (**Compact** or **Expanded**). See [Forms](/forms#print-form-responses).
+For a completed form, use the printer icon (title **Print**) to open **Print Responses**, where you can choose **Include uploaded files** and **Print files at full page size**, then **Open PDF**. See [Forms](/forms#print-form-responses).
 
 ## Track and send contracts from the hub
 
-Click the **Contracts** cell to expand the contract panel for that person. It has two parts:
+Click **View contracts** in the **Contracts** cell to expand the contract panel for that person. It has two parts:
 
 - **Contract history** - every contract created for the staff member, with its template name, created and signed dates, status, a button to view the contract, and a **Print** icon for a print-friendly page. When someone is on a locked **Application Status** such as **DNR**, **Fired**, or **Dismissed**, a sent but unsigned contract shows **Not sent:** plus that status name, with a **Change status** link that opens the row's status menu. Automatic unsigned-contract reminders skip those people instead of failing every day.
 
@@ -214,7 +223,7 @@ To send a contract:
 
 <Steps>
   <Step title="Expand the Contracts cell" icon="file-text" title-type="p">
-    Click the **Total / Sent / Signed** rollup in the person's row.
+    Click **View contracts** under the **Total / Sent / Signed** rollup in the person's row.
   </Step>
 
   <Step title="Choose a template and season" icon="edit" title-type="p">
