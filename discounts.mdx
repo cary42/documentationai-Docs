@@ -68,7 +68,7 @@ Each row in the discount list is one discount.
   **Status** - Whether the discount can be used now:
 
   - **In Use**: The discount is active and applies when its other conditions are met.
-  - **Not in use**: You set **Status** to **No Longer In Use** on the discount.
+  - **Not in use**: You set **Status** to **Not in use** on the discount.
   - **Expired**: The discount is past its end date.
 </ParamField>
 
@@ -84,14 +84,7 @@ Each row in the discount list is one discount.
 </ParamField>
 
 <ParamField body="bypassPay" param-type="boolean" required="false" deprecated="false" show-location="false">
-  **Bypass pay?** - Whether the code lets parents submit portal checkout without a card or ACH payment. This is the **Bypass payment at portal checkout?** setting.
-</ParamField>
-
-<ParamField body="allowDuplicates" param-type="boolean" required="false" deprecated="false" show-location="false">
-  **Allow Duplicates?** - Whether the same user can receive the discount more than once:
-
-  - **Yes**: The same user can use this discount multiple times.
-  - **No**: The user can only receive this discount once.
+  **Bypass pay?** - Whether the code lets parents submit portal checkout without a card or ACH payment. This is the **Skip payment at checkout** setting.
 </ParamField>
 
 <ParamField body="usage" param-type="integer" required="false" deprecated="false" show-location="false">
@@ -103,7 +96,7 @@ Each row in the discount list is one discount.
 </ParamField>
 
 <ParamField body="maxTotal" param-type="string" required="false" deprecated="false" show-location="false">
-  **Max Total** - How much of the code's dollar budget has been given away, when you set a **Maximum Total**. Shows as used-of-cap (for example `250.00 of 500.00`). Shows **None set** when there is no dollar cap.
+  **Max Total** - How much of the code's dollar budget has been given away, when you set a **Maximum total**. Shows as used-of-cap (for example `250.00 of 500.00`). Shows **None set** when there is no dollar cap.
 </ParamField>
 
 <ParamField body="startEndDate" param-type="string" required="false" deprecated="false" show-location="false">
@@ -116,19 +109,18 @@ You can change several columns on the list without opening the full discount edi
 
 Columns you can edit inline:
 
-- **Description** (title: **Edit description**)
-- **Status** (**In Use** / **Not in use**; title: **Edit status**)
-- **Amount** (title: **Edit amount**)
-- **Public?** (**Yes** / **No**; title: **Edit public**)
-- **Bypass pay?** (**Yes** / **No**; title: **Edit bypass pay**)
-- **Allow Duplicates?** (**Yes** / **No**; title: **Edit allow duplicates**)
-- **Limit** (title: **Edit limit**)
-- **Max Total** (title: **Edit maximum total**; sibling-discount rows keep limit and max total read-only)
+- **Description**
+- **Status** (**In Use** / **Not in use**)
+- **Amount**
+- **Public?** (**Yes** / **No**)
+- **Bypass pay?** (**Yes** / **No**)
+- **Limit**
+- **Max Total** (sibling-discount rows keep limit and max total read-only)
 - **Start Date** / **End Date** (empty cells show **None set**; **Save** or **Cancel**)
 
 On **Seasons** → a season's **Guided setup** → **Discounts**, the **Dates** column uses the same date editor, with lines labeled **Starts** and **Ends** (empty state **None set**).
 
-Use the action menu on each row when you need the full editor, or to archive or delete a discount.
+Use the three-dot menu on each row when you need the full editor, or to archive or delete a discount.
 
 ## Create a new discount
 
@@ -136,14 +128,14 @@ Create a discount to run a promotion, offer financial aid, make a staff-only adj
 
 <Steps>
   <Step title="Start a new discount" icon="plus" title-type="p">
-    Click **Add New Discount** on the Discounts page.
+    Click **Add discount** on the Discounts page. The **New discount** window opens.
   </Step>
 
   <Step title="Choose the discount type" icon="settings" title-type="p">
-    Under **Discount Type**, choose:
+    Under **Discount type**, choose:
 
     - **Code discount**: families type a code at checkout (or staff apply it in Admin).
-    - **Sibling discount**: applied automatically when a family has two or more children enrolled or registering in the same season. The highest-priced child pays full price; the second child gets the rate you set, and you can add different rates under **Third Child And Beyond**.
+    - **Sibling discount**: applied automatically when a family has two or more children enrolled or registering in the same season. The highest-priced child pays full price; the second child gets the rate you set, and you can add different rates under **Third child and beyond**.
 
     You can have only one sibling discount. If one already exists, **Sibling discount** is disabled and a link to **Edit it** appears.
   </Step>
@@ -151,19 +143,17 @@ Create a discount to run a promotion, offer financial aid, make a staff-only adj
   <Step title="Enter code and description" icon="edit" title-type="p">
     For a **Code discount**:
 
-    - Fill in **Discount Code**. This is what families or staff enter at checkout.
-    - Fill in **Discount Description**. This appears on invoices and receipts.
+    - Fill in **Code**. This is what families or staff enter at checkout.
+    - Fill in **Description**. This appears on invoices and receipts.
 
-    When you choose **Sibling discount**, the code field is hidden, and an empty **Discount Description** fills in with **Sibling Discount**.
+    When you choose **Sibling discount**, the code field is hidden, and an empty **Description** fills in with **Sibling Discount**.
   </Step>
 
   <Step title="Set the discount value" icon="edit" title-type="p">
-    Enter either:
+    Under **Kind**, choose:
 
-    - **Fixed Amount** (for example, `25.00` for a twenty-five dollar discount), or
-    - **Percent** (for example, `10` for ten percent off)
-
-    Leave the other field blank or at zero. Only one of the two can be greater than zero.
+    - **Fixed amount**, then enter **Amount off** (for example, `25.00` for a twenty-five dollar discount), or
+    - **Percent**, then enter **Percent off** (for example, `10` for ten percent off; enter `5` for 5%, not `.05`)
 
     <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/discounts-new-code-amount.png" width="1340" height="672" alt="New discount with Code discount chosen, a code, a description, Kind set to Percent and 10 percent off" />
   </Step>
@@ -174,25 +164,25 @@ Create a discount to run a promotion, offer financial aid, make a staff-only adj
   </Step>
 
   <Step title="Optionally cap the total dollars given away" icon="settings" title-type="p">
-    For a **Code discount**, in **Maximum Total**, enter the maximum dollar amount this code can give away across all redemptions (for example `500` or `1,500.00`). Leave blank for no dollar limit.
+    For a **Code discount**, in **Maximum total**, enter the maximum dollar amount this code can give away across all redemptions (for example `500` or `1,500.00`). Leave blank for no dollar limit.
 
-    **Limit** caps how many times the code can be used. **Maximum Total** caps how many dollars it can give away. A 10% code with a `$500` maximum stops once `$500` has been discounted. Sibling discounts hide this field.
+    **Limit** caps how many times the code can be used. **Maximum total** caps how many dollars it can give away. A 10% code with a `$500` maximum stops once `$500` has been discounted. Sibling discounts hide this field.
 
     <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/discounts-new-limits.png" width="1340" height="454" alt="The New discount Starts and Ends dates, a Limit of 50 and a Maximum total of 1500" />
   </Step>
 
   <Step title="Choose how a percent discount applies across sessions" icon="settings" title-type="p">
-    Set **Apply To All Sessions** (default **Yes**):
+    **Apply to all sessions** is on by default:
 
-    - **Yes**: A percent discount applies to every eligible session for that child.
-    - **No**: A percent discount applies only to the child's lowest-priced session.
+    - On: A percent discount applies to every eligible session for that child.
+    - Off: A percent discount applies only to the child's lowest-priced session.
   </Step>
 
   <Step title="Choose how sessions are counted across children" icon="settings" title-type="p">
-    For a **Code discount**, set **Combine All Children's Sessions** (default **No**) to control how a percent discount is calculated when a family has more than one child:
+    For a **Code discount**, tick **Combine all children's sessions** (off by default) to control how a percent discount is calculated when a family has more than one child:
 
-    - **Yes**: The discount is computed across all children's sessions combined. At portal checkout, that entire-sale code applies **once per cart**, not once per camper. Entering it again shows **Discount already applied.**
-    - **No**: The discount is computed separately for each child.
+    - On: The discount is computed across all children's sessions combined. At portal checkout, that entire-sale code applies **once per cart**, not once per camper. Entering it again shows **Discount already applied.**
+    - Off: The discount is computed separately for each child.
 
     Sibling discounts hide this setting and always calculate per child (not combined across the cart).
   </Step>
@@ -200,24 +190,24 @@ Create a discount to run a promotion, offer financial aid, make a staff-only adj
   <Step title="Configure a pay in full discount" icon="check-circle" title-type="p">
     The automatic discount for families who choose pay in full is not a code. Set it with the **Pay In Full Default** button on the Discounts page: pick **Discount Type** (**Fixed Amount** or **Percent**), enter **Default Value**, and click **Save Pay In Full Default**. Then turn it on for a form with **Enable Pay In Full Discount** on that form's **Settings** tab, where you can also override the type and value.
 
-    To reward paying in full with a code instead, create a code discount with a **Fixed Amount** or **Percent**.
+    To reward paying in full with a code instead, create a code discount with a **Fixed amount** or **Percent**.
 
-    To let a family check out without paying, set **Bypass payment at portal checkout?** to **Yes** (default **No**). Parents can then submit their registration without entering a card or ACH payment.
+    To let a family check out without paying, tick **Skip payment at checkout** (off by default). Parents can then submit their registration without entering a card or ACH payment.
 
     For a code discount used this way:
 
-    - Set **Allow On Portal?** to **Yes** if families should apply it in the parent portal.
-    - Set **Start Date** and **End Date** if the discount should only apply during a specific registration window.
+    - Leave **Allow on the portal** ticked if families should apply it in the parent portal.
+    - Set **Starts** and **Ends** if the discount should only apply during a specific registration window.
     - Set **Limit** if you want to cap how many pay in full discounts can be used.
-    - Set **Maximum Total** if you want to cap the total dollars the code can give away.
-    - Use **Apply Only To These Products** to control which registrations qualify.
+    - Set **Maximum total** if you want to cap the total dollars the code can give away.
+    - Use **Apply only to these sessions** to control which registrations qualify.
   </Step>
 
   <Step title="Control who can use the discount" icon="users" title-type="p">
-    For a **Code discount**, set **Allow On Portal?** (default **Yes**):
+    For a **Code discount**, **Allow on the portal** is on by default:
 
-    - **Yes**: Families can enter the code during checkout in the parent portal.
-    - **No**: Only staff can apply the discount in Admin.
+    - On: Families can enter the code during checkout in the parent portal.
+    - Off: Only staff can apply the discount in Admin.
 
     Sibling discounts always apply on the portal automatically, so this setting is hidden.
 
@@ -225,39 +215,39 @@ Create a discount to run a promotion, offer financial aid, make a staff-only adj
   </Step>
 
   <Step title="Control repeat usage" icon="settings" title-type="p">
-    For a **Code discount**, set **Allow Duplicate?** (default **No**):
+    For a **Code discount**, **Allow more than once per person** is off by default:
 
-    - **Yes**: The same user can receive the discount multiple times.
-    - **No**: The discount applies at most once per user.
+    - On: The same person can receive the discount multiple times.
+    - Off: The discount applies at most once per person.
 
     Sibling discounts hide this setting.
   </Step>
 
   <Step title="Choose calculation order" icon="settings" title-type="p">
-    Set **Apply After Other Discounts?** (default **No**):
+    **Apply after other discounts** is off by default:
 
-    - **Yes**: Calculate this discount after other discounts.
-    - **No**: Use standard calculation order with other discounts.
+    - On: Calculate this discount after other discounts.
+    - Off: Use standard calculation order with other discounts.
   </Step>
 
   <Step title="Add optional date window" icon="calendar" title-type="p">
-    Set **Start Date** and **End Date** to control when the discount is active. **End Date** is the last day the discount works.\
+    Set **Starts** and **Ends** to control when the discount is active. **Ends** is the last day the discount works.\
     Leave both blank to allow use at any time, subject to the other settings.
   </Step>
 
   <Step title="Target specific products (optional)" icon="package" title-type="p">
-    In **Apply Only To These Products**, select the products the discount applies to. The last word of this label is your camp's term for products, such as **Sessions**.\
-    Leave it blank to apply the discount to all eligible products.
+    Under **Apply only to these sessions**, tick the products the discount applies to. The last word of this label is your camp's term for products. Use **Filter sessions** to narrow the list, or **Select all** and **Clear**.\
+    With none selected, the discount applies to all eligible products.
   </Step>
 
   <Step title="Save the discount" icon="check-circle" title-type="p">
-    Click **Save**.\
-    The page reloads and the discount appears in the list.
+    Click **Save**, or **Save and add another** to start a new discount right away.\
+    The window closes and the discount appears in the list.
   </Step>
 </Steps>
 
 <Callout kind="tip" collapsed="false">
-  Test a new discount with a sample registration before you announce it. Confirm the amount, visibility, and invoice description. For sibling discounts, try both paths: register two or more children in one checkout, and register a second child after the first is already enrolled. Confirm the highest-priced child pays full price, the second child gets the base sibling rate, and any **Third Child And Beyond** rows apply when you set them.
+  Test a new discount with a sample registration before you announce it. Confirm the amount, visibility, and invoice description. For sibling discounts, try both paths: register two or more children in one checkout, and register a second child after the first is already enrolled. Confirm the highest-priced child pays full price, the second child gets the base sibling rate, and any **Third child and beyond** rows apply when you set them.
 </Callout>
 
 ## Create a sibling discount
@@ -267,50 +257,50 @@ A **Sibling discount** applies automatically at checkout when a family has two o
 Waitlisted and cancelled enrollments do not count toward the sibling ranking.
 
 <Steps>
-  <Step title="Open Add New Discount" icon="plus" title-type="p">
-    Go to **Admin → Discounts** and click **Add New Discount**.
+  <Step title="Open Add discount" icon="plus" title-type="p">
+    Go to **Admin → Discounts** and click **Add discount**.
   </Step>
 
   <Step title="Select Sibling discount" icon="users" title-type="p">
-    Under **Discount Type**, choose **Sibling discount**. A note on the form explains that the highest-priced child pays full price and the second child gets the rate you set here. Checkout also counts siblings who are already enrolled in the same season, so a second registration alone still qualifies.
+    Under **Discount type**, choose **Sibling discount**. A note on the form explains that the highest-priced child pays full price and the second child gets the rate you set here. Checkout also counts siblings who are already enrolled in the same season, so a second registration alone still qualifies.
   </Step>
 
   <Step title="Set the second-child rate and description" icon="edit" title-type="p">
-    Enter a **Fixed Amount** or **Percent** for the second child, and confirm **Discount Description** (filled in as **Sibling Discount** if it was blank).
+    Under **2nd child rate**, choose **Fixed amount** or **Percent** and enter the amount or percent off for the second child. Confirm **Description** (filled in as **Sibling Discount** if it was blank).
 
     For a percent, enter `5` for 5%, not `.05`.
   </Step>
 
   <Step title="Set remaining rules and save" icon="check-circle" title-type="p">
-    Set **Apply To All Sessions**, **Apply After Other Discounts?**, dates, and product restrictions as needed, then click **Save**.
+    Set **Apply to all sessions**, **Apply after other discounts**, dates, and product restrictions as needed, then click **Save**.
 
-    The code-only fields (**Discount Code**, **Combine All Children's Sessions**, **Allow On Portal?**, **Bypass payment at portal checkout?**, **Allow Duplicate?**, **Limit**, and **Maximum Total**) are hidden for a sibling discount.
+    The code-only fields (**Code**, **Combine all children's sessions**, **Allow on the portal**, **Skip payment at checkout**, **Allow more than once per person**, **Limit**, and **Maximum total**) are hidden for a sibling discount.
   </Step>
 
   <Step title="Optional: add rates for the third child and beyond" icon="users" title-type="p">
-    After you save, open the sibling discount again. Use **Third Child And Beyond** to give later children different rates.
+    In the same window, use **Third child and beyond** to give later children different rates.
 
     1. Click **Add another child** to add a row.
-    2. Each row shows a label such as **3rd Child**, with **Amount** and **Percent** fields.
-    3. Click **Remove** on a row you do not need.
-    4. Leave **Third Child And Beyond** empty if every child after the highest-priced one gets the second-child rate.
+    2. Each row shows a label such as **3rd child**, with an amount box and a percent box.
+    3. Click the X on a row you do not need.
+    4. Leave **Third child and beyond** empty if every child after the highest-priced one gets the second-child rate.
 
     A child only receives a discount at a level you have set up, so add a row for each deeper child you want to cover. The discount list can show more than one rate (for example `5 / 8%`) when tiers exist.
   </Step>
 
   <Step title="Optional: set amount by weeks enrolled" icon="calendar" title-type="p">
-    In the same editor, use **Amount By Weeks Enrolled** to give a child a set dollar amount based on how many weeks they attend, instead of the fixed or percent rate above.
+    In the same editor, use **Amount by weeks enrolled** to give a child a set dollar amount based on how many weeks they attend, instead of the fixed or percent rate above.
 
     1. Click **Add a weeks range**.
     2. Each row has **Child** (which sibling tier), **From** and **To** (week counts), and **Amount**.
-    3. Click **Remove** on a row you do not need.
+    3. Click the X on a row you do not need.
     4. Weeks are counted from the sessions this discount applies to. A child whose weeks fall outside every range gets no sibling discount.
 
     On the discount list, the Amount cell can show **By weeks enrolled** when bands are set.
   </Step>
 </Steps>
 
-If you already have a sibling discount, **Add New Discount** disables **Sibling discount** and links to the existing one. On the discount list, sibling rows show a **Sibling** badge. When you edit a sibling discount, **Discount Type** shows **Sibling Discount** instead of a code field.
+If you already have a sibling discount, **New discount** disables **Sibling discount** and shows an **Edit it** link to the existing one. On the discount list, sibling rows show a **Sibling** badge. When you edit a sibling discount, **Discount type** shows **Sibling discount** instead of a code field.
 
 ### After you remove or switch a session
 
@@ -318,39 +308,39 @@ When a sibling discount on file no longer matches after you remove or switch a s
 
 ## Edit, archive, or delete a discount
 
-Use the action menu on each discount row to update or remove a discount.
+Use the three-dot menu on each discount row to update or remove a discount.
 
 <Steps>
-  <Step title="Open the action menu" icon="settings" title-type="p">
-    In the discount list, click the action menu for the discount you want to change.
+  <Step title="Open the three-dot menu" icon="settings" title-type="p">
+    In the discount list, click the three-dot menu for the discount you want to change.
   </Step>
 
   <Step title="Edit a discount" icon="edit" title-type="p">
-    Choose **Edit Discount** to change fields such as amount, dates, or description, then click **Save**. **Edit Discount** also has a **Status** field (**In Use** or **No Longer In Use**). Changes affect new uses of the discount.
+    Choose **Edit** to change fields such as amount, dates, or description, then click **Save**. The edit window also has a **Status** field (**In Use** or **Not in use**). Changes affect new uses of the discount.
   </Step>
 
   <Step title="Archive a discount" icon="archive" title-type="p">
-    Choose **Archive Discount** to stop using a discount but keep its history. Confirm with **Archive this discount? It will also be set to Not in use, so families can no longer apply it.** and **Yes, archive it!** Archiving sets **Status** to **Not in use** and moves the row to the **Archived** pill. To see archived discounts, choose the **Archived** pill. On an archived row, choose **Unarchive Discount** to move it back to **Inactive** (still **Not in use**) without a confirm step.
+    Choose **Archive** to stop using a discount but keep its history. Confirm with **Archive this discount? It will also be set to Not in use, so families can no longer apply it.** and **Yes, archive it** Archiving sets **Status** to **Not in use** and moves the row to the **Archived** pill. To see archived discounts, choose the **Archived** pill. On an archived row, choose **Unarchive Discount** to move it back to **Inactive** (still **Not in use**) without a confirm step.
   </Step>
 
   <Step title="Delete a discount" icon="trash" title-type="p">
-    Choose **Delete Discount** to permanently remove the discount from your account.\
-    Confirm the deletion when prompted. **Delete Discount** appears only for a discount that has never been used. For a discount that has been applied, archive it instead. If the discount is a tier in a multi-session discount, Campium refuses with: **This discount is a tier in a multi-session discount, so it can't be deleted. Remove it from the multi-session discount first.**
+    Choose **Delete** to permanently remove the discount from your account.\
+    Confirm with **Delete** when **Delete this discount?** appears. **Delete** appears only for a discount that has never been used. For a discount that has been applied, archive it instead. If the discount is a tier in a multi-session discount, Campium refuses with: **This discount is a tier in a multi-session discount, so it can't be deleted. Remove it from the multi-session discount first.**
   </Step>
 </Steps>
 
 <Callout kind="alert" collapsed="false">
-  Deleting a discount removes it permanently and cannot be undone. Use **Archive Discount** to stop a discount that already has usage history. Remove a code from **Multi-Session** before you try to delete it.
+  Deleting a discount removes it permanently and cannot be undone. Use **Archive** to stop a discount that already has usage history. Remove a code from **Multi-Session** before you try to delete it.
 </Callout>
 
 ## Key settings explained
 
 ### Public vs non-public discounts
 
-**Allow On Portal?** (the **Public?** column on the list) controls who can apply a discount.
+**Allow on the portal** (the **Public?** column on the list) controls who can apply a discount.
 
-- **Yes**: Parents can enter the code themselves in the parent portal during checkout.
-- **No**: Staff apply the discount manually from a profile; parents cannot use the code.
+- On: Parents can enter the code themselves in the parent portal during checkout.
+- Off: Staff apply the discount manually from a profile; parents cannot use the code.
 
 Public discounts suit general promotions. Non-public discounts suit case-by-case adjustments and internal programs.
 
@@ -363,11 +353,11 @@ Limit controls how many times a discount can be used across all families.
 
 Use limits for early-bird specials, limited-seat promotions, or grants with fixed budgets.
 
-**Limit** does not block staff from applying the code by hand in Admin once the use count is reached. **Maximum Total** does block staff when the dollar budget is gone or the next redemption would overshoot it.
+**Limit** does not block staff from applying the code by hand in Admin once the use count is reached. **Maximum total** does block staff when the dollar budget is gone or the next redemption would overshoot it.
 
-### Maximum Total
+### Maximum total
 
-**Maximum Total** caps how many dollars a code discount can give away in total. It sits below **Limit** on **Add New Discount** and **Edit Discount**.
+**Maximum total** caps how many dollars a code discount can give away in total. It sits beside **Limit** in the **New discount** and edit windows.
 
 - **Blank or 0**: No dollar cap.
 - **A dollar amount** (for example `500` or `1,500.00`): the code stops once that much has been discounted. `$` signs and commas are accepted when you save.
@@ -379,14 +369,14 @@ How it behaves:
 - On edit, helper text shows how much has been used and how much is left (or that the code is spent out). The discount list **Max Total** column shows used-of-cap when a cap is set.
 - Families who try a spent-out or overshooting code see **Sorry. This discount is no longer valid.** (Usage-limit refusals still say **Sorry. This discount is no longer available.**) Staff who apply or raise a discount past the cap see a message that names the code, the maximum total, how much has been used, and what is left.
 
-Sibling discounts do not use **Maximum Total**.
+Sibling discounts do not use **Maximum total**.
 
 ### Date range
 
 Start and end dates control when a discount is active.
 
-- If you set a **Start Date**, the code cannot be used before that date.
-- If you set an **End Date**, the code stops working after that date.
+- If you set **Starts**, the code cannot be used before that date.
+- If you set **Ends**, the code stops working after that date.
 - If you leave both blank, the discount stays active until you archive or delete it, or it hits a limit.
 
 Outside its date range, the discount does not apply and families and staff see an error.
@@ -395,16 +385,16 @@ Outside its date range, the discount does not apply and families and staff see a
 
 Product restrictions control where a discount applies.
 
-- If you select one or more products in **Apply Only To These Products**, the discount applies only to those products.
+- If you select one or more products in **Apply only to these sessions**, the discount applies only to those products.
 - If you leave it blank, the discount can apply to all eligible products.
 
 Use product restrictions to limit discounts to certain camps, add-ons, or seasons.
 
-### Bypass payment at portal checkout
+### Skip payment at checkout
 
-A discount can skip payment at checkout instead of only reducing the price. When **Bypass payment at portal checkout?** is **Yes**, parents can submit their registration in the parent portal without entering a card or ACH payment. The setting still respects **Allow On Portal?**, dates, **Limit**, and duplicate rules.
+A discount can skip payment at checkout instead of only reducing the price. When **Skip payment at checkout** is ticked, parents can submit their registration in the parent portal without entering a card or ACH payment. The setting still respects **Allow on the portal**, dates, **Limit**, and duplicate rules.
 
-You can combine this setting with a dollar or percent credit: payment is bypassed at checkout and the credit is applied to the balance. Use it for scholarships, financial aid agreements, or promotions where you want to remove the upfront payment without changing tuition. With bypass on, you can leave both **Fixed Amount** and **Percent** blank.
+You can combine this setting with a dollar or percent credit: payment is bypassed at checkout and the credit is applied to the balance. Use it for scholarships, financial aid agreements, or promotions where you want to remove the upfront payment without changing tuition. With bypass on, you can leave **Amount off** or **Percent off** blank.
 
 This is the setting people call skipping the deposit. There is no separate toggle.
 
@@ -412,7 +402,7 @@ After a family enters a bypass code, they can still pick a payment plan or switc
 
 ## Discount Calculator
 
-The **Preview** panel on the right side of **Add New Discount** and **Edit Discount** shows how a discount will apply at checkout before you save it. Pick real people and sessions, and the preview runs the same pricing engine checkout uses, including tiered pricing, sibling discounts, and multi-session tiers, to show an itemized breakdown. Nothing is saved.
+The **Preview** section below the form in the **New discount** and edit windows shows how a discount will apply at checkout before you save it. Pick real people and sessions, and the preview runs the same pricing engine checkout uses, including tiered pricing, sibling discounts, and multi-session tiers, to show an itemized breakdown. Nothing is saved.
 
 <Callout kind="info" collapsed="false">
   The preview uses the checkout calculation engine, so the amounts match what families are charged. It creates no sales, carts, or payment records.
@@ -420,7 +410,7 @@ The **Preview** panel on the right side of **Add New Discount** and **Edit Disco
 
 <Steps>
   <Step title="Open the discount editor" icon="edit" title-type="p">
-    Go to **Admin → Discounts** and click **Add New Discount**, or edit an existing discount. The **Preview** panel is on the right of the form.
+    Go to **Admin → Discounts** and click **Add discount**, or edit an existing discount. Scroll to the **Preview** section below the form.
   </Step>
 
   <Step title="Enter your discount settings" icon="settings" title-type="p">
@@ -428,11 +418,11 @@ The **Preview** panel on the right side of **Add New Discount** and **Edit Disco
   </Step>
 
   <Step title="Add people to the preview" icon="users" title-type="p">
-    For each user block, type a name to pick a person, then choose their sessions. Click **Add another user** to add more, up to 6 people with up to 40 sessions each. The preview uses each person's real tiered pricing.
+    In each **Camper** block, type a name to pick a person, then choose their **Sessions**. Click **Add another camper** to add more, up to 6 people with up to 40 sessions each. The preview uses each person's real tiered pricing.
   </Step>
 
   <Step title="Review the preview" icon="calculator" title-type="p">
-    Click **Calculate**. For each person you see their sessions total, each discount line applied (the discount you are editing, sibling discounts, and multi-session tier discounts), and the **Net** amount after discounts. An **Order total** line shows the combined totals.
+    Click **Calculate**. For each person you see their sessions total, each discount line applied (the discount you are editing, sibling discounts, and multi-session tier discounts), and the **Net:** amount after discounts. Click **show details** for the line-by-line breakdown. An **Order total:** line shows the combined totals.
   </Step>
 
   <Step title="Check for warnings" icon="alert-triangle" title-type="p">
@@ -589,7 +579,7 @@ Use this section when you see an error saving a discount or multi-session config
 
 <ExpandableGroup>
   <Expandable title="Error: You must enter a Discount Code" default-open="false">
-    You see **You must enter a Discount Code** when you save a discount with **Discount Code** blank.
+    You see **You must enter a Discount Code** when you save a code discount with **Code** blank.
 
     Enter a code, keep it short and easy to type, and save again.
   </Expandable>
@@ -601,7 +591,7 @@ Use this section when you see an error saving a discount or multi-session config
   </Expandable>
 
   <Expandable title="Error: Discount code already in use." default-open="false">
-    When you save a discount with a code another discount already uses, you see **Discount code already in use.** on **Add New Discount**, or **Code already exists. Try again.** on **Edit Discount**.
+    When you save a discount with a code another discount already uses, you see **Discount code already in use.** in the **New discount** window, or **Code already exists. Try again.** in the edit window.
 
     To resolve this:
 
@@ -611,13 +601,13 @@ Use this section when you see an error saving a discount or multi-session config
   </Expandable>
 
   <Expandable title="Error: You must enter a Discount Description" default-open="false">
-    If you leave **Discount Description** blank, you see **You must enter a Discount Description**.
+    If you leave **Description** blank, you see **You must enter a Discount Description**.
 
     Enter a description for invoices, then save again.
   </Expandable>
 
   <Expandable title="Error: Only amount or percent can be greater than zero" default-open="false">
-    Only one of **Fixed Amount** or **Percent** can be greater than zero. When both are, **Add New Discount** and **Edit Discount** show **Only amount or percent can be greater than zero.** and the discount is not saved.
+    Only one of amount or percent can be greater than zero. When both are, the discount window shows **Only amount or percent can be greater than zero.** and the discount is not saved.
 
     Fix it by:
 
@@ -627,20 +617,20 @@ Use this section when you see an error saving a discount or multi-session config
   </Expandable>
 
   <Expandable title="Error: Maximum Total must be a dollar amount like 500 or 1,500.00, or left blank for no limit." default-open="false">
-    You see this when **Maximum Total** is not blank and is not a valid dollar amount. Letters, a bare decimal point, three decimal places, and negative numbers are refused.
+    You see this when **Maximum total** is not blank and is not a valid dollar amount. Letters, a bare decimal point, three decimal places, and negative numbers are refused.
 
     Enter a dollar amount such as `500` or `1,500.00`, or clear the field for no limit, then save again. Campium refuses the save rather than treat an invalid value as no cap.
   </Expandable>
 
   <Expandable title="Discount is not showing for families at checkout" default-open="false">
-    At checkout, a code that does not exist shows **We couldn't find the discount code** with the typed code in single quotes, then **Did you mean** a close match when Campium has one, or **Check the spelling and try again.** A code limited to sessions that are not in the cart can read **This code is only for** those names **and none of those is in your cart**, or, for two sessions, **This code is only for A or B, and neither is in your cart.** An entire-sale code (**Combine All Children's Sessions** = **Yes**) that is already on the cart shows **Discount already applied.** Use **Failed Tries** on **Admin → Discounts** to review codes parents typed that did not apply.
+    At checkout, a code that does not exist shows **We couldn't find the discount code** with the typed code in single quotes, then **Did you mean** a close match when Campium has one, or **Check the spelling and try again.** A code limited to sessions that are not in the cart can read **This code is only for** those names **and none of those is in your cart**, or, for two sessions, **This code is only for A or B, and neither is in your cart.** An entire-sale code (**Combine all children's sessions** ticked) that is already on the cart shows **Discount already applied.** Use **Failed Tries** on **Admin → Discounts** to review codes parents typed that did not apply.
 
     If families cannot see or use a discount code in the parent portal, check the following:
 
-    - **Allow On Portal? = Yes** on the discount.
-    - The current date is between the discount's **Start Date** and **End Date**, or both are blank.
+    - **Allow on the portal** is ticked on the discount.
+    - The current date is between the discount's **Starts** and **Ends** dates, or both are blank.
     - The **Limit** has not been reached. If usage equals the limit, the discount no longer applies.
-    - **Maximum Total** has budget left. If the dollar cap is spent out, or the next redemption would overshoot what is left, families see **Sorry. This discount is no longer valid.**
+    - **Maximum total** has budget left. If the dollar cap is spent out, or the next redemption would overshoot what is left, families see **Sorry. This discount is no longer valid.**
     - Product restrictions match the items in the cart; the discount applies only to qualifying products.
     - The discount is not archived and its **Status** is **In Use**.
     - For the pay in full discount, **Enable Pay In Full Discount** is **Yes** on the form's **Settings** tab.
@@ -704,7 +694,7 @@ The checker runs three layers of checks:
     - Is the discount public (visible to families in the portal)?
     - Is the discount archived?
     - Has the usage limit been reached?
-    - Has the **Maximum Total** dollar budget been spent, or would this redemption overshoot what is left?
+    - Has the **Maximum total** dollar budget been spent, or would this redemption overshoot what is left?
     - Does the discount have no amount, no percent, and no payment bypass?
     - Is the current date outside the discount's start or end date?
   </Expandable>
@@ -757,31 +747,31 @@ The checker runs three layers of checks:
 
 <ExpandableGroup>
   <Expandable title="How do I create a discount?" default-open="false">
-    Go to **Admin → Discounts**, click **Add New Discount**, fill in the code, description, and amount or percent, then click **Save**. For every field, see **Create a new discount** above.
+    Go to **Admin → Discounts**, click **Add discount**, fill in the code, description, and amount or percent, then click **Save**. For every field, see **Create a new discount** above.
   </Expandable>
 
   <Expandable title="How do I make a discount?" default-open="false">
-    Open **Admin → Discounts**, click **Add New Discount**, enter the discount details, and click **Save**. See **Create a new discount** above.
+    Open **Admin → Discounts**, click **Add discount**, enter the discount details, and click **Save**. See **Create a new discount** above.
   </Expandable>
 
   <Expandable title="How do I edit a discount?" default-open="false">
-    On the Discounts page, open the discount's action menu and choose **Edit Discount**, or click the code. Change the fields, then click **Save**.
+    On the Discounts page, open the discount's three-dot menu and choose **Edit**, or click the code. Change the fields, then click **Save**.
   </Expandable>
 
   <Expandable title="How do I delete a discount?" default-open="false">
-    Open the action menu on the discount row and choose **Delete Discount**, then confirm. **Delete Discount** appears only for a discount that has never been used. Deleting cannot be undone, so use **Archive Discount** if you want to keep the history.
+    Open the three-dot menu on the discount row and choose **Delete**, then confirm. **Delete** appears only for a discount that has never been used. Deleting cannot be undone, so use **Archive** if you want to keep the history.
   </Expandable>
 
   <Expandable title="How do I archive a discount?" default-open="false">
-    Open the action menu on the discount row and choose **Archive Discount**. The discount stops applying to new checkouts and keeps its usage history.
+    Open the three-dot menu on the discount row and choose **Archive**. The discount stops applying to new checkouts and keeps its usage history.
   </Expandable>
 
   <Expandable title="How do I make a discount available to parents in the portal?" default-open="false">
-    Set **Allow On Portal?** to **Yes** when you create or edit the discount. Parents can then enter the code during checkout in the parent portal.
+    Tick **Allow on the portal** when you create or edit the discount. Parents can then enter the code during checkout in the parent portal.
   </Expandable>
 
   <Expandable title="How do I make a discount staff-only?" default-open="false">
-    Set **Allow On Portal?** to **No**. Staff can then apply it from a profile, and parents cannot use the code.
+    Untick **Allow on the portal**. Staff can then apply it from a profile, and parents cannot use the code.
   </Expandable>
 
   <Expandable title="How do I limit how many times a discount can be used?" default-open="false">
@@ -789,15 +779,15 @@ The checker runs three layers of checks:
   </Expandable>
 
   <Expandable title="How do I cap how many dollars a discount can give away?" default-open="false">
-    Enter a dollar amount in **Maximum Total** when you create or edit a code discount. Leave it blank for no dollar cap. Sibling discounts do not use this field. See **Maximum Total** above.
+    Enter a dollar amount in **Maximum total** when you create or edit a code discount. Leave it blank for no dollar cap. Sibling discounts do not use this field. See **Maximum total** above.
   </Expandable>
 
   <Expandable title="How do I set a discount to expire on a certain date?" default-open="false">
-    Set **End Date** when you create or edit the discount. The discount does not apply after that date. Set **Start Date** to control when it becomes active.
+    Set **Ends** when you create or edit the discount. The discount does not apply after that date. Set **Starts** to control when it becomes active.
   </Expandable>
 
   <Expandable title="How do I create a percentage discount?" default-open="false">
-    Enter the percentage in **Percent**, such as `10` for ten percent off, and leave **Fixed Amount** blank or at `0`. Only one of the two can be greater than zero.
+    Set **Kind** to **Percent** and enter the percentage in **Percent off**, such as `10` for ten percent off.
   </Expandable>
 
   <Expandable title="How do I set up a pay in full discount?" default-open="false">
@@ -805,7 +795,7 @@ The checker runs three layers of checks:
   </Expandable>
 
   <Expandable title="How do I apply a discount to only certain products?" default-open="false">
-    Use **Apply Only To These Products** to pick the products that qualify. Leave it blank to apply the discount to all eligible products. This is separate from **Apply To All Sessions**, which only affects how a percent discount spreads across a child's sessions.
+    Use **Apply only to these sessions** to pick the products that qualify. Leave it blank to apply the discount to all eligible products. This is separate from **Apply to all sessions**, which only affects how a percent discount spreads across a child's sessions.
   </Expandable>
 
   <Expandable title="How do I set up a multi-session discount?" default-open="false">
@@ -813,15 +803,15 @@ The checker runs three layers of checks:
   </Expandable>
 
   <Expandable title="How do I stop a discount from being used?" default-open="false">
-    Archive the discount, set **Status** to **No Longer In Use** on **Edit Discount**, set an **End Date** in the past, or set **Limit** to a number already reached. Archiving stops new use and keeps the history.
+    Archive the discount, set **Status** to **Not in use** in the edit window, set **Ends** to a past date, or set **Limit** to a number already reached. Archiving stops new use and keeps the history.
   </Expandable>
 
   <Expandable title="Can the same family use a discount more than once?" default-open="false">
-    Yes, if **Allow Duplicate?** is **Yes** on the discount. Set it to **No** to limit the discount to one use per user.
+    Yes, if **Allow more than once per person** is ticked on the discount. Untick it to limit the discount to one use per person.
   </Expandable>
 
   <Expandable title="How do I preview a discount before saving?" default-open="false">
-    Open **Add New Discount** or **Edit Discount**, fill in your settings, then use the **Preview** panel to pick real people and sessions. Click **Calculate** to see how the discount applies at checkout. See **Discount Calculator** above.
+    Click **Add discount** or edit a discount, fill in your settings, then use the **Preview** section below the form to pick real people and sessions. Click **Calculate** to see how the discount applies at checkout. See **Discount Calculator** above.
   </Expandable>
 
   <Expandable title="How do I test a discount before saving?" default-open="false">
@@ -837,11 +827,11 @@ The checker runs three layers of checks:
   </Expandable>
 
   <Expandable title="How do I skip a deposit with a discount?" default-open="false">
-    Set **Bypass payment at portal checkout?** to **Yes** when you create or edit the discount. Parents can then submit their registration without entering a card or ACH payment. You can also add a dollar or percent credit. See **Bypass payment at portal checkout** above.
+    Tick **Skip payment at checkout** when you create or edit the discount. Parents can then submit their registration without entering a card or ACH payment. You can also add a dollar or percent credit. See **Skip payment at checkout** above.
   </Expandable>
 
   <Expandable title="How do I make a discount waive the deposit?" default-open="false">
-    Set **Bypass payment at portal checkout?** to **Yes** on the discount. There is no separate "Skip Deposit?" toggle. This one field lets the family submit checkout without paying. See **Bypass payment at portal checkout** above.
+    Tick **Skip payment at checkout** on the discount. There is no separate "Skip Deposit?" toggle. This one field lets the family submit checkout without paying. See **Skip payment at checkout** above.
   </Expandable>
 </ExpandableGroup>
 

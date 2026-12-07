@@ -35,12 +35,12 @@ The **Season** step opens **Season details**.
 <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/guided-season-setup-season-details.png" width="1536" height="1662" alt="Season details with Season name, Active or Inactive status, Membership season, start and end dates, dashboard and menu checkboxes, Invoice footer, and Save and continue" />
 
 1. Set **Season name**.
-2. Set **Status** to **Active** or **Inactive**.
-3. Set **Membership season** to **Yes** only when this season is for membership-style enrollment with recurring weekly or monthly charges. Leave **No** for a standard camp season.
+2. Set **Status** to **Active** or **Inactive**. On an active season, helper text reads: **Choosing Inactive saves your other changes, then opens the Close season page.** The button then reads **Save and close season**.
+3. Check **Membership season** only when this season is for membership-style enrollment with recurring weekly or monthly charges. Leave it unchecked for a standard camp season.
 4. Set **Start date** (required). Helper text: **When the first registration begins.**
-5. Set **End date** (required). Helper text: **Helps you close out your season when the time comes.** It must come after **Start date**.
-6. Set **Display on dashboard snapshot** to **Yes** if this season should appear in the financial snapshot on your dashboard.
-7. Set **Show in season menus** to **Yes** to list the season in admin season menus and filters.
+5. Set **End date** (required). Helper text: **The last day of your season. Helps you close it out when the time comes.** It must come after **Start date**.
+6. Check **Display on dashboard snapshot** if this season should appear in the financial snapshot on your dashboard.
+7. Check **Show in season menus** to list the season in admin season menus and filters. Uncheck it for older seasons you rarely use.
 8. Optionally enter **Invoice footer**, which is printed at the bottom of every invoice for this season. Leave it empty for no footer.
 9. Select **Save and continue**.
 
@@ -107,7 +107,7 @@ When a session has subproducts, **Capacity** is read-only on this table because 
 
 In the **Price** cell, select **Tiers** (or **Tiers (n)** when tiers already exist) on every session, including sessions that already have subproducts. Open **Subproducts** and use **Tiers** on each option when you price options separately.
 
-If an active subproduct under a session has a **$0** minimum deposit, a warning icon appears next to **Minimum deposit** in the table (and next to **Min. Dep.** in **Calendar** view). Hover the icon to see **A subproduct has a $0 minimum deposit.** Open **Subproducts** to correct the deposit before families register.
+If every subproduct under a session has a **$0** minimum deposit, the **Minimum deposit** cell shows a **No deposit** badge (hover: **Families pay nothing up front for this session.**). If only some subproducts are at **$0**, a warning icon appears next to the amount instead. Hover the icon to see **A subproduct has a $0 minimum deposit.** Open **Subproducts** to correct the deposit before families register.
 
 #### Subproducts panel
 
@@ -129,7 +129,7 @@ The **Forms** step builds or links the registration form for the season. Use it 
 
 The day-before **Form opening** digest for administrators opens this step when you use **Open form settings →** or **View form →** / **View forms →** for a form that belongs to a season. See [Form opening email for administrators](/forms#form-opening-email-for-administrators).
 
-Choose a form from the toolbar dropdown, or select **New form** to create one without leaving season setup. The **New Form** dialog asks for **Form name**, shows the season you are setting up, and lets you pick **Form type**:
+Choose a form from the toolbar dropdown, or select **New form** to create one without leaving season setup. The **New form** dialog asks for **Form name**, shows the season you are setting up, and lets you pick **Form type**:
 
 - **Registration (with sessions for sale)**
 - **Standard (nothing for sale, just a form)**
@@ -139,7 +139,7 @@ Then select **Create**.
 
 <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/guided-season-setup-forms-toolbar.png" width="1984" height="364" alt="The Forms step toolbar with All forms, the form picker, Preview, Test mode, New form, the Open badge, status counts, and Check a person" />
 
-The Forms toolbar also shows the form's availability chip and a **Test Mode** switch next to it. Turn **Test Mode** on so everyone of the form's user type can see it from a staff login before the form opens to families, whatever your recipient filters say. Helper text links **Check a person**. When the form is already **Open**, Test Mode turns off automatically and the switch stays locked until the form is no longer in its live window. Clicking the locked switch can show: **Test mode is off because this form is open. Families can already see it on the portal.** See [Test Mode](/test-mode).
+The Forms toolbar also shows a **Test mode** button and the form's availability chip. Turn **Test mode** on so everyone of the form's user type can see it from a staff login before the form opens to families, whatever your recipient filters say. Hover text: **Only you and your staff can see this form while test mode is on.** Use **Check a person** under the toolbar to see whether one person gets the form. When the form is already **Open**, test mode turns off automatically and the button stays dimmed until the form is no longer in its live window. Clicking the dimmed button can show: **Test mode is off because this form is open. Families can already see it on the portal.** See [Test Mode](/test-mode).
 
 On form **Settings**, under **Files and records**, you can upload optional files (PDF or image, 25 MB max) with **Choose file to upload**. Families can download them from the portal. A just-uploaded file gets the same trash control as the others.
 
@@ -147,6 +147,8 @@ After you choose a form, open **Preview** for a menu of parent-facing pages:
 
 - **Questions** - what people see when they open this form
 - **Sessions selection** and **Cart** - only for registration forms that sell sessions
+- **Print blank form** - for families who fill it out on paper
+- **Test your registration** - on registration forms, starts an automated test run and shows how many of your 10 yearly tests are left
 
 On a wide screen (about 1400px and up), choosing a Preview item opens a side drawer beside the form editor instead of leaving season setup. The drawer includes:
 
@@ -157,7 +159,7 @@ On a wide screen (about 1400px and up), choosing a Preview item opens a side dra
 
 On a sessions preview, **Show all sessions** (your product wording) is on by default so every session on the layout appears. Turn it off to hide sessions the previewed person's answers do not qualify for. The alert explains which view you are in.
 
-After you save a change on the Forms step, an open drawer refreshes on its own. If the portal cannot load inside the panel, you see **This preview cannot be shown here** with **Open in new tab**. On narrower screens, or when you use a modifier click (for example Ctrl/Cmd+click), Preview opens each page in a new tab.
+After you save a change on the Forms step, an open drawer refreshes on its own. If the portal cannot load inside the panel, you see **This preview cannot be shown here** with **Open in a new tab**. On narrower screens, or when you use a modifier click (for example Ctrl/Cmd+click), Preview opens each page in a new tab.
 
 On the form's **Responses** tab, use **Email** (title **Email the people on this form**) when your role includes **Manage Email**. That opens the same status and session audience picker as the Forms list **Email** action, then the shared **Email this group** composer. See [Email users that have not completed a form](/email-users-who-have-not-completed-a-form).
 
@@ -187,7 +189,7 @@ The **Discounts** step is optional. Discounts are shared across seasons. A code 
 The **Review** step shows whether registration is ready and what families will see.
 
 - **Form you are reviewing** to pick which registration form the review covers (create a form on the Forms step first if the list is empty)
-- **Let Campium test it for you** with **Start the test** when you still have automated runs left (same **Test my registration** limit; needs **Manage Forms**)
+- **Let Campium test it for you** with **Start the test** when you still have automated runs left (same **Test your registration** limit; needs **Manage Forms**)
 - Status banner and **Opens** / **Closes** dates (and times when set) for the registration window, plus **Edit form dates**
 - **Recipients** summary when the form has audience rules, with **Edit recipients** to jump back to the Forms step
 - A checklist of blockers and warnings, with jump buttons to the step that needs attention
