@@ -31,7 +31,7 @@ You need **Access To The Report Module** or **View User Profiles**. Staff who ca
 <Step title="Open Chronological User Registration" icon="list">
 
 - Select **Chronological User Registration**.
-- The report opens for your current season. The back arrow next to the title returns you to System Reports.
+- The report opens as **Chronological Registrations**. The back arrow next to the title returns you to the page you came from.
 
 </Step>
 
@@ -41,7 +41,9 @@ If your role cannot open the report, Campium shows a no-access page: **You need 
 
 ## Choose a season
 
-The season picker at the top of the page controls which registrations appear. Pick the season you want and the report reloads for it. The report shows one season at a time.
+The season picker under the page title controls which registrations appear. Pick the season you want and the report reloads for it, or pick **All seasons** to see every season together.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/system-report-chronological-user-registration-season.png" width="2080" height="258" alt="Chronological Registrations page header with the Summer 2027 season picker under the title and a Send Message button on the right" />
 
 <Callout kind="info">
 
@@ -58,8 +60,8 @@ The **Filter by profile field** control is the first thing on the row above the 
 <Step title="Pick a profile field" icon="filter">
 
 - Click **Filter by profile field** and start typing, for example **Grade**.
-- The list includes choice fields (single-choice, multi-select, and ranked choice) plus text and date fields. The same list feeds **Email this group** / **Text this group**.
-- Fields are grouped by person: the registrant's own fields first, then **Family**, **Guardian 1**, **Guardian 2**, and **Staff**.
+- The list includes choice fields (single-choice, multi-select, and ranked choice) plus text and date fields.
+- Each field name starts with whose field it is: the registrant's own fields first (for example **Camper Grade**), then **Family**, **Guardian 1**, **Guardian 2**, and **Staff** fields.
 
 </Step>
 
@@ -68,13 +70,13 @@ The **Filter by profile field** control is the first thing on the row above the 
 - For a choice field, a second list opens with that field's answers. Pick one, for example **5th**. For a multi-select field, a person matches when their answers include the one you picked.
 - For a text or date field, choose **Has an answer** or **No answer**.
 - The report reloads right away. There is no Apply button.
-- If an old shared link used a filter that is no longer offered, the page shows **This link's profile filter is no longer offered**, and **Email these registrants** / **Text these registrants** stay disabled until you clear or replace the filter.
+- If an old shared link used a filter that is no longer offered, the page shows **This link's profile filter is no longer offered**, and **Send Message** stays off until you clear or replace the filter.
 
 </Step>
 
 <Step title="Read the count" icon="hash">
 
-- The record count under the table (for example **42 records**) is how many people in this season have that answer.
+- The record count above the table (for example **16 records**) is how many people in this season have that answer. The table footer shows the same number as registrations.
 - For a multi-select field, a person counts when their answers include the one you picked.
 
 </Step>
@@ -87,6 +89,8 @@ The **Filter by profile field** control is the first thing on the row above the 
 
 </Steps>
 
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/system-report-chronological-user-registration-profile-filter.png" width="1984" height="1060" alt="Registrations table filtered by Camper Bunk set to France, with a Clear button, status and New or Returning toggles, and 16 records" />
+
 <Callout kind="tip">
 
 The filter stays on when you switch seasons, so you can compare the same answer across seasons, such as 5th graders this summer versus last summer. The page address includes the filter, so you can bookmark it or send the link to a colleague.
@@ -97,7 +101,7 @@ To count everyone at once, broken down by every answer (all grades side by side)
 
 ## Filter by status
 
-The **All**, **Pending**, **Active**, and **Inactive** buttons next to the profile filter narrow the table to people in that status. Each button can show a count badge. While a status is picked, the count beside the buttons reads **Showing N of M**.
+The **All**, **Pending**, **Active**, and **Inactive** buttons next to the profile filter narrow the table to people in that status. Each button shows a count, and the record count above the table updates to match.
 
 The status buttons work together with the profile filter. For example, pick **Grade** and **5th**, then **Active**, to count active 5th graders.
 
@@ -112,36 +116,40 @@ These toggles work with the status buttons and the profile filter.
 
 ## Columns you will see
 
-- **Name** (your camp's label for registrants, such as Camper) - Click the name to open the profile.
-- **# Seasons** - How many seasons the person has registered for, so you can tell returning families from first-timers.
-- **New / Returning** - **New** or **Returning** for this season, using the same rule as the toggles above.
+- **Person** - Click the name to open the profile.
+- **Seasons** - How many seasons the person has registered for, so you can tell returning families from first-timers.
+- **New or returning** - **New** or **Returning** for this season, using the same rule as the toggles above.
 - **Season** - The season the registration belongs to.
 - **Sessions** (your camp's label) - The sessions or products in that registration.
 - **Email** - The family's primary email. For staff, their own email.
-- **User Status** - **Active**, **Pending**, **Inactive**, and so on, shown as a colored label.
-- **Date** - When the registration was created, down to the minute.
+- **Status** - **Active**, **Pending**, **Inactive**, and so on, shown as a colored label.
+- **Registered** - When the registration was created, down to the minute.
 
-Some camps also see **Location** or a second email column.
+Some camps also see **Location** or a **G2 Email** column.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/system-report-chronological-user-registration-list.png" width="1984" height="1140" alt="Chronological Registrations table for Summer 2027 with Person, Seasons, New or returning, Season, Sessions, Email, Status and Registered columns, newest registration first" />
 
 ## Add profile fields as columns
 
 <Steps>
 
-<Step title="Open Display columns" icon="settings">
+<Step title="Open Columns" icon="settings">
 
-- Click **Display columns** at the top right of the Registrations panel.
+- Click **Columns** at the top right of the table.
 
 </Step>
 
 <Step title="Check the fields you want" icon="edit">
 
-- Type in the filter box to find a field, then check it. The count next to the box shows how many you picked.
+- Type in **Find a column...** to find a field, then check it under **Profile fields**. You can also uncheck default columns or use the arrows to move a column.
+
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/system-report-chronological-user-registration-columns.png" width="640" height="1026" alt="Columns menu with Default columns checked, a Profile fields list with ADHD checked, and an Update table button" />
 
 </Step>
 
 <Step title="Save" icon="check-circle">
 
-- Click **Save columns**. The page reloads with your fields as extra columns. Click **Cancel** to close the panel without saving.
+- Click **Update table**. Your fields appear as extra columns. Click outside the menu to close it without saving.
 
 </Step>
 
@@ -157,9 +165,9 @@ You do not need a field as a column to filter by it. Add it as a column only whe
 
 ## Sort, search, and export
 
-- Click a column header to sort. Click **Date** to put the newest or oldest registrations first.
-- Type in the table's **Filter** box to search the rows on the page.
-- Use **Export** for Copy, Excel, CSV, PDF, or Print. The export matches what you see, including your profile and status filters.
+- Click a column header to sort. Click **Registered** to put the newest or oldest registrations first.
+- Type in **Search registrations** to search the rows.
+- Use **Export** for Excel, CSV, PDF, Print, or Copy. The export matches what you see, including your profile and status filters.
 
 ## Common questions
 
@@ -170,7 +178,7 @@ You do not need a field as a column to filter by it. Add it as a column only whe
 1. Open **Reports**, then **System Reports**, then **Chronological User Registration**.
 2. Pick the season at the top.
 3. In **Filter by profile field**, pick **Grade** (or **Cabin**), then pick **5th** (or **4**).
-4. Read the record count under the table.
+4. Read the record count above the table.
 
 Add **Active** from the status buttons if you only want active registrations.
 

@@ -31,6 +31,8 @@ On **Seasons**, a banner can say: **Running camp again next year? Copy last seas
     - Go to the **Seasons** area in the admin site.
 
     - Review the list of existing seasons so you can confirm whether you need a new one or need to update an existing season instead.
+
+    <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/manage-seasons-list.png" width="1984" height="516" alt="The Seasons list with Search, Columns and Export, and columns for Season, Status, Registered, Display on Dashboard In Financial Snapshot, Display in Dropdowns, Start Date, and End Date" />
   </Step>
 
   <Step title="Start a new season" icon="plus" title-type="p">
@@ -44,11 +46,13 @@ On **Seasons**, a banner can say: **Running camp again next year? Copy last seas
 
     - **Start from** shows which season you are copying (searchable). Helper under a blank pick: **Copy a season to bring over its sessions, prices, forms and payment plans with the dates moved forward.**
 
-    - **New Season Name** (required). Empty name shows **Enter a season name.**
+    <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/manage-seasons-new-season.png" width="1024" height="1552" alt="The New Season dialog with Start from set to Copy of Summer 2027, New season name, Move dates options, and New season start date and end date" />
 
-    - **Move Dates**: **Same week next year** (default), **Same dates next year**, or **Keep dates as they are**.
+    - **New season name** (required). Empty name shows **Enter a season name.**
 
-    - **New Season Start Date** and **New Season End Date** (required). Helper on start: **When the first registration begins.**
+    - **Move dates**: **Same week next year** (default), **Same dates next year**, or **Keep dates as they are**.
+
+    - **New season start date** and **New season end date** (required). Helper on start: **When the first registration begins.**
 
     - **Save** or **Cancel**. Leave the window open until the copy finishes.
 
@@ -69,7 +73,7 @@ On **Seasons**, a banner can say: **Running camp again next year? Copy last seas
     If the start date is more than three months out, Campium asks **The season start date should be when registration first begins. Is this the correct date?** with **Yes, save it** or **Change date**. The same confirm appears when you copy a season with a far-off start.
 
     <Callout kind="info" collapsed="false">
-      The financial-snapshot, dropdown, and status settings do not appear when you first create a season. They become available in the **Edit Season** modal after the season exists. For field-by-field copy details, see [Seasons & Sessions](/seasons-and-sessions#copy-an-existing-season).
+      The financial-snapshot, dropdown, and status settings do not appear when you first create a season. They become available in the **Edit Season Settings** modal (row menu → **Edit Season**) after the season exists. For field-by-field copy details, see [Seasons & Sessions](/seasons-and-sessions#copy-an-existing-season).
     </Callout>
   </Step>
 
@@ -84,9 +88,11 @@ On **Seasons**, a banner can say: **Running camp again next year? Copy last seas
 
 Use these settings to control how the season appears and how your team uses it.
 
-- **Season Name** — The name of the season as it appears in the admin area. Use a clear name your staff will recognize quickly.
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/manage-seasons-edit-season.png" width="1344" height="1584" alt="The Edit Season Settings dialog with Season Name, start and end dates, Show In Financial Snapshot On Dashboard, Show In Dropdowns On Admin Site, Membership Season, Status, Freeze this season's data, and the Email invoice checkbox" />
 
-- **Season Start Date**: Required. Marks when the first registration begins. The Seasons list shows a **Start Date** column. **Edit Season**, Guided setup **Season** (**Start date**), and **Copy Season** (**New Season Start Date**, when you create a new season) use the same rule.
+- **Season Name**: The name of the season as it appears in the admin area. Use a clear name your staff will recognize quickly.
+
+- **Season Start Date**: Required. Marks when the first registration begins. The Seasons list shows a **Start Date** column. **Edit Season**, Guided setup **Season** (**Start date**), and **Copy Season** (**New season start date**, when you create a new season) use the same rule.
 
 - **Season End Date**: Required. Sets the date the season runs through. Must come after **Season Start Date**.
 
@@ -100,11 +106,11 @@ On dashboard year-over-year cards, **Pace start (optional)** lets you override w
 
 - **Show In Financial Snapshot On Dashboard** - Controls whether this season appears in the **Financial Snapshot** card on the dashboard. Available when editing an existing season. On that card you can toggle **Receivables** (headline **Total Accounts Receivable**) and **Credits** (headline **Total credits held**). Selecting a season opens the matching report for that view.
 
-- **Show In Dropdowns On Admin Site** — Controls whether staff can select this season from season dropdown lists in the admin site. Available when editing an existing season.
+- **Show In Dropdowns On Admin Site**: Controls whether staff can select this season from season dropdown lists in the admin site. Available when editing an existing season.
 
-- **Membership Season** — Marks the season as a membership season when that applies to how you use seasons.
+- **Membership Season**: Marks the season as a membership season when that applies to how you use seasons.
 
-- **Status** — Sets whether the season is currently active or inactive. Available when editing an existing season. Keep this set carefully, because changing it can affect camper and staff status.
+- **Status**: Sets whether the season is currently active or inactive. Available when editing an existing season. Keep this set carefully, because changing it can affect camper and staff status.
 
 ## Set a season inactive only after it has passed
 
@@ -204,10 +210,12 @@ You can delete a season only when it is empty: no sessions, and nobody has ever 
 
 Open **Seasons**, then the season row menu. Only administrators see **Delete Season**.
 
-- **Delete Season is grayed out:** hover it to see why.
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/manage-seasons-row-menu.png" width="656" height="616" alt="A season's three-dot menu with Edit Season, Close Season, Guided setup, Copy Season, Edit Invoice Footer, and a grayed Delete Season that explains people have signed up" />
+
+- **Delete Season is grayed out:** the reason shows under it in the menu.
   - **This season has sessions in it. Delete its sessions first.** If nobody has signed up, the menu also shows **Delete All Sessions** in red. Click it, type **I understand**, then click **Delete sessions**. Every session in the season is deleted with its prices and options, and the page reloads. Then choose **Delete Season**.
   - **People have signed up for this season. Remove their sessions from their Sales tab first.** You can't delete a season people signed up for, even if they later cancelled. Close the season instead. When sign-ups block delete, the confirm can open as **N sign-ups block this** / **1 sign-up blocks this**, with **Open profile** for each person, **Cancel/move**, and **Re-check** after you clear them.
-- **Delete Season is available:** click it, type **delete**, then click **Delete**. The season is removed from the list. This can't be undone.
+- **Delete Season is available:** click it, then confirm with **Yes, delete it**. The season is removed from the list. This can't be undone.
 
 ## Email an invoice to families registered for the season
 
