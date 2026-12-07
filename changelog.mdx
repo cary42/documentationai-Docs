@@ -10,6 +10,41 @@ description: >-
   Campium releases updates regularly to enhance camp management features like registration, billing, attendance, and reporting. Check this page for the latest changes and migration guidance.
 </Callout>
 
+<Update label="2026-12-07" description="Campium CRM Leads and lead heat, Payment Follow-up Everyone, TD1, Weeks to Confirm, canteen Undo" tags={["feature","improvement","bugfix"]}>
+  ## New
+
+  - **Campium CRM / Leads** - Paid add-on unlocks **Leads → Overview**, **Inquiry Forms**, **Lead Sequences**, and **All Leads**, with funnel numbers, vs last season, and a teaser to add or hide the menu. See [Leads](/leads).
+  - **Lead heat** - **Hot** / **Warm** / **Cold** on Overview, Newest inquiries, **All Leads**, Lead Activity, and profiles; **Log it** for calls and tours; **Pin Hot** / **Pin Cold**; opt-in **Hot lead alerts**; sequence **Who gets it** and **Lead went Cold**. See [Lead heat](/leads#lead-heat).
+  - **Newest inquiries messaging** - **All** / **Not registered yet** / **Not contacted yet**, **Last contacted**, row ticks, and **Send Message** / **Message selected (N)** (needs **Manage Email**). See [Newest inquiries](/leads#newest-inquiries).
+  - **TD1 collection** - Canadian federal TD1 (Quebec uses federal only), Staff Hub **Request TD1**, and portal Form TD1 / SIN. See [TD1 Collection](/td1-collection).
+  - **Weeks to Confirm** - Structured weeks families confirm, returning checkbox, and **Weeks to Confirm** report when Special Weeks is on. See [Special Weeks](/special-weeks).
+  - **Weeks families can pick** - Limit which weeks parents choose on a session. See [Special Weeks](/special-weeks).
+  - **Payment Follow-up Everyone / ACH return** - Combined list first, **ACH return** tab, editable **Note**, and **Message selected (N)** on matching tabs. See [Payment Follow-up](/payment-issues#payment-follow-up).
+  - **Canteen Undo** - **Last sale** / **Undo** on the register for account and cash sales. See [Canteen](/canteen).
+  - **Bus On Bus / Mark Absent** - Rider status on Bus Riders; Mark Absent skips weekends. See [Transportation](/transportation).
+  - **QuickBooks Sync again** - Retry an **Error** row or **Sync again all errors** for a type. See [Integrations](/integrations#quickbooks-online).
+
+  ## Updates
+
+  - **Leads permission** - **Leads** under **Administration** (Administrator always has it) gates the menu instead of Site Settings alone. See [Roles & Permissions](/roles-and-permissions).
+  - **Sequences under Leads** - With Campium CRM on, open sequences from **Leads → Lead Sequences** only. See [Sequences](/email-sequences).
+  - **Shared deposit** - Finix bank transfers can name the whole deposit amount for the family. See [Deposit Summary](/deposit-summary).
+  - **Staff Hub** - **Hired** tile, **Awaiting Forms** without a signed contract, reference manage actions, and **SIN expiring**. See [Staff Hub](/staff-hub).
+  - **Profiles** - List **Back to list** / **N of M** / **Previous** / **Next**, **Family Note**, and Lead Activity **Remove** on a call or tour you logged. See [Profiles](/profiles).
+  - **Discount Breakdown** - Drill-down title shows the description and code when they differ. See [Discount reports](/discount-reports#discount-breakdown).
+  - **Payment Plans Send Message**, parent retry schedule move, Profile Photos User Type filters, Active Seasons form name, Donor module-off note, Calendar **Insert link**, Add Session **Save and add**, Product Rollup gear, app **Message** saved replies, Canada SMS apply-for-number, and related polish from the week.
+
+  ## Fixes
+
+  - **Lead Activity toast** - **Call logged** / **Pinned** (and related) success messages stay after the page reloads.
+  - **Medical Notes** - Staff with **Medical Information** can **Add Note** again.
+  - **Event Calendar** - Links you insert open in a new tab for families.
+  - **Refunds** - Manual refund stays blocked while a bank refund is scheduled; returned ACH cannot be refunded again.
+  - **Entire-sale discount** - A whole-sale code applies once per cart.
+  - **Season Setup links** - **View Responses** and **Copy Form** open without a 404 from Guided Season Setup.
+  - **Void authcode**, admin timeout return URL, form Approve load, Add Session multi-session refusal refresh, Who's Online multi-camp dedupe, and related list polish from the week.
+</Update>
+
 <Update label="2026-11-30" description="Schedule bank refunds, shared capacity, camp time zones, Forms Display Columns, print blank form" tags={["feature","improvement","bugfix"]}>
   ## New
 
