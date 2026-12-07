@@ -100,7 +100,7 @@ A template includes:
 
     Check **Email the signer a copy** (on by default) so the signer also gets a **You signed your contract** email with the signed PDF attached after they finish. Helper: **After signing, they get a "You signed your contract" email with the signed PDF attached.**
 
-    In the **Contract email** panel, edit the **Subject** and body used when you send this template, or click **Use the built-in email** to return to the default. Staff merge fields include **Staff First Name**, **Staff Last Name**, **Staff Email**, **Staff Email Address**, and **Staff Phone**. If you type a merge tag that Campium will not fill, the editor shows **These tags will not fill in:** followed by the tags and **Pick a field from Insert merge field instead.** If the panel notes that sends still use the built-in email, contact Campium support so editing can be turned on for your camp.
+    The template editor has no email panel. You set the contract email in the **Send New Contract** window, where **Save for this template** keeps it for the next send. See [Send a new contract instance](#send-a-new-contract-instance).
 
     For staff contracts, you can also check **Require a guardian signature under 18**. Helper text: **Staff under 18, or with no birth date on file, must have a guardian sign this contract too.** When that applies, the portal shows a required **Guardian Signature** field (placeholder **Guardian full name**) before the staff member can finish signing.
 
@@ -182,11 +182,11 @@ Merge fields personalize templates and emails with data from your site, such as 
 
 Use these merge fields directly in the HTML body of a template.
 
-- **`user_name`** — Full name of the staff member, camper, or guardian associated with the contract.
+- **`user_name`** - Full name of the staff member, camper, or guardian associated with the contract.
 
-- **`agency_name`** — Name of your camp or organization as defined in your business or account settings.
+- **`agency_name`** - Name of your camp or organization as defined in your business or account settings.
 
-- **`template_name`** — Name of the contract template being used, helpful for headings or internal references.
+- **`template_name`** - Name of the contract template being used, helpful for headings or internal references.
 
 You can include other profile-based merge fields if they are available in your system. Keep merge fields consistent and test them by generating a draft contract.
 
@@ -194,13 +194,13 @@ You can include other profile-based merge fields if they are available in your s
 
 When you send or resend a contract email, you can include merge fields in the subject and body to personalize the message.
 
-- **`template_name`** — The contract template name, so recipients know what they are signing.
+- **`template_name`** - The contract template name, so recipients know what they are signing.
 
-- **`user_name`** — The recipient's name (staff member, camper, or guardian).
+- **`user_name`** - The recipient's name (staff member, camper, or guardian).
 
-- **`contract_url`** — Unique, secure link to the contract in the parent portal. Recipients click this to review and sign.
+- **`contract_url`** - Unique, secure link to the contract in the parent portal. Recipients click this to review and sign.
 
-- **`agency_name`** — Your camp or organization name, useful for branding and clarity in the email.
+- **`agency_name`** - Your camp or organization name, useful for branding and clarity in the email.
 
 <Callout kind="tip" collapsed="false">
   Include `contract_url` in every contract email so recipients can access their contract directly, even if they are not logged in to the portal.
@@ -234,7 +234,7 @@ While **Waiting on form** is selected, **Email the form link (N)** appears. It o
 
 When the instances page is open for one template (not **All Templates**), **Edit Template** sits beside **Send New Contract** and opens that template's editor.
 
-On each template row, a pencil control (**Edit template**) sits to the left of the row menu. The menu still offers **Edit template**, **Make a copy**, **Preview**, **Print** (opens a print-friendly blank template), or **Delete**. On each instance row you can **View contract**, **Print**, **Send to person** (hidden while the person is on a locked **Application Status**), delete an unsigned contract, or **Download signed copy** when a signature exists. You can also **Delete** a signed contract that was sent to your own staff login (the confirm names the person and template, then **This cannot be undone.**). Other signed contracts still show **Only contracts that have not been signed can be deleted**.
+On each template row, the three-dot menu offers **Edit template**, **Make a copy**, **Preview**, **Print** (opens a print-friendly blank template), or **Delete**. On each instance row, the three-dot menu offers **View contract**, **Print**, **Send to person** (hidden while the person is on a locked **Application Status**), delete an unsigned contract, or **Download signed copy** when a signature exists. You can also **Delete** a signed contract that was sent to your own staff login (the confirm names the person and template, then **This cannot be undone.**). Other signed contracts still show **Only contracts that have not been signed can be deleted**.
 
 Opening **Print** shows a **Print** dialog first. Choose **Text size** (10 to 18, default **14**), then **Print** (or **Cancel**). Helper: **14 matches the preview. Pick a smaller size to fit more on each page.** Your browser remembers the size you last used. Use the **Print** button on the page to reopen the dialog.
 
@@ -248,7 +248,7 @@ On **Preview**, a **Sample person** control lets you pick anyone on your staff t
   </Step>
 
   <Step title="Choose template, season, and staff" icon="users" title-type="p">
-    The modal title is **Send New Contract**. Select a **Contract Template** and **Season**. Under **Send to users**, choose one or more staff (placeholder **Select staff**). Helper text: **Select one or more staff. You can generate contracts for several people in one step.**
+    The modal title is **Send New Contract**. Select a **Contract Template** and **Season**. Under **Send to users**, tick one or more staff in the list. Use **Search staff** to narrow it and **Select all** to tick everyone shown. The count below the list shows how many are selected. Helper text: **Select one or more staff. You can generate contracts for several people in one step.**
 
     <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/contracts-send-new.png" width="1536" height="2608" alt="The Send New Contract window with a template and season chosen, two staff ticked, and the email subject and body filled in" />
   </Step>
@@ -272,13 +272,13 @@ You can also send contracts from [Staff Hub](/staff-hub#send-contracts-to-severa
 
 Statuses show where each contract is in the signing process.
 
-- **Draft** — The contract is generated and saved but has not been emailed to the recipient yet.
+- **Draft** - The contract is generated and saved but has not been emailed to the recipient yet.
 
-- **Sent** — You have emailed the contract link to the recipient. They can open it in the portal and sign.
+- **Sent** - You have emailed the contract link to the recipient. They can open it in the portal and sign.
 
-- **Signed** — The recipient has submitted their signature, but any follow-up automation (such as status changes) has not fully completed yet.
+- **Signed** - The recipient has submitted their signature, but any follow-up automation (such as status changes) has not fully completed yet.
 
-- **Completed** — The contract is fully signed and any configured automations have run. Treat this as the final, signed record.
+- **Completed** - The contract is fully signed and any configured automations have run. Treat this as the final, signed record.
 
 Use the status column in the Contracts list to filter or sort and quickly see which staff, campers, or guardians still need to sign.
 
@@ -288,19 +288,19 @@ Emailing a contract sends the recipient a personalized link they use to access t
 
 <Steps>
   <Step title="Open the contract instance" icon="folder" title-type="p">
-    In **Admin → Contracts**, locate the contract instance you want to send and open its details.
+    In **Admin → Contracts**, open the template's instances and find the contract you want to send.
   </Step>
 
   <Step title="Compose the email" icon="edit" title-type="p">
-    Click **Send Email** or **Email Contract**. Enter a subject and body, and include email merge fields such as `user_name`, `template_name`, and `contract_url`.
+    In the row's three-dot menu, choose **Send to person**. The **Send Contract Email** window opens (**Re-send Contract Email** if it was sent before). Edit the subject and body, and include email merge fields such as `user_name`, `template_name`, and `contract_url`.
   </Step>
 
   <Step title="Send the contract" icon="upload" title-type="p">
-    Review the message and click **Send**. The contract status moves to **Sent** when the email leaves the system.
+    Review the message and click **Send Email**. The contract status moves to **Sent** when the email leaves the system.
   </Step>
 
   <Step title="Resend if needed" icon="repeat" title-type="p">
-    If the recipient cannot find the email, open the same contract and choose **Resend Email**, or use **Resend** on the person's profile **Contracts** tab (see [Profiles](/profiles)). From the profile you can also **CC** camp staff on that send. Each person you pick gets their own copy without the signing link (helper: **Each person picked gets their own copy, without the signing link.**). The profile status cell can show **Copied:** with those names. Confirm the email address is correct before resending. A manual resend counts as a send for automatic reminders. Resend is not offered while the person is on a locked **Application Status** (**Not sent:** plus the status name); change their status first.
+    If the recipient cannot find the email, choose **Send to person** on the same contract again, or use **Resend** on the person's profile **Contracts** tab (see [Profiles](/profiles)). From the profile you can also **CC** camp staff on that send. Each person you pick gets their own copy without the signing link (helper: **Each person picked gets their own copy, without the signing link.**). The profile status cell can show **Copied:** with those names. Confirm the email address is correct before resending. A manual resend counts as a send for automatic reminders. Resend is not offered while the person is on a locked **Application Status** (**Not sent:** plus the status name); change their status first.
   </Step>
 </Steps>
 

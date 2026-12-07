@@ -93,7 +93,7 @@ On a form's row **Actions** menu, choose **Copy** to duplicate the form. Follow-
 
   <Step title="Start a new form" icon="plus" title-type="p">
     - Click the **New Form** button at the top of the list.
-    - Enter a **Form Name**, choose a season under **Select Season**, and pick a **Form Type**. In this dialog the types read **Registration (with sessions for sale)**, **Standard (No Products for Purchase)**, and **Upload a File**. In the editor they read **Registration (With Products)**, **Standard (No Products for Purchase)**, and **Upload a File**.
+    - Enter a **Form Name**, choose a season under **Select Season**, and pick a **Form Type**. In this dialog the types read **Registration (with sessions for sale)**, **Standard (No Products for Purchase)**, and **Upload a File**. In the editor they read **Registration, sells sessions**, **Standard, nothing to buy**, and **Upload a file**.
     - Choose **Who fills it out?**: **Campers and families** (default) or **Staff**. For **Staff**, Campium also asks **Is this your main staff registration form?** (**Yes** / **No**). Helper: **Yes adds staff to this season when you hire them. Choose No for references or extra forms.** The same questions appear when you create a form from Guided Season Setup.
     - When the form name looks like an immunization form (for example it contains "immunization" or "immunisation"), Campium offers **Include our immunization form?** Parents download Campium's blank fillable PDF, take it to their doctor, and upload the completed copy. Checking it sets **Form Type** to **Upload a File**. Use **Preview the form** to open the PDF. The same offer appears when you create a form from Guided Season Setup.
     - Or click **Import from a PDF** to create the form and open the packet import flow. Helper text: **Import from a PDF: upload the registration packet you send families, and we turn it into this form's questions for you. You check every question before anything is added.** See [Import from a PDF](#import-from-a-pdf).
@@ -296,18 +296,18 @@ The **Questions** tab holds the questions users answer when they complete the fo
 
 - Add, edit, and order questions.
 - Question types include text fields, **Choose One**, **Choose Many**, and other input types.
-- Toolbar: **New Question**, **Add Signature**, **Add from Library**, **Add Section Header**, and **Preview Form** (when it still appears on the Questions tab). Use **Add Signature** for signature questions.
-- Each row starts with a drag grip (**Drag to reorder**), then the question number, then an **Actions** menu (vertical dots) with **Edit**, **Move to position**, and **Delete**. The question text is also a clickable **Edit** link.
+- Toolbar: **New Question**, **Add Signature**, **Add from Library**, and **Add Section Header**. Use **Add Signature** for signature questions.
+- Each row starts with a drag grip (**Drag to reorder**) and the question number, then the question, its **Type**, a **Required** checkbox, and a **Group** picker. Questions with the same group appear side by side on one row of the form. The three-dot menu at the end of the row has **Edit**, **Move to position**, and **Delete**. The question text is also a clickable **Edit** link.
 - When a question has follow-ups, a chip such as **Shows 2 follow-ups** appears on the parent. Each follow-up shows a chip such as **Shown if Q4 is Yes**. Hover highlights the related rows; click jumps to the first related question.
 - **Age** cannot be added as a form question. In the field picker it is disabled. Tooltips: **Age is calculated from Birth Date. Add Birth Date to your form instead.** (or **Age is calculated from Birth Date, which is already on your form.** / **Age is calculated from Birth Date.**). Saving Age as a question is refused with: **Age is calculated from Birth Date, so it can't be a question on a form.** Put **Birth Date** on the form instead; Campium keeps **Age** in sync from that date. See [Incorrect Age](/incorrect-age).
 
-<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/forms-questions-tab.png" width="1984" height="1194" alt="The Questions tab with New Question, Add Signature, Add from Library, and Add Section Header, and each question's drag grip, number, type, Required checkbox, and actions menu" />
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/forms-questions-tab.png" width="1984" height="1194" alt="The Questions tab with New Question, Add Signature, Add from Library, and Add Section Header, and each question's drag grip, number, type, Required checkbox, Group picker, and three-dot menu" />
 
 <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/forms-edit-question-dialog.png" width="1536" height="1920" alt="Edit Question with the question text editor, Field formatting, Required, Start blank, and Follow-up questions with Add rule" />
 
 #### Add from Library
 
-Click **Add from Library** to open **Add from Field Library**. Search fields (placeholder example: allergies, doctor, emergency), pick packs and fields, then **Add Selected to Form**. Missing profile fields are created or matched automatically. The catalog filters packs by the form's user types (camper, parent, or staff). Packs include areas such as Camper Info, Parent / Guardian, Medical, Emergency Contacts, Transportation, Permissions, and Staff Application.
+Click **Add from Library** to open **Add from Field Library**. Search fields (**Search the library**), pick packs and fields, then **Add to form** (the button shows how many you picked, such as **Add 3 to form**). Missing profile fields are created or matched automatically. The catalog filters packs by the form's user types (camper, parent, or staff). Packs include areas such as Camper Info, Parent / Guardian, Medical, Emergency Contacts, Transportation, Permissions, and Staff Application.
 
 For **Upload a File** forms, Campium hides the **Questions** tab, because families upload a file instead of answering questions.
 
@@ -324,14 +324,13 @@ On a profile photo question, you can turn on **Ask for a new photo every time**.
 Drag the grip to reorder, or jump a question by number:
 
 1. Open **Forms**, open the form, then open the **Questions** tab.
-2. Clear the table search box if you used it. Moving or reordering while filtered fails with: **Clear the search box first, so every question shows in the list you are moving within.** (or the matching message when saving order).
-3. Open the row **Actions** menu and choose **Move to position**.
-4. In **Move Question**, set **Position** (the number this question should have) and/or **Or place it after** (**Place it after** for section headers). Use **Top of the form** to put it first.
-5. Click **Move**.
+2. Open the row's three-dot menu and choose **Move to position**.
+3. In **Move to position**, set **Position** (the number this question should have) or **Or put it after**. Choose **At the top** to put it first.
+4. Click **Move**.
 
 #### Field Size on a text question
 
-When you **Edit** a text question (not a signature), **Field Size** offers **Regular** or **Large**. Helper text: **Large shows a bigger box. This is the same size as the profile field, so changing it updates the profile and every form that uses this field.**
+When you **Edit** a text question (not a signature), **Field size** offers **Regular** or **Large**. Helper text: **Large shows a bigger box. The size belongs to the profile field, so it changes on every form that uses this field.**
 
 This is the size of the input box (a single line or a larger multi-line box), not a character limit. The same control lives on **Admin → Profile Fields**. See [Profile Fields](/profile-fields).
 

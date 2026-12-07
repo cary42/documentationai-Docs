@@ -22,11 +22,11 @@ Use the admin search tools, family views, or **People → All People** to open a
 ### Browse All People
 
 1. Open **People → All People**.
-2. Optionally filter by **Status**, user type, and **season** (defaults to your signed-in **Default Season**, or pick **All Seasons**), then click **Filter List**. Those filters use the page URL, so you can bookmark or share the filtered list.
-3. When you pick a deactivated season that has a ready profile snapshot, a note appears: **People and extra columns for this season come from the snapshot saved when you deactivated it.** Extra columns then show snapshot values for that season, not live answers.
-4. Click **Display Columns** to choose extra profile-field columns. Use **Select profile fields to display**, filter with **Type to filter fields...**, then **Save Display Columns**. Helper text: **Selected fields appear as extra columns on this list. Drag any column heading to change its place.** When finance reporting is on, you can add **Family Balance** (or **Camper Family Balance** on camper-style lists). That amount is calculated from payments. While the column order differs from the default, **Reset column order** appears beside **Save Display Columns** (and as a foot link next to **Show all columns** in the Columns menu). Reset puts **Person**, **Guardian**, **Seasons**, and **Info** first, then your shown fields A to Z, and keeps which fields are shown.
-5. The table shows **Person**, **Guardian**, **Seasons**, **Info**, plus any columns you saved. Drag any column heading (**Person**, **Guardian**, **Seasons**, **Info**, or an extra field) to reorder the list; a grab cursor and hover tint show a heading can move (tooltip: **Drag to reorder**). Your order is saved with the display columns. **Seasons** lists the seasons that person is registered in. The **Guardian** column appears only when the person-type filter is **All Users** or **Campers** (other types have no guardians, so the column would be blank). A **Guardian** hide you saved in **Display Columns** still applies on camper lists; a hidden Guardian column keeps its place when you drag other headings.
-6. Use the export toolbar beside the list filter (**Copy**, **Excel**, **CSV**, **PDF**, **Print**) to download every person who matches your filters, including your **Display Columns**. The file matches the filters and display columns on screen, including snapshot values when you selected a deactivated season with a ready snapshot. On the new layout, those formats fold into one **Export** menu.
+2. Optionally filter by status, person type, and season (defaults to your signed-in **Default Season**, or pick **All Seasons**). The list updates as soon as you pick. Those filters use the page URL, so you can bookmark or share the filtered list.
+3. When you pick a deactivated season that has a ready profile snapshot, a note appears: **People and extra columns come from this season's saved snapshot.** Extra columns then show snapshot values for that season, not live answers.
+4. Click **Columns** to choose which columns show (**Only you see these choices.**). Under **Default columns**, check or clear **Guardian**, **Seasons**, and **Info**; that change applies and saves right away. Under **Profile fields** (helper: **Selected fields appear as extra columns on this list.**), check the fields you want as extra columns, then click **Update table**. A **Columns saved.** message confirms it. With many choices, type in **Find a column...** to narrow the menu. When finance reporting is on, you can add **Family Balance** (or **Camper Family Balance** on camper-style lists). That amount is calculated from payments. When you hid a default column, **Show all columns** brings it back.
+5. The table shows **Person**, **Guardian**, **Seasons**, **Info**, plus any profile-field columns you added. **Seasons** lists the seasons that person is registered in. **Guardian** is blank for people who have no guardian.
+6. Use **Export** beside **Columns** (**Excel**, **CSV**, **PDF**, **Print**, **Copy**) to download every person who matches your filters, including your extra columns. The file matches the filters and columns on screen, including snapshot values when you selected a deactivated season with a ready snapshot.
 7. Click the person’s name to open their profile.
 
 <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/profiles-all-people-list.png" width="1984" height="978" alt="The All People list with Search, status, user type, and season filters, the people count, Columns and Export buttons, and rows showing Person, Guardian, Seasons, and Info" />
@@ -68,9 +68,9 @@ To see someone's Person ID:
 1. Open their profile and click the **All User Data** tab. You need permission to view the custom profile tab.
 2. Type `Person ID` in **Filter by profile field** to jump to it.
 
-To see Person IDs for many people at once, add **Person ID** as a column: on **People → All People** with **Display Columns**, or in a custom report with **Choose Display Fields**.
+To see Person IDs for many people at once, add **Person ID** as a column: on **People → All People** with **Columns**, or in a custom report with **Choose Display Fields**.
 
-If **Person ID** does not show up in those places, open **Admin → Profile Fields** and check the field's **Status**. An **Inactive** field is hidden from profiles and reports, and it is not offered in **Display Columns**. If you cannot find the field on **Profile Fields** at all, ask support.
+If **Person ID** does not show up in those places, open **Admin → Profile Fields** and check the field's **Status**. An **Inactive** field is hidden from profiles and reports, and it is not offered in **Columns**. If you cannot find the field on **Profile Fields** at all, ask support.
 
 ## Add children when creating a parent
 
@@ -171,20 +171,20 @@ Cart contents can change at any time as families add or remove items or complete
 
 ### Email and Actions menu
 
-In the profile header, the primary **Email** button opens a window so you can send a direct email to the person or their family. Next to it, **Actions** opens a menu of tools that help you communicate with the family, manage invoices and balances, and update family relationships or access. The exact options you see depend on your staff permissions and whether the profile has usable contact details such as an email address or mobile number.
+In the profile header, the **Message** dropdown offers **Email**, which opens a window so you can send a direct email to the person or their family, and **Text** when someone in the family has a cell phone (otherwise it shows **Text (no cell phone in this family)**). Next to it, **Actions** opens a menu of tools that help you communicate with the family, manage invoices and balances, and update family relationships or access. The exact options you see depend on your staff permissions and whether the profile has usable contact details such as an email address or mobile number.
 
-Use **Email** or **Actions** when you need to do something specific for this person or family, rather than when you only need to view information.
+Use **Message** or **Actions** when you need to do something specific for this person or family, rather than when you only need to view information.
 
 <ExpandableGroup>
   <Expandable title="Email" default-open="false">
-    The primary **Email** button (and **Send Email** inside **Actions**) opens a window so you can send a direct email to the person or their family from the profile.
+    **Message** → **Email** (and **Send Email** inside **Actions**) opens a window so you can send a direct email to the person or their family from the profile.
 
     Use this option when you want to send a one-off message related to this person, such as a question about a form, a reminder about a payment, or a follow-up after a conversation.
 
     After you click **Email**, a composer opens where you choose the recipient, enter a subject and message, and send the email. Campium requires a subject (**Please enter a subject.**) before it sends. The message usually appears later in the Email history for the profile. Older rows with no subject show **(no subject)** as the history link text.
 
     <Callout kind="info" collapsed="false">
-      The **Email** button only appears when the profile is linked to at least one email address. If you do not see it, check the contact info in the header.
+      If the email has no recipient, check the contact info in the header. The profile needs at least one email address.
     </Callout>
   </Expandable>
 
@@ -584,7 +584,7 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     - Click **New Note** to add notes for behavior, special instructions, or follow-ups. When you choose a text message, **Text ends with** can prefill **Do not reply directly to this message.** Helper text: **Replies to this number don't reach you. Clear it to send the note alone.** That footer applies when you are on the shared one-way number (no active camp texting number).
     - When notes exist, use **All notes** / **My notes** at the top of the tab to show every note or only ones you wrote. Each button shows a count.
-    - Edit an existing note and save again when you need to correct or clarify something (including on the classic profile page).
+    - Edit an existing note and save again when you need to correct or clarify something.
     - Remove notes that are no longer relevant, according to your camp policies.
 
     Use clear, professional language in notes, since other staff rely on this tab to make decisions during camp.
@@ -607,7 +607,7 @@ Each tab focuses on a different part of the person’s record. Use these section
       Changes on this tab affect balances and payments. If you are unsure, check with your finance lead first.
     </Callout>
 
-    Pick a season at the top of the tab (in the classic layout, from the **Seasons** list on the left) to see that season's sessions, payments, and balance.
+    Pick a season button at the top of the tab to see that season's sessions, payments, and balance.
 
     <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/profiles-sales-tab.png" width="1984" height="1644" alt="The Sales tab with season buttons, a season summary of Sessions, Discounts, Paid, Balance, and Scheduled, the Sessions list with Availability and Add Session, and the Payments list with Add Payment" />
 
@@ -672,59 +672,59 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     ### Season invoice
 
-    On the **Sales** tab, click **Invoice** (hover tip: **View invoice for this season**) to open a PDF of the family invoice for the season selected on that tab. In the new layout it sits beside **Request payment** above the session list; in the classic layout it is in the **Payments** card header. The PDF opens in a new browser tab.
+    On the **Sales** tab, click **Invoice** (hover tip: **View invoice for this season**) to open a PDF of the family invoice for the season selected on that tab. It sits in the season summary at the top of the tab, beside **Request payment** (when the family owes a balance) and **Transfer balance**. The PDF opens in a new browser tab.
 
     Profiles open on your signed-in **Default Season** (from **Admin → Site Settings → Basic**). Changing the season filter on **Sales** keeps that choice while you stay on the same profile; opening a different profile starts again from your default season.
 
     ### Switch a session
 
-    Use the **switch** link on a sale row to move a camper from one session to another and keep a record of the change.
+    Use **Switch** in a sale row's three-dot menu to move a camper from one session to another and keep a record of the change.
 
     <Steps>
       <Step title="Open the Sales tab and find the session" icon="search" title-type="p">
-        On the **Sales** tab, find the row for the session you want to change. Hover over it to show the **switch** link.
+        On the **Sales** tab, find the row for the session you want to change and open its three-dot menu.
       </Step>
 
       <Step title="Open the Switch modal and choose the new session" icon="edit" title-type="p">
-        Click **switch**. The **Switch to [session]** dropdown starts blank with placeholder **Select [session]**. Choose the new session. Until you pick one, **Price Difference** stays **$0.00**, and confirming without a choice shows **Choose what to switch to.** Optional: **Use original purchase date** and **Note** (**Displayed on invoice**). When the target session uses weeks and Special Weeks is on, a **Weeks** checklist appears. Select exactly the number of weeks the session requires before you continue.
+        Click **Switch**. The dialog is titled **Switch** plus the session and person. **Season** starts on the session's season; change it to switch into another season. The **Switch to this session** dropdown starts blank with placeholder **Pick one**. Choose the new session. Until you pick one, **Price difference** stays **$0.00** and the **Switch** button stays off. Optional: **Use the original purchase date (tiered prices as of then)**. When the target session uses weeks and Special Weeks is on, a **Weeks** checklist appears. Select exactly the number of weeks the session requires before you continue.
 
         <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/profiles-switch-session-dialog.png" width="1024" height="760" alt="The Switch dialog for a session, with Season, Switch to this session set to Pick one, the original purchase date checkbox, and Price difference at $0.00" />
       </Step>
 
       <Step title="Confirm the price difference and complete the switch" icon="check-circle" title-type="p">
-        After the session, weeks (when required), and price difference look correct, click **Switch**. The Sales tab refreshes with the updated session and any adjusted charges or balances. The profile note for the change names the new session, so it reads as a switch rather than a removal.
+        After the session, weeks (when required), and price difference look correct, click **Switch**, then confirm **Switch to** the new session in the next window. The Sales tab refreshes with the updated session and any adjusted charges or balances. The profile note for the change names the new session, so it reads as a switch rather than a removal.
       </Step>
     </Steps>
 
     <Callout kind="alert" collapsed="false">
-      Switching a session can change what the family owes or create a credit. Check **Price Difference** carefully and review the resulting balance so you can explain the change to the family.
+      Switching a session can change what the family owes or create a credit. Check **Price difference** carefully and review the resulting balance so you can explain the change to the family.
     </Callout>
 
     ### Move a session to another family member
 
-    Use the **move** link on a sale row to move a session from one person in the family to another (for example, from one sibling to another).
+    Use **Move** in a sale row's three-dot menu to move a session from one person in the family to another (for example, from one sibling to another).
 
-    1. On the **Sales** tab, hover the session row and click **move**.
-    2. In **Move to user**, pick the family member who should receive the session.
-    3. Click **Move**.
+    1. On the **Sales** tab, open the session row's three-dot menu and click **Move**.
+    2. In **Move to**, pick the family member who should receive the session.
+    3. Click **Move**, then confirm **Move** in the next window.
 
     Scheduled payments and plan dates for that family stay in place when you move the session. Campium does not rebuild an Even Split or hand-built schedule just because the session changed owners inside the family.
 
     ### Remove a session
 
-    Use the **remove** link to take a session or product off the account entirely.
+    Use **Remove** in a sale row's three-dot menu to take a session or product off the account entirely.
 
     <Steps>
       <Step title="Locate the session or product line" icon="search" title-type="p">
-        On the **Sales** tab, find the row for the session or add-on you want to remove. Hover over it to show the **remove** link.
+        On the **Sales** tab, find the row for the session or add-on you want to remove and open its three-dot menu.
       </Step>
 
       <Step title="Review the confirmation message" icon="alert-triangle" title-type="p">
-        Click **remove**. A confirmation asks `Are you sure you want to remove [Session/Product Name]?`. Check that it names the right item.
+        Click **Remove**. A confirmation titled **Remove [Session/Product Name]?** names who it is for and the price. Check that it names the right item. Optional: add **Optional message, saved on the note**.
       </Step>
 
       <Step title="Confirm removal and verify the updated balance" icon="check-circle" title-type="p">
-        Click **Yes, remove it.** Campium saves the change and refreshes the **Sales** tab. Check that the line is gone and review the family's updated balance or credits.
+        Click **Yes, remove it**. Campium saves the change and refreshes the **Sales** tab. Check that the line is gone and review the family's updated balance or credits.
       </Step>
     </Steps>
 
@@ -772,15 +772,15 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     ### Refund, void, or remove a payment
 
-    Payment rows on the Sales tab can include action links labeled **refund**, **void**, or **remove** depending on the type and age of the payment. Rows taken on an earlier processor can show a **Previous processor** badge. See [Processing Refunds and Voids](/processing-refunds-and-voids#previous-processor-payments). An ACH **Notice of Change** can show a **Bank update** chip; see [What is an ACH return?](/what-is-an-ach-return).
+    Payment rows on the Sales tab can include action links labeled **Edit**, **Refund**, **Void**, or **Remove** depending on the type and age of the payment. Rows taken on an earlier processor can show a **Previous processor** badge. See [Processing Refunds and Voids](/processing-refunds-and-voids#previous-processor-payments). An ACH **Notice of Change** can show a **Bank update** chip; see [What is an ACH return?](/what-is-an-ach-return).
 
     If a refund or void never gets an answer from the processor, the row shows **Refund not confirmed** or **Void not confirmed**. Choose **I checked: it did not go through** or **It went through**. See [Processing Refunds and Voids](/processing-refunds-and-voids#when-the-processor-does-not-answer).
 
-    When you **edit** a sale or charge line, the modal title is **Edit Info For** the session **for** the camper. On tiered rates, the **Rate** control lists the subproduct name, and schedule buttons under it look like **{Early Bird}: $X until** a date or **{Fall}: $Y from** a date. Choosing a button fills **Amount**. If you set **Amount** to another tier's exact price, the Sales tab name and invoice description follow that tier.
+    When you **edit** a sale or charge line, the modal title is **Edit Info For** the session **for** the camper. On tiered rates, the **Rate** control lists the subproduct name, and schedule buttons under it look like **Early Bird: $X until** a date or **Fall: $Y from** a date. Choosing a button fills **Amount**. If you set **Amount** to another tier's exact price, the Sales tab name and invoice description follow that tier.
 
     A charge that is still waiting on the processor shows **Awaiting processor** (hover: **We have not heard back from the payment processor. This charge is not in the balance yet.**). With **Process Payments**, you may also see **Check with processor**. Until the processor answers, refund, void, and edit stay off that row. On the parent portal the same row can show **Processing** with **This payment is not in your balance yet. We will email you when it is confirmed. You do not need to pay again.**
 
-    On Finix, a same-day card payment that is still authorized (not yet captured) can show an **Auth** badge and a grey **Refund (after capture)** label instead of an active **refund** link. Hover **Refund (after capture)** for: **Refund unlocks once this charge is captured. Until then, use Void to cancel the charge, or Capture to capture it now.** See [Payment Processors](/payment-processors#auth-only-card-flow-in-campium) and [Processing Refunds and Voids](/processing-refunds-and-voids).
+    On Finix, a same-day card payment that is still authorized (not yet captured) can show an **Auth** badge (hover: **Card authorized. The funds are held but not yet captured. Captured automatically around 9 PM Eastern.**). **Refund** does not appear until the charge is captured. Until then, use **Void** to cancel the charge, or **Capture** to capture it now. See [Payment Processors](/payment-processors#auth-only-card-flow-in-campium) and [Processing Refunds and Voids](/processing-refunds-and-voids).
 
     On Finix, a bank (ACH) payment that has not yet gone to the bank can show a **Queued** badge (status **Queued (sends tonight)**). Hover: **This bank (ACH) payment goes to the bank tonight between 7 and 8 PM Eastern. Until then, Void cancels it and no money moves.** See [Processing Refunds and Voids](/processing-refunds-and-voids#finix-ach-queued-before-the-evening-send).
 
@@ -788,21 +788,21 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     <Steps>
       <Step title="Identify the payment and available actions" icon="search" title-type="p">
-        In the payments section of the **Sales** tab, find the payment you need to adjust. Look at the action links in that row to see whether **refund**, **void**, or **remove** is available, and note the payment date and method.
+        In the payments section of the **Sales** tab, find the payment you need to adjust. Look at the action links in that row to see whether **Refund**, **Void**, or **Remove** is available, and note the payment date and method.
       </Step>
 
       <Step title="Decide whether to void or refund the payment" icon="shield" title-type="p">
-        Use **void** for same-day or unsettled payments while the **void** link shows. Use **refund** for settled payments. Campium does not refund a payment more than 365 days old. If neither link appears, you cannot change the payment through Campium. See [Processing Refunds and Voids](/processing-refunds-and-voids).
+        Use **Void** for same-day or unsettled payments while the **Void** link shows. Use **Refund** for settled payments. Campium does not refund a payment more than 365 days old. If neither link appears, you cannot change the payment through Campium. See [Processing Refunds and Voids](/processing-refunds-and-voids).
       </Step>
 
       <Step title="Process the refund or void and confirm results" icon="check-circle" title-type="p">
-        Click **refund** or **void**. A refund asks for the **Amount** and **Reason**, then **Refund**. A void asks you to click **Confirm Void**. Then check the payment history and the family’s balance on the Sales tab.
+        Click **Refund** or **Void**. A refund asks for the **Amount** and **Reason**, then **Refund** plus the amount. A void asks you to click **Confirm Void**. Then check the payment history and the family’s balance on the Sales tab.
       </Step>
     </Steps>
 
     <Steps>
       <Step title="Remove a payment record when appropriate" icon="trash" title-type="p">
-        Use the **remove** link on a cash, check, adjustment, or discount row to delete a payment record entered in error. Card and ACH payments have no **remove** link. Click **remove**, confirm **Are you sure you want to remove this payment?**, then check that the line is gone and the balance looks right.
+        Use the **Remove** link on a cash, check, adjustment, or discount row to delete a payment record entered in error. Card and ACH payments have no **Remove** link. Click **Remove**, confirm **Remove it** in the window that names the amount, then check that the line is gone and the balance looks right.
       </Step>
     </Steps>
 
