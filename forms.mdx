@@ -20,6 +20,8 @@ On the parent portal, registration forms, standard forms, and reference forms us
 
 Above the table, status buttons filter the list: **All**, **Open**, **Scheduled**, **Closed**, and **No dates** (each with a count badge). Your choice is remembered in this browser. **No dates** includes forms whose badge is **No dates set** or **Hidden**, so the segment counts add up to **All**. Reordering forms by drag only works while **All** is selected and the Filter box is empty.
 
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/forms-list.png" width="1984" height="1468" alt="The Forms list with the All, Open, Scheduled, Closed, and No dates filters and columns for status, open and close dates, items, user type, and response stats" />
+
 ## Read the Status column on the Forms list
 
 On the **Forms** list, the **Status** column shows whether each form is available right now. It uses the same badges as the form editor:
@@ -95,6 +97,9 @@ On a form's row **Actions** menu, choose **Copy** to duplicate the form. Follow-
     - Choose **Who fills it out?**: **Campers and families** (default) or **Staff**. For **Staff**, Campium also asks **Is this your main staff registration form?** (**Yes** / **No**). Helper: **Yes adds staff to this season when you hire them. Choose No for references or extra forms.** The same questions appear when you create a form from Guided Season Setup.
     - When the form name looks like an immunization form (for example it contains "immunization" or "immunisation"), Campium offers **Include our immunization form?** Parents download Campium's blank fillable PDF, take it to their doctor, and upload the completed copy. Checking it sets **Form Type** to **Upload a File**. Use **Preview the form** to open the PDF. The same offer appears when you create a form from Guided Season Setup.
     - Or click **Import from a PDF** to create the form and open the packet import flow. Helper text: **Import from a PDF: upload the registration packet you send families, and we turn it into this form's questions for you. You check every question before anything is added.** See [Import from a PDF](#import-from-a-pdf).
+
+    <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/forms-new-form-dialog.png" width="1024" height="1056" alt="The New Form dialog with Form Name, Select Season, Form Type, Who fills it out, and the Cancel, Import from a PDF, and Create buttons" />
+
     - Click **Create**. Campium creates the form and opens the form editor with the **Settings** tab active (unless you chose **Import from a PDF**).
 
     The editor shows additional tabs such as **Recipients**, **Questions**, and **Responses**, and may show **Products Layout** depending on the Form Type. A new camper registration form seeds **Camper Information** and **Guardian One Information** questions as required, and **Guardian Two Information** as optional.
@@ -296,9 +301,9 @@ The **Questions** tab holds the questions users answer when they complete the fo
 - When a question has follow-ups, a chip such as **Shows 2 follow-ups** appears on the parent. Each follow-up shows a chip such as **Shown if Q4 is Yes**. Hover highlights the related rows; click jumps to the first related question.
 - **Age** cannot be added as a form question. In the field picker it is disabled. Tooltips: **Age is calculated from Birth Date. Add Birth Date to your form instead.** (or **Age is calculated from Birth Date, which is already on your form.** / **Age is calculated from Birth Date.**). Saving Age as a question is refused with: **Age is calculated from Birth Date, so it can't be a question on a form.** Put **Birth Date** on the form instead; Campium keeps **Age** in sync from that date. See [Incorrect Age](/incorrect-age).
 
-<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/walkthroughs/form-questions-list.png" width="1170" height="616" alt="The Questions tab with the toolbar, question types, Required switches and drag grips" />
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/forms-questions-tab.png" width="1984" height="1194" alt="The Questions tab with New Question, Add Signature, Add from Library, and Add Section Header, and each question's drag grip, number, type, Required checkbox, and actions menu" />
 
-<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/walkthroughs/edit-question-dialog.png" width="760" height="664" alt="Edit Question showing the Required switch, Start blank, and Follow-up questions with Add rule" />
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/forms-edit-question-dialog.png" width="1536" height="1920" alt="Edit Question with the question text editor, Field formatting, Required, Start blank, and Follow-up questions with Add rule" />
 
 #### Add from Library
 
