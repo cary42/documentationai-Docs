@@ -28,7 +28,7 @@ With Campium CRM on, **Leads** expands to:
 | **Overview** | Funnel for the range you pick (see below) |
 | **Inquiry Forms** | Build and embed website inquiry forms. See [Inquiry Forms](/inquiry-forms). |
 | **Lead Sequences** | The [Sequences](/email-sequences) list, when Email Sequences is on and you have **Manage Email**. With Campium CRM on, **Communications → Sequences** is removed so you open sequences only here. Without Campium CRM, sequences stay under **Communications → Sequences**. |
-| **All Leads** | People list filtered to Lead status and Parent/Guardian user type (when Lead status exists) |
+| **All Leads** | People list filtered to Lead status and Parent/Guardian user type (when Lead status exists). With Campium CRM and **Leads**, a **Heat** column and **Heat** filter (**Any heat**, **Hot**, **Warm**, **Cold**) appear on that list. Export and **Send Message** follow the heat filter. Registered leads show no heat badge. |
 
 ## Overview
 
@@ -56,7 +56,7 @@ When you have sources and forms:
 
 - **Leads by source** - **Source**, **Inquiries**, **Registered**, **Rate**
 - **By form** - Same columns, with a link to **All forms**
-- **Newest inquiries** - **When**, **Name**, **Form**, **Source**, **Outcome**, **Heat**, **Registered**, and **Activity** (opens Lead Activity)
+- **Newest inquiries** - **When**, **Name**, **Form**, **Source**, **Outcome**, **Heat**, **Registered**, **Last contacted**, and **Activity** (opens Lead Activity)
 
 ### Lead heat
 
@@ -68,13 +68,17 @@ On **Newest inquiries**, use **Show leads by heat** (**Any heat**, **Hot**, **Wa
 
 Open **Activity** on a row (or **Lead activity** on the profile) for the **Lead heat** card: the score, a breakdown of **What they did** / **When** / **Points** / **Counts now**, **Log it** for a **Call** or **Tour** (optional note), and **Pin Hot** or **Pin Cold** for 14 days (**Remove pin** when pinned). Helper: **A call counts 15 points and a tour 35. A pin changes only the badge your team sees, for 14 days.** Pins do not change sequence heat rules or the conversion-by-heat panel. The same badge appears next to **Lead activity** on the profile.
 
+On the activity events table (**When** / **Activity** / **Detail**), a **Call** or **Tour** you logged yourself shows **Remove**. Confirm **Remove this call?** or **Remove this tour?** (with **Its points come off the score.**), then **Remove**. Success: **Removed.** Only the staffer who logged it can remove it.
+
 Staff with **Leads** (or Administrators) can opt in to **Hot lead alerts** under your name (top right) → **Settings → Email Notifications**. See [Account](/account#email-notifications).
 
 On [Lead Sequences](/email-sequences), you can limit a step with **Who gets it** (**Only if the lead is Cold** or **Stop the sequence if the lead is Hot**) and start a sequence with **Lead went Cold**.
 
 ### Newest inquiries
 
-Above the table you can toggle **All (N)** and **Not registered yet (N)**, and filter with **Show leads by heat**. The list uses the usual table tools (**Filter**, **Export**, page size, and column visibility). The toolbar shows how many **inquiries** match. When the list is capped: **Showing the newest N of M. Pick a shorter range to see the rest.** When every visible row has registered: **Everyone in this range has registered.**
+Above the table you can toggle **All (N)**, **Not registered yet (N)**, and **Not contacted yet (N)** (tooltip: **Not registered yet, and never sent a message from this list**), and filter with **Show leads by heat**. The list uses the usual table tools (**Filter**, **Export**, page size, and column visibility). The toolbar shows how many **inquiries** match. When the list is capped: **Showing the newest N of M. Pick a shorter range to see the rest.** When every visible row has registered: **Everyone in this range has registered.** When **Not contacted yet** is empty: **Everyone not registered yet has had a message from this list.**
+
+**Last contacted** shows **None yet**, or **Email** / **Text** with the date of the newest **Send Message** from this list for that lead (so you can avoid messaging them twice). Messages from elsewhere do not fill this column.
 
 Tick rows (or select all matching rows). With **Manage Email**, **Send Message** opens Email, Text, or **Add to sequence** for everyone still shown by the toggle, heat filter, and **Filter** box. When any rows are ticked, the button reads **Message selected (N)** and only those people are included. Clear the ticks to message the full filtered list again.
 
