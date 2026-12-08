@@ -131,7 +131,7 @@ The header gives you a quick snapshot of who you are looking at:
 
 ### Lead activity
 
-When Campium CRM is on, you have the **Leads** permission, and someone in this family inquired through an [Inquiry Form](/inquiry-forms), the header shows **Lead activity** (or **Lead activity (Name)** when you are viewing another family member than the person who inquired). Next to that link, an unregistered lead can show a **Hot**, **Warm**, or **Cold** badge (with a pin icon when staff pinned the badge). The **Lead Activity** page lists a **Lead heat** card (score breakdown, **Log it** for a call or tour, and **Pin Hot** / **Pin Cold**), where they first came from, pages and forms they viewed on your site, each inquiry, confirmation and sequence emails, and their first registration. On a **Call** or **Tour** you logged, **Remove** undoes it and drops its points. The same **Activity** link appears on the form's **Submissions** tab. Without Campium CRM or without **Leads**, the link is hidden. See [Lead heat](/leads#lead-heat).
+When Campium CRM is on, you have the **Leads** permission, and someone in this family inquired through an [Inquiry Form](/inquiry-forms), the header shows **Lead activity** (or **Lead activity (Name)** when you are viewing another family member than the person who inquired). Next to that link, an unregistered lead can show a **Hot**, **Warm**, or **Cold** badge (with a pin icon when staff pinned the badge). The **Lead Activity** page lists a **Lead heat** card (score breakdown, **Log it** for a call or tour with optional **Day it happened**, and **Pin Hot** / **Pin Cold**), where they first came from, pages and forms they viewed on your site, each inquiry, confirmation and sequence emails, and their first registration. On a **Call** or **Tour** you logged, **Remove** undoes it and drops its points. The same **Activity** link appears on the form's **Submissions** tab. Without Campium CRM or without **Leads**, the link is hidden. See [Lead heat](/leads#lead-heat).
 
 ### Family Note
 
@@ -462,7 +462,7 @@ You can also put setup links in a mass email with the **Account Setup URL** merg
 
 ### Send a password reset email
 
-Use the profile header Actions menu item **Send Password Reset Email** when a parent or staff member cannot sign in and needs to set a new password.
+Use the profile header Actions menu item **Send Password Reset Email** when a parent or staff member cannot sign in and needs to set a new password. You need **Edit User Data** for this action, and for **Change photo**, **Rotate**, and **Delete** on the profile photo.
 
 <Steps>
   <Step title="Confirm the login email and identity" icon="info" title-type="p">
@@ -609,6 +609,8 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     Pick a season button at the top of the tab to see that season's sessions, payments, and balance.
 
+    When a payment plan is set but the family has no primary card or bank account, a red card can read **Next charge will fail: no primary account on file** (with the next payment date and amount) or **No primary account on file**. Use **Message** for **Email** and, when a cell number is on file, **Text**.
+
     <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/profiles-sales-tab.png" width="1984" height="1644" alt="The Sales tab with season buttons, a season summary of Sessions, Discounts, Paid, Balance, and Scheduled, the Sessions list with Availability and Add Session, and the Payments list with Add Payment" />
 
     ### Availability
@@ -627,7 +629,7 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     ### Add Session
 
-    On the **Sales** tab, use **Add Session** to enroll someone in a session. When that session's price depends on profile answers that are still missing, Campium shows those fields in the **Add Session** modal (heading such as **Set** the person's **answers and add**) instead of sending you elsewhere. Choose each answer, then **Save and add**. You need **Edit User Data** for the fields you can set in place (same idea as **Fix** on **Availability**).
+    On the **Sales** tab, use **Add Session** to enroll someone in a session. When that session's price depends on profile answers that are still missing, Campium shows those fields in the **Add Session** modal (heading such as **Set** the person's **answers and add**) instead of sending you elsewhere. Choose each answer, then **Save and add**. You need **Edit User Data** for the fields you can set in place (same idea as **Fix** on **Availability**). When you pick several sessions and one is refused, the result names what was **Added** and **Not added**.
 
     ### Payment timeline
 

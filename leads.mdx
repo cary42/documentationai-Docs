@@ -9,7 +9,7 @@ You need the **Leads** permission (under **Administration** in **Admin → Roles
 
 ## Campium CRM add-on
 
-Without Campium CRM, **Leads** opens a teaser titled **Turn website visitors into campers**, with sample numbers under **Your Leads overview**, **Lead activity**, and **Follow-up sequence: New inquiry**. Sample panels show a **Sample data** badge. The sample **Lead activity** table includes a **Heat** column with example **Hot** and **Warm** badges.
+Without Campium CRM, **Leads** opens a teaser titled **Turn website visitors into campers**, with sample numbers under **Your Leads overview**, **Lead activity**, and **Follow-up sequence: New inquiry**. Sample panels show a **Sample data** badge. Benefits include **Know who is ready** and **Keep up with every family**. The sample **Lead heat** table and newest-inquiries sample include **Heat** and **Last contacted**. Tile lines can show **vs last season**. The sample sequence line can read **Add a second sequence for leads that go Cold to win them back.**
 
 An admin can click **Add for $20/month** (your price may differ). Confirm with wording like **Add Campium CRM for $20 a month?** Your first month runs through a shown date. Non-admins see **Ask an admin at your camp to add Campium CRM** with the monthly price (or **Ask an admin to add it on the Leads page** on locked Inquiry Forms pages). Your public website inquiry form keeps working either way.
 
@@ -28,7 +28,7 @@ With Campium CRM on, **Leads** expands to:
 | **Overview** | Funnel for the range you pick (see below) |
 | **Inquiry Forms** | Build and embed website inquiry forms. See [Inquiry Forms](/inquiry-forms). |
 | **Lead Sequences** | The [Sequences](/email-sequences) list, when Email Sequences is on and you have **Manage Email**. With Campium CRM on, **Communications → Sequences** is removed so you open sequences only here. Without Campium CRM, sequences stay under **Communications → Sequences**. |
-| **All Leads** | People list filtered to Lead status and Parent/Guardian user type (when Lead status exists). With Campium CRM and **Leads**, a **Heat** column and **Heat** filter (**Any heat**, **Hot**, **Warm**, **Cold**) appear on that list. Export and **Send Message** follow the heat filter. Registered leads show no heat badge. |
+| **All Leads** | People list filtered to Lead status and Parent/Guardian user type (when Lead status exists). With Campium CRM and **Leads**, a **Heat** column (after **Person**), a **Last contacted** column, a **Heat** filter (**Any heat**, **Hot**, **Warm**, **Cold**), and a **Contacted** filter (**Any contact**, **Not contacted yet**) appear on that list. Export includes a **Heat** column after Person, and export plus **Send Message** follow the heat and contact filters. Registered leads show no heat badge. |
 
 ## Overview
 
@@ -56,19 +56,21 @@ When you have sources and forms:
 
 - **Leads by source** - **Source**, **Inquiries**, **Registered**, **Rate**
 - **By form** - Same columns, with a link to **All forms**
-- **Newest inquiries** - **When**, **Name**, **Form**, **Source**, **Outcome**, **Heat**, **Registered**, **Last contacted**, and **Activity** (opens Lead Activity)
+- **Newest inquiries** - **When**, **Name**, **Form**, **Source**, **Outcome**, **Heat**, **Registered**, **Last contacted**, and an **Actions** menu (**Log call**, **Log tour**, **Activity**)
 
 ### Lead heat
 
 With Campium CRM on, each unregistered lead gets a **Hot**, **Warm**, or **Cold** badge from what they did with your emails and website (replies, clicks, return visits, logged calls and tours, and more). Older activity counts for less over about two weeks. Once they register, the badge becomes **Registered** instead of heat.
 
-When any lead in your range has heat, **Overview** shows a **Lead heat** panel. Hint: **From what each lead did with your emails and website. Points fade over two weeks.** Columns: **Heat**, **Not registered yet**, **Leads**, **Registered**, and **Rate** (how often leads that were that hot went on to register).
+When any lead in your range has heat, **Overview** shows a **Lead heat** panel. Hint: **From what each lead did with your emails and website. Points fade over two weeks. Rate: of the leads that were this hot (when they registered, for those who did), how many registered.** Columns: **Heat**, **Not registered yet**, **Leads**, **Registered**, and **Rate**.
+
+A non-zero **Not registered yet** count is a link (title such as **Show Hot leads not registered yet in Newest inquiries**). It switches **Newest inquiries** to **Not registered yet** and that heat filter. A **0** stays plain text, not a link.
 
 On **Newest inquiries**, use **Show leads by heat** (**Any heat**, **Hot**, **Warm**, or **Cold**) next to the registered toggle. Empty heat cells show **–**.
 
-Open **Activity** on a row (or **Lead activity** on the profile) for the **Lead heat** card: the score, a breakdown of **What they did** / **When** / **Points** / **Counts now**, **Log it** for a **Call** or **Tour** (optional note), and **Pin Hot** or **Pin Cold** for 14 days (**Remove pin** when pinned). Helper: **A call counts 15 points and a tour 35. A pin changes only the badge your team sees, for 14 days.** Pins do not change sequence heat rules or the conversion-by-heat panel. The same badge appears next to **Lead activity** on the profile.
+Open **Activity** on a row (or **Lead activity** on the profile) for the **Lead heat** card: the score, a breakdown of **What they did** / **When** / **Points** / **Counts now**, **Log it** for a **Call** or **Tour** (optional note and **Day it happened** date, default today), and **Pin Hot** or **Pin Cold** for 14 days (**Remove pin** when pinned). Helper: **A call counts 15 points and a tour 35, fading from the day it happened. A pin changes the badge your team sees for 14 days, and a Cold pin also stops Hot lead alert emails about them.** Pins do not change sequence heat rules or the conversion-by-heat panel. The same badge appears next to **Lead activity** on the profile.
 
-On the activity events table (**When** / **Activity** / **Detail**), a **Call** or **Tour** you logged yourself shows **Remove**. Confirm **Remove this call?** or **Remove this tour?** (with **Its points come off the score.**), then **Remove**. Success: **Removed.** Only the staffer who logged it can remove it.
+On the activity events table (**When** / **Activity** / **Detail**), a **Call** or **Tour** you logged yourself shows **Remove**. Confirm **Remove this call?** or **Remove this tour?** (with **Its points come off the score.**), then **Remove**. Success: **Removed.** Only the staffer who logged it can remove it. Removing a mistaken call or tour rescores without firing **Lead went Cold**.
 
 Staff with **Leads** (or Administrators) can opt in to **Hot lead alerts** under your name (top right) → **Settings → Email Notifications**. See [Account](/account#email-notifications).
 
@@ -76,9 +78,11 @@ On [Lead Sequences](/email-sequences), you can limit a step with **Who gets it**
 
 ### Newest inquiries
 
-Above the table you can toggle **All (N)**, **Not registered yet (N)**, and **Not contacted yet (N)** (tooltip: **Not registered yet, and never sent a message from this list**), and filter with **Show leads by heat**. The list uses the usual table tools (**Filter**, **Export**, page size, and column visibility). The toolbar shows how many **inquiries** match. When the list is capped: **Showing the newest N of M. Pick a shorter range to see the rest.** When every visible row has registered: **Everyone in this range has registered.** When **Not contacted yet** is empty: **Everyone not registered yet has had a message from this list.**
+Above the table you can toggle **All (N)**, **Not registered yet (N)**, and **Not contacted yet (N)** (tooltip: **Not registered yet, with no message sent from Leads, and no call or tour logged**), and filter with **Show leads by heat**. The list uses the usual table tools (**Filter**, **Export**, page size, and column visibility). The toolbar shows how many **inquiries** match. When the list is capped: **Showing the newest N of M. Pick a shorter range to see the rest.** When every visible row has registered: **Everyone in this range has registered.** When **Not contacted yet** is empty: **Everyone not registered yet has had a message, call or tour.**
 
-**Last contacted** shows **None yet**, or **Email** / **Text** with the date of the newest **Send Message** from this list for that lead (so you can avoid messaging them twice). Messages from elsewhere do not fill this column.
+**Last contacted** shows **None yet**, or **Email** / **Text** / **Call** / **Tour** with the date of the newest contact from **Send Message** on Overview or **All Leads**, or a call or tour logged on Lead Activity (so you can avoid messaging them twice). The year appears when the contact is outside the current year.
+
+On each row, open **Actions** for **Log call** or **Log tour** (dialog title such as **Log a call with** that name, optional **Note**, then **Log call** / **Log tour**). That logs for today and updates **Heat** and **Last contacted** on the row. Use **Activity** when you need a different day or the full history.
 
 Tick rows (or select all matching rows). With **Manage Email**, **Send Message** opens Email, Text, or **Add to sequence** for everyone still shown by the toggle, heat filter, and **Filter** box. When any rows are ticked, the button reads **Message selected (N)** and only those people are included. Clear the ticks to message the full filtered list again.
 

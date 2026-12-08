@@ -1,16 +1,14 @@
 ---
 title: Discount reports
 description: >-
-  Review how discounts are used across your camp with three views: a usage
-  summary, a season breakdown, and a per-person detail list.
+  Review how discounts are used across your camp with Discount Summary and a
+  per-person Discount Breakdown, including display columns and date ranges.
 ---
 ## What the discount reports show
 
-The discount reports tell you how much your discounts are being used and what they cost you in revenue. There are three related views:
+The discount reports tell you how much your discounts are being used and what they cost you in revenue. There are two related views:
 
-- **Discount Summary** – total quantity and value for each discount.
-
-- **Discount Summary Breakdown** – the same totals broken out so you can see usage within a date range.
+- **Discount Summary** - total quantity and value for each discount in a season and date range (defaults to the last 30 days).
 
 - **Discount Breakdown** - every registration a single discount was applied to, with contact and balance details. The page title includes the discount description and code when they differ (for example **Discount Breakdown - Staff Discount (STAFF92)**).
 
@@ -20,44 +18,32 @@ The discount reports tell you how much your discounts are being used and what th
 
 ## Discount Summary
 
-The Discount Summary lists each discount once, with how many times it was used and its total value. Pick a season or program group with the season picker, or leave it unset to include **All Seasons**.
+Open **Financials → Discount Summary**. The list shows each discount once, with how many times it was used and its total value in the range you pick. Pick a season or program group with the season picker, or leave it unset to include **All Seasons**. Use the date range on the page (it defaults to the last 30 days) so the quantities match the period you care about.
 
 ### Columns
 
 <ParamField body="Discount" param-type="text" required="true" deprecated="false">
-  Name or description of the discount. Select it to open the **Discount Breakdown** view for that discount.
+  Description of the discount, with the code in parentheses when it differs (for example **Staff Discount (STAFF92)**). Select it to open the **Discount Breakdown** for that discount on the same date range.
 </ParamField>
 
 <ParamField body="Quantity" param-type="number" required="true" deprecated="false">
-  Number of times the discount was applied.
+  Number of times the discount was applied in the Summary range.
 </ParamField>
 
 <ParamField body="Total" param-type="currency" required="true" deprecated="false">
-  Total value of the discount across all uses.
+  Total value of the discount across those uses.
 </ParamField>
 
 A footer row shows the grand total quantity and grand total discount value across every discount.
 
-## Discount Summary Breakdown
-
-The Breakdown view shows the same Discount, Quantity, and Total columns, but adds a **date range** picker so you can see discount usage for a specific window (it defaults to the last 30 days). Use it to check how discounts were used during a promotion or a reconciliation period.
-
-<ParamField body="Season" param-type="selector" required="false" deprecated="false">
-  Limits the breakdown to one season or program group.
-</ParamField>
-
-<ParamField body="Date Range" param-type="date range" required="false" deprecated="false">
-  Start and end dates that limit which discount uses are counted.
-</ParamField>
-
 ## Discount Breakdown
 
-Selecting a discount from the summary opens a detailed list of every registration it was applied to. Use this to verify who received a discount and to follow up on outstanding balances. The title shows the discount description and, when it differs, the code in parentheses.
+Selecting a discount from the summary opens a detailed list of every registration it was applied to in that Summary date range. A helper can read **Uses from** that range **, the Discount Summary range.** with **Show all dates** to clear the range. Use this to verify who received a discount and to follow up on outstanding balances. The title shows the discount description and, when it differs, the code in parentheses.
 
 ### Columns
 
 <ParamField body="Person" param-type="text" required="true" deprecated="false">
-  The person the discount was applied to. Links to their profile.
+  The person the discount was applied to. Links to their profile. When a use has no person on it, the cell reads **No person attached** (muted, no profile link).
 </ParamField>
 
 <ParamField body="Primary Contact" param-type="text" required="true" deprecated="false">
@@ -73,7 +59,7 @@ Selecting a discount from the summary opens a detailed list of every registratio
 </ParamField>
 
 <ParamField body="Birthday (Age)" param-type="text" required="false" deprecated="false">
-  The person's birthday and age, when on file.
+  The person's birthday and age, when on file. A blank or zero birthday shows empty.
 </ParamField>
 
 <ParamField body="Date" param-type="date" required="true" deprecated="false">
@@ -88,26 +74,18 @@ Selecting a discount from the summary opens a detailed list of every registratio
   The balance still owed on the account. The footer totals both the amount and the balance columns.
 </ParamField>
 
-<Callout kind="info" collapsed="false">
-  Depending on your setup, extra columns such as product description, phone, and email may also appear.
-</Callout>
+### Display Columns
 
-### Add your own profile fields as columns
-
-Select **Display Columns** above the table to choose profile fields (for example, cabin or group) to add as extra columns. Check the fields you want, save, and they appear in the table and exports.
+Select **Display Columns** above the table to choose extra columns. For every camp, the list includes **Sessions Purchased** (or your product plural plus **Purchased**), **Primary Contact Phone**, and **Primary Contact Email**, plus profile fields you may add (for example cabin or group). Check the fields you want, save, and they appear in the table and exports. **Primary Contact Email** shows the email address, not a profile code.
 
 ## Run the reports
 
 <Steps>
   <Step title="Open the Discount Summary" icon="folder" title-type="p">
-    Choose a season or leave it on All Seasons to see totals for every discount.
-  </Step>
-
-  <Step title="Narrow by date if needed" icon="calendar" title-type="p">
-    Use the Breakdown view when you want discount usage for a specific date range.
+    Choose a season or leave it on All Seasons, then set the date range if you need a window other than the last 30 days.
   </Step>
 
   <Step title="Drill into a discount" icon="search" title-type="p">
-    Select a discount name to see the full list of people it was applied to, then export or follow up as needed.
+    Select a discount name to open **Discount Breakdown** on the same date range. Use **Show all dates** when you want every use in the season, then export or follow up as needed.
   </Step>
 </Steps>
