@@ -23,6 +23,7 @@ Profile fields support these field types:
 - **Date** - date-based answers such as graduation date or last physical
 
 - **Multiple Choice - Choose One** - a single selection from a list, such as grade or bus route
+- **Yes/No** - a Choose One field that already has the options **Yes** and **No**, so you do not build options yourself
 
 - **Multiple Choice - Choose Many** - multiple selections from a list, such as allergies or activity interests
 
@@ -85,8 +86,8 @@ Click **Add New Field** to open the **New Profile Field** dialog.
   Turns the field into a signature-style field when that option is available in your setup.
 </ParamField>
 
-<ParamField body="Type of Field" param-type="string" required="true" deprecated="false" show-location="false" enum="Multiple Choice - Choose One,Multiple Choice - Choose Many,Text,Date,Link to a User,Ranked Choice">
-  Sets the answer format for the field. **Link to a User** connects the field to another person; when you pick it, choose the target user type the link points to (**Staff**, **Camper**, or **Guardian**). **Ranked Choice** asks people to order options; when you pick it, set **How many can they rank?**
+<ParamField body="Type of Field" param-type="string" required="true" deprecated="false" show-location="false" enum="Multiple Choice - Choose One,Yes/No,Multiple Choice - Choose Many,Text,Date,Link to a User,Ranked Choice">
+  Sets the answer format for the field. **Yes/No** creates a Choose One field that already has **Yes** and **No**, and **Edit Options** does not open after you save. **Link to a User** connects the field to another person; when you pick it, choose the target user type the link points to (**Staff**, **Camper**, or **Guardian**). **Ranked Choice** asks people to order options; when you pick it, set **How many can they rank?**
 </ParamField>
 
 <ParamField body="How many can they rank?" param-type="string" required="false" deprecated="false" show-location="false">
@@ -128,7 +129,7 @@ Click **Add New Field** to open the **New Profile Field** dialog.
 After you click **Save Field**, the field appears in the Profile Fields table.
 
 <Callout kind="info" collapsed="false">
-  If you create a **Choose One**, **Choose Many**, or **Ranked Choice** field, the field is not ready for use until you add options.
+  If you create a **Choose One**, **Choose Many**, or **Ranked Choice** field (other than **Yes/No**), the field is not ready for use until you add options. **Yes/No** is ready as soon as you save.
 </Callout>
 
 ## Family fields
@@ -360,7 +361,7 @@ Create the field first, then place it where staff should see it.
 
   - Check **View Usage** before editing or removing a field that may appear in multiple places.
 
-  - Add options immediately after creating **Choose One** or **Choose Many** fields so the field is usable.
+  - Add options immediately after creating **Choose One** or **Choose Many** fields so the field is usable. Prefer **Yes/No** when you only need Yes and No.
 </Callout>
 
 ## Follow the full setup flow
