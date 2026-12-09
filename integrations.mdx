@@ -265,12 +265,20 @@ You don't need to add custom fields or special IDs in Salesforce. Campium tracks
 - A problem with one record doesn't stop the rest from syncing
 - Very large batches may take more than one sync run to finish
 
+## Campium API
+
+**Campium API** is a paid add-on for API keys that connect your camp to your own tools (for example Zapier, your website, or a spreadsheet). Admins can add it from **Admin → Integrations** or **Admin → Site Settings → Modules**. Default price is **$49 a month** (your price may differ). Campium charges the payment method on file when you add it, then each month. You can turn it off any time.
+
+When it is off, the Integrations page shows a **Campium API** card with **Add for $49/month** (or your priced label). Confirm: **Add Campium API for $49 a month? Your first month runs through** the end date. When it is on, the card shows **On**, with **Open Integrations** and **Turn off**. Confirm turn-off: **Turn off Campium API? Your API keys stop working now and no more monthly charges go out. There is no refund.** Toast when off: **Campium API is off. Your API keys stop working now and no more monthly charges go out.**
+
+Without the add-on, **New API Key** is hidden. Staff who open the keys area can see: **API keys are part of Campium API. An admin can add it on the Integrations page.**
+
 ## API keys
 
-The bottom table on **Admin > Integrations** shows system API keys.
+When Campium API is on, the keys table on **Admin → Integrations** lists your camp's API keys.
 
 1. Click **New API Key**.
-2. Enter a label for the key, such as “Mailchimp”.
+2. Enter a label for the key, such as "Mailchimp".
 3. Click **Save**.
 4. Copy the key immediately. It is shown only once.
 
@@ -282,6 +290,10 @@ The existing keys table shows:
 - Last Accessed
 
 Each row includes menu actions to edit or delete the key. Delete is hidden if the key is in use.
+
+## API usage
+
+When you have at least one API key, an **API usage** card on Integrations shows call counts for **Today**, **Last 7 days**, and **Last 30 days**, plus **Last call:** and **Most called (last 30 days)** with **Calls**. Footer: **Calls made with your API keys, all keys together. Updated hourly.**
 
 ## Troubleshooting
 
