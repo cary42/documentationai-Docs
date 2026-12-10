@@ -10,7 +10,7 @@ description: Review families whose scheduled payments are on hold, declined, or 
 The page title is **Payment Follow-up for** the selected season. The active tab is **Schedule at risk**. Families with no method on file or nothing scheduled appear on the other Payment Follow-up tabs instead. See [Payment Issues](/payment-issues#payment-follow-up).
 
 <Callout kind="info">
-  The report focuses on **scheduled** activity for a single season, not historical payments already completed. A family that also fits another Payment Follow-up reason can appear on those tabs too. **Everyone** still lists the family once. Use **Send Message** in the header (needs **Manage Email**) to email or text everyone on this tab.
+  The report focuses on **scheduled** activity for a single season, not historical payments already completed. A family that also fits another Payment Follow-up reason can appear on those tabs too. **Everyone** still lists the family once. Use **Send Message** in the header (needs **Manage Email**) to email or text everyone on this tab. Tick rows to change the button to **Message selected (N)** for only those families.
 </Callout>
 
 ## Open the Schedule at risk tab
@@ -109,9 +109,13 @@ Shows the total amount currently scheduled in future payments for the family. Co
 
 Shows the difference between the Balance and the Scheduled amount. A non-zero gap suggests that scheduled payments may not fully cover the family's remaining balance. When Balance and Scheduled disagree, those two cells show a red ring, and a tooltip can read **Balance does not equal Scheduled - $x gap**. That gap wording is no longer listed as a separate **Issues** line.
 
-### Next Payment
+### Next charge
 
-Lists the date and amount of the next scheduled payment for the family. Use this to confirm when the next charge is expected.
+Lists the date and amount of the next scheduled payment for the family (**None** when empty). Use this to confirm when the next charge is expected.
+
+### Last contact
+
+The last payment email or text sent to the family (**None yet** when empty). See [Payment Issues](/payment-issues#next-charge-and-last-contact).
 
 ### Payment Methods
 

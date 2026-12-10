@@ -39,8 +39,8 @@ Access the report from the system menu and choose the season you want to review.
   <Step title="Review the results" icon="bar-chart">
 
   - After you select a season, the system loads families missing scheduled payments into the table.
-  - Scan the **Balance**, **Primary Payment**, **Payment Plan**, and **Note** columns first to gauge urgency and how each family should be contacted.
-  - Use **Send Message** in the header (needs **Manage Email**) to email or text the families on this tab.
+  - Scan the **Balance**, **Primary Payment**, **Payment Plan**, **Last contact**, and **Note** columns first to gauge urgency and how each family should be contacted.
+  - Use **Send Message** in the header (needs **Manage Email**) to email or text the families on this tab. Tick rows to change the button to **Message selected (N)** for only those families.
   - Export or print the page if you want to share it with your finance or billing team.
 
   </Step>
@@ -49,7 +49,7 @@ Access the report from the system menu and choose the season you want to review.
 
 ### Excluded plans
 
-Use **Excluded plans** to leave families on certain payment plans off every Payment Follow-up tab and its dashboard counts. Helper: **Families on a checked plan are left off every Payment Follow-up tab, its dashboard count and its emails.** **Custom** starts checked. A note can read **Leaving out N families on:** followed by the plan names. The checked plans are the same list as on **No payment method** and the other Payment Follow-up tabs. Click **Save** (or **Cancel**).
+Use **Excluded plans** to leave families on certain payment plans off every Payment Follow-up tab and its dashboard counts. Helper: **Families on a checked plan are left off every Payment Follow-up tab, its dashboard count and its emails.** **Custom** starts checked. A note can read **Leaving out N families on:** followed by the plan names. Click those plan names to open **Families left out**. The checked plans are the same list as on **No payment method** and the other Payment Follow-up tabs. Click **Save** (or **Cancel**).
 
 When the report loads successfully with matching criteria, you see a table of families or a no-data message if everyone is covered.
 
@@ -116,6 +116,10 @@ Classification of the family or account, based on your Campium Money configurati
 ### Balance
 
 Outstanding amount owed for that row's season. On a single season, that is the family's balance for the season you picked. On **All Seasons**, each row is one family in one season that is missing scheduled payments, and **Balance** is that season's balance only (not a family-wide total across seasons that already have a plan). Larger balances indicate higher priority for setting up scheduled payments.
+
+### Last contact
+
+The last payment email or text sent to the family (**None yet** when empty). See [Payment Issues](/payment-issues#next-charge-and-last-contact).
 
 ### Note
 

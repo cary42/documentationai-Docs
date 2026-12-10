@@ -26,11 +26,13 @@ Each tab badge shows that tab's count. The dashboard **Payment Follow-up** badge
 
 On every tab, **Send Message** (needs **Manage Email**) opens the shared Email / Text modal for the families on that tab. Default email subject: **About Your Camp Payment**. Default text: **Please log in to your camp account to review your payment. Reply STOP to opt out.** On **No payment method**, the defaults stay the payment-method wording for that tab.
 
-On **Everyone** and **ACH return**, you can tick family rows (including select-all). When any rows are ticked, the button reads **Message selected (N)** and only those families are in the Email / Text modal. Clear the ticks to message everyone on the tab again.
+On every tab, you can tick family rows (including select-all). When any rows are ticked, the button reads **Message selected (N)** and only those families are in the Email / Text modal. Clear the ticks to message everyone on the tab again.
 
 ### Excluded plans
 
 Every Payment Follow-up tab shares one camp-wide **Excluded plans** list. In each tab's header, beside **Send Message**, a note can read **Leaving out N families on:** (or **Leaving out 1 family on:**) with the plan names, and an **Excluded plans** button opens the dialog. Helper: **Families on a checked plan are left off every Payment Follow-up tab, its dashboard count and its emails.** **Custom** starts checked. Named plans for the selected season appear as additional checkboxes. Click **Save** (toast: **Excluded plans saved.**) or **Cancel**. The N count is for the tab you are on; the checked plans are the same on every tab.
+
+Click the **Leaving out N families on:** plan names to open **Families left out**. Description: **Families your Excluded plans setting takes off this tab. Uncheck a plan under Excluded plans to put its families back.** Columns: **Family**, **Plan**, **Balance**, **Would show for**. Empty: **No families are left out of this tab.** Use **Type to filter** to narrow the list.
 
 See also [No payment method](/system-report-families-without-primary-payment-method#excluded-plans) and [Nothing scheduled](/system-report-scheduled-payments-missing#excluded-plans).
 
@@ -38,9 +40,14 @@ See also [No payment method](/system-report-families-without-primary-payment-met
 
 On the **ACH return** tab, the **Returned payment** column shows the bank payment that came back (date, amount, and return reason under it). Click it to open that return on **Financials → ACH Returns & Rejects** (filtered to that payment, with **Showing one return. Show all returns**). See [ACH returns](/ach-returns).
 
-### Last contact
+When later payments fully cover that return, the row can show **Covered by $X on** a date, with **Dismiss**. Confirm: **Dismiss this returned ACH charge?** / **It comes off this list and the ACH Returns list.** / **Dismiss**. Toast: **The returned ACH charge was dismissed.** If a covering bank payment has not settled yet, the line ends with **(pending)** and the tip reads **Payments since this return cover it, but a bank payment among them has not settled yet.** When settled, the tip is **Payments since this return cover it.** Partial cover shows **Partial: $X of $Y**.
 
-Payment Follow-up tables include a **Last contact** column. Empty cells show **None yet**. Hover help: **The last payment email or text sent to the family.** The how line can read **Email** or **Text** for a send from Payment Follow-up (or the No payment method tab), or **Email from Payment Plans** / **Text from Payment Plans** when the latest send was **Send Message** on [Family Payment Plans](/system-report-payment-plans). Automated payment emails (issue, reminder, ACH return, and similar) also count when they are newer.
+### Next charge and Last contact
+
+Payment Follow-up tables include **Next charge** and **Last contact** on every tab.
+
+- **Next charge** shows the next scheduled charge date with the amount under it. Empty cells show **None**.
+- **Last contact** empty cells show **None yet**. Hover help: **The last payment email or text sent to the family.** The how line can read **Email** or **Text** for a send from Payment Follow-up (or the No payment method tab), or **Email from Payment Plans** / **Text from Payment Plans** when the latest send was **Send Message** on [Family Payment Plans](/system-report-payment-plans). Automated payment emails (issue, reminder, ACH return, and similar) also count when they are newer.
 
 ### Family Note column
 

@@ -274,7 +274,7 @@ Staff can expand each camper row and set one of these statuses:
 
 You can check a camper in and out more than once on the same day. After a **Check Out**, **Check In** is available again so a camper who left can return. The row can show every check-in and check-out time for that day. If the camper is marked **Absent**, **Check Out** is not available until Absent is cleared. A successful **Check In** clears Absent. The website Attendance roster follows the same rules.
 
-When checking a child out, the staff member selects the authorized pickup person from a pop-up list. Group details also show the names of staff assigned to that group.
+When checking a child out, the staff member selects the authorized pickup person from a pop-up list. When **Pickup Signature** is not **Off** under **Admin → Site Settings → Modules**, and the installed app build shows a signature pad, the pickup person can sign on screen before check-out finishes. Required modes refuse check-out until someone signs: *Have the person picking up sign before you check out.* Older app builds that do not send a signature are not asked to sign. Group details also show the names of staff assigned to that group.
 
 ## Camper profiles
 
@@ -318,7 +318,7 @@ When adding or editing a pickup person, families can enter the person’s name, 
 
 Attendance gives staff a dedicated way to update camper status outside of the **My Groups** screen. Staff use dropdowns to choose the camp or season and the date, then work through the roster.
 
-The attendance controls match the group-detail workflow. Staff can mark each camper as **Check In**, **Check Out**, or **Absent** and review a summary card showing the checked-in count with a progress bar. Multiple check-ins and check-outs on the same day work the same way as in **My Groups**, including the rule that **Check Out** stays unavailable while a day is marked **Absent**.
+The attendance controls match the group-detail workflow. Staff can mark each camper as **Check In**, **Check Out**, or **Absent** and review a summary card showing the checked-in count with a progress bar. Multiple check-ins and check-outs on the same day work the same way as in **My Groups**, including the rule that **Check Out** stays unavailable while a day is marked **Absent**. Pickup selection and **Pickup Signature** at check-out follow the same rules as **My Groups**.
 
 The **Attendance** menu item appears only when both of these are true:
 
@@ -355,11 +355,11 @@ The bus detail screen includes a live map with the current bus location and rout
 
 - Estimated arrival time
 
-- Status tags such as present, absent, arrived, or not arrived
+- Status tags for boarded, absent, arrived, or not arrived. Riders start not boarded until staff mark them on the bus for that day (the same mark as **On Bus** on the web Riders page). Unmarked riders are still expected at their stop for routing and ETA.
 
 ### Staff controls
 
-Staff can use **Start Tracking** and **Stop Tracking** while a route is active. They can also use a per-camper menu to toggle present or absent and arrived status.
+Staff can use **Start Tracking** and **Stop Tracking** while a route is active. They can also use a per-camper menu to mark a rider boarded or absent and update arrived status.
 
 Staff can log bus notes from Bus Tracking (types such as **Rider behavior**, **Driver issue**, **Other**, and **For Parents**). Review those notes in admin under **Transportation → Bus Notes**. Set **Email for bus note alerts** under **Admin → Site Settings → Mobile App** when staff bus tracking is on (comma-separated addresses; leave blank to turn alert emails off). **For Parents** notes can notify guardians in the app. See [Transportation: Bus Notes](/transportation#bus-notes).
 
