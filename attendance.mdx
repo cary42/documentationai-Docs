@@ -40,7 +40,7 @@ Optional settings in **Admin → Site Settings → Modules** affect which attend
 |---|---|
 | **Pickup Module** | Lets families add authorized pickup people on the parent portal. Required for pickup lists and the Pickup Report. |
 | **Pickup Popup** | Prompts staff to choose who is picking up a camper during check-out. |
-| **Pickup Signature** | With **Pickup Popup** on, the person picking up can sign on screen at check-out. Options: **Off**, **Optional**, **Required when not a guardian**, **Required for everyone**. Helper text: signatures show on the attendance row, the camper's Attendance tab, and the **Pickup log** PDF. Check-outs from the mobile app are never asked to sign. |
+| **Pickup Signature** | With **Pickup Popup** on, the person picking up can sign on screen at check-out. Options: **Off**, **Optional**, **Required when not a guardian**, **Required for everyone**. Helper text: signatures show on the attendance row, the camper's Attendance tab, and the **Pickup log** PDF. The Attendance page, **My Groups**, the Attendance Kiosk, and the mobile app (when the app build shows a signature pad) all follow this setting. |
 | **Enable Kiosk Mode** | Adds the Attendance Kiosk report and shows camper PIN or QR details on the parent portal. |
 | **Multiple Check-Ins Per Day** | On unless you turn it off. Lets staff check a camper back in after a check-out on the same day. Turn it off to allow one check-in and one check-out per camper a day on the Attendance page, **My Groups**, the kiosk, and the mobile app. A second check-in then shows *Already checked in today. Your camp allows one check-in a day.* Undoing the check-in gives it back. Staff clock-ins are never limited. |
 | **Staff Time Tracking On CampiumDB** | Adds a **Staff** tab on attendance and reporting screens so you can clock staff in and out from admin. |
@@ -299,11 +299,12 @@ When **Pickup Popup** is enabled, staff choose the pickup person during check-ou
 
 ### Pickup signature at check-out
 
-When **Pickup Signature** is not **Off**, check-out on the Attendance page, **My Groups**, and the Attendance Kiosk can ask the pickup person to sign on screen after you choose who is picking up. Set the mode under **Admin → Site Settings → Modules** (under **Pickup Popup**).
+When **Pickup Signature** is not **Off**, check-out on the Attendance page, **My Groups**, the Attendance Kiosk, and the mobile app can ask the pickup person to sign on screen after you choose who is picking up. Set the mode under **Admin → Site Settings → Modules** (under **Pickup Popup**).
 
-- Signed rows show **View signature** under the pickup name.
-- On the Attendance page, use **Pickup log** to download a day or week PDF titled **Pickup Log**. Unsigned lines can show *Not signed*.
-- Mobile app check-outs never collect a signature.
+- Signed rows show **View signature** under the pickup name (the latest check-out for that camper on the roster).
+- Required modes refuse check-out until someone signs: *Have the person picking up sign before you check out.*
+- On the Attendance page, use **Pickup log** (**This day** / **This week**) to download a PDF titled **Pickup Log**. Unsigned lines can show *Not signed*. When a camper is checked out more than once in the range, the log keeps a pickup person and signature for each check-out.
+- On the mobile app, the signature pad appears when **Pickup Signature** is not **Off** and the installed app build supports it. Older app builds that do not send a signature are not asked to sign.
 
 ## Attendance Sheets (PDF)
 

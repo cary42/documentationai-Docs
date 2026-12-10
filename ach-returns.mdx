@@ -94,11 +94,11 @@ Each column in the ACH Returns and Rejects table provides specific information t
   The date the return was recorded. The report uses this column for its default sorting (newest returns first).
 - **Payment since?**\
   Shows whether a later successful payment covers this return:
-  - **Covered by $X on** a date (green) with **Dismiss** when later payments fully cover it. Tooltip: **Payments since this return cover it.**
+  - **Covered by $X on** a date (green) with **Dismiss** when later payments fully cover it. Tooltip: **Payments since this return cover it.** If a covering bank payment has not settled yet, the line ends with **(pending)** and the tip reads **Payments since this return cover it, but a bank payment among them has not settled yet.**
   - **Partial: $X of $Y** (amber) with **Email parent**. Tooltip explains that money came in since the return, but not enough.
   - No later payment: a red mark / **No successful payment since**.
 
-  **Dismiss** appears only when the return is fully covered.
+  **Dismiss** appears only when the return is fully covered (including when the cover is still **(pending)**). Confirm: **Dismiss this returned ACH charge?** / **It comes off this list and the ACH Returns list.**
 
 The table is configured for a large page size and can display up to roughly 1000 rows at once, so you can work through a backlog of returns without constantly paging through results.
 

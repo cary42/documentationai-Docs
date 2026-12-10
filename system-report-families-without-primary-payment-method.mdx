@@ -28,11 +28,11 @@ Use this workflow whenever you want a current list of families missing a payment
 - Stay on the **No payment method** tab (or click it if you landed on another tab).
 - Confirm the page title shows **Payment Follow-up for** the selected season.
 
-When the page loads successfully, you see a season picker under the page title and a results table with columns for **Primary Contact**, **Email**, **Campers**, **Payment Plan**, **Active Registrations**, **Balance**, and **Note**.
+When the page loads successfully, you see a season picker under the page title and a results table with columns for **Primary Contact**, **Email**, **Campers**, **Payment Plan**, **Next charge**, **Last contact**, **Balance**, and **Note**.
 
 Use **Columns** to add profile fields. Search with **Find a column...**, check the fields you want under **Profile fields**, then click **Update table**. Helper text: **Only you see these choices.** Your choices are remembered for your login.
 
-<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/system-report-families-without-primary-payment-method-list.png" width="2080" height="2198" alt="No payment method tab of Payment Follow-up: tabs with counts, the balance toggle, Excluded plans, and a table of families with Primary Contact, Email, Campers, Payment Plan, Active Registrations, Balance and Note columns, with a 47 families total" />
+<Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/system-report-families-without-primary-payment-method-list.png" width="2080" height="2198" alt="No payment method tab of Payment Follow-up: tabs with counts, the balance toggle, Excluded plans, and a table of families with Primary Contact, Email, Campers, Payment Plan, Next charge, Last contact, Balance and Note columns" />
 
 The **Export** menu includes **Mailing labels** for the families showing (filters applied). Labels head each address with **The Zislin Family** (using that family's last name), print the apartment or unit line when one is on file, and start on the sheet's top row.
 
@@ -43,7 +43,7 @@ The **Export** menu includes **Mailing labels** for the families showing (filter
 - Under the page title, open the season picker.
 - Choose the season you want to review (for example, the current camp season), or **All seasons**.
 - Use **Accounts with a balance** (default) or **Accounts with a $0 or less balance** to narrow the list. **Send Email** and **Send Text** only reach families on the balance view.
-- Use **Excluded plans** to leave families on certain payment plans off every Payment Follow-up tab, its dashboard counts, and its emails. A summary can show **Leaving out N families on:** (or **Leaving out 1 family on:**) followed by the plan names. **Custom** is left out by default. In the **Excluded plans** dialog, check the plans to exclude, then **Save** (or **Cancel**). Helper text: **Families on a checked plan are left off every Payment Follow-up tab, its dashboard count and its emails.**
+- Use **Excluded plans** to leave families on certain payment plans off every Payment Follow-up tab, its dashboard counts, and its emails. A summary can show **Leaving out N families on:** (or **Leaving out 1 family on:**) followed by the plan names. Click those plan names to open **Families left out** and see who the setting removes from this tab. **Custom** is left out by default. In the **Excluded plans** dialog, check the plans to exclude, then **Save** (or **Cancel**). Helper text: **Families on a checked plan are left off every Payment Follow-up tab, its dashboard count and its emails.**
 
 <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/system-report-families-without-primary-payment-method-excluded-plans.png" width="1024" height="616" alt="Excluded plans dialog with Custom checked and Deposit + Balance, Even Split-1st and 15th, and Even Split-Monthly unchecked, with Cancel and Save buttons" />
 
@@ -54,9 +54,10 @@ After applying the filter, the results table updates and the page title includes
 <Step title="Review results and plan follow-up" icon="bar-chart">
 
 - Scan the **Balance** column to spot higher dollar amounts.
-- Check **Active Registrations** to see how many current registrations each family has.
+- Check **Next charge** for the next scheduled date and amount (**None** when empty) and **Last contact** for the latest payment email or text (**None yet** when empty).
+- Tick rows when you want **Send Message** to read **Message selected (N)** for only those families.
 - Click a **Primary Contact** name to open the profile and review full account details.
-- Decide which families to contact first based on their combination of registrations and outstanding balance.
+- Decide which families to contact first based on balance, next charge, and last contact.
 
 At the bottom of the page, use the footer totals to understand your overall exposure for this season.
 
@@ -146,9 +147,13 @@ With one season selected and **Sales** tab access:
 3. In **Assign payment plan to N family** / **families**, pick the plan and click **Assign plan**.
 4. Success shows **Payment plan assigned**, with a note that **Charges are scheduled once a family has a primary payment method.** Families still without a saved card or bank account are listed there.
 
-### Active Registrations
+### Next charge
 
-Number of current, active registrations for this family in the selected season. Higher numbers indicate families whose participation depends more heavily on successful billing.
+The next scheduled charge date with the amount under it. Empty cells show **None**.
+
+### Last contact
+
+The last payment email or text sent to the family. Empty cells show **None yet**. See [Payment Issues](/payment-issues#next-charge-and-last-contact).
 
 ### Balance
 
@@ -160,7 +165,7 @@ The family's Accounts Receivable note. Click **Add note** or the existing text t
 
 <Callout kind="alert">
 
-Families with **Active Registrations** greater than zero and a high **Balance** but no primary payment method are at higher risk for missed payments. Prioritize these accounts for outreach.
+Families with a high **Balance** and no primary payment method are at higher risk for missed payments. Prioritize these accounts for outreach.
 
 </Callout>
 
@@ -184,7 +189,7 @@ This is a common workflow admins use after running the report.
 
 <Step title="Prioritize families" icon="bar-chart">
 
-- Sort by **Balance** (descending) and then by **Active Registrations**.
+- Sort by **Balance** (descending) and then by **Next charge**.
 - Flag or note the top tier of families with both high balances and multiple registrations.
 - Decide on a threshold (for example, balance above a certain amount) for proactive outreach.
 
