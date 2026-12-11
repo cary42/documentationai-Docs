@@ -743,6 +743,11 @@
                 "icon": "bolt"
               },
               {
+                "title": "Connect Claude",
+                "path": "claude-connector",
+                "icon": "link"
+              },
+              {
                 "title": "Contracts",
                 "path": "contracts",
                 "icon": "file-text"

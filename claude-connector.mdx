@@ -1,0 +1,48 @@
+---
+title: Connect Claude to Campium
+description: Add the free Campium connector to Claude so it can answer questions from your camp's data, as you, with your permissions.
+---
+
+The Campium connector lets Claude read your camp's data and answer questions such as "how full is each session this summer?" or "which families owe money and have nothing scheduled?". It is free for every camp.
+
+Claude acts as you. It sees only what your role lets you see in Campium, in the camp you are signed in to. It can't change anything, and it can't see health records.
+
+## Connector URL
+
+```
+https://campiumdb.com/mcp
+```
+
+## Add the connector
+
+1. In Claude, open **Settings → Connectors** and click **Add custom connector**.
+2. Name it **Campium** and paste the connector URL above.
+3. Click **Add**, then **Connect**.
+4. Sign in to Campium if asked. If you work at more than one camp, sign in to the camp you want Claude to read.
+5. Check the page that opens, then click **Allow**.
+
+Claude is now connected. To use it in a chat, turn on **Campium** in the chat's tools menu.
+
+<Callout kind="info">
+On a Team or Enterprise plan, an owner may need to add the connector for your organization first. Each person still connects their own Campium account.
+</Callout>
+
+## What Claude can read
+
+- Seasons and their ids
+- People: search by name, email, phone or account number
+- One person's sessions, and their family's payments, refunds and scheduled payments
+- Session enrollment against capacity, the wait list and pending registrations
+- Family balances, payment plans, and families who owe money with nothing scheduled
+- Form completion for each form
+- Attendance by session: unique check-ins and absences
+
+Reports cover one season. When you don't name a season, Claude uses your current season.
+
+## See or disconnect connected apps
+
+Open your name at the top right, then **Connected apps**. Each connection shows when it was connected and last used. Click **Disconnect** to stop it right away.
+
+Administrators see every connection in your camp and can disconnect any of them.
+
+A connection also stops working when your account is suspended, loses its staff role in the camp, or must set up two-step sign-in first. A connection that is not used for 30 days must be connected again.
