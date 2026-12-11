@@ -41,6 +41,17 @@ Donations on Finix still debit at once (they have no void path). Campium can tur
 
 If the bank declines the debit at that evening send, no money moves. Families can get the **ACH payment declined** automated email (or **PAD payment declined** in Canada), and staff get an **ACH declined** alert. That is different from a settled ACH return. See [Automated Emails](/automated-emails#payments) and [What is an ACH return?](/what-is-an-ach-return).
 
+### Payabli refunds queued for evening send
+
+When your camp uses **Payabli**, refunds (card and bank) do not go to Payabli at the moment you click **Refund**. Campium holds them and sends them around **4:30 PM Eastern** (before Payabli's evening cutoff). Until then:
+
+- The **Sales** tab can show a **Queued** badge on the refund (including when the refund is folded under its original charge). Hover: **This refund goes to Payabli today at 4:30 PM Eastern. Until then, Void cancels it and no money moves.** After the send window starts, the tip can say **within a few minutes**, or **tomorrow at 4:30 PM Eastern** if it missed today's pass.
+- Status can read **Approved - refund queued, sends at 4:30 PM Eastern**.
+- Use **void** on that refund while it is still queued. Confirm cancels it with **Voided before it was sent. No money moved.** The family's balance returns as if the refund never happened.
+- If you try to void while Campium is mid-send, you can see: **This refund is being sent to Payabli right now. Try again in a few minutes.**
+
+The queued refund counts against the family's balance right away (the original charge shows as refunded). After the evening send, the row behaves like a normal Payabli refund. Campium can turn this queue off for a camp; when it is off, Payabli refunds go out at once again.
+
 Before settlement, the payment is pending. On card payments, and on ACH while **void** is still offered, the row shows **void**. Voiding cancels the payment before it completes. A card payment can show **void** and **refund** side by side while it is still voidable. A full refund of a still-voidable card is submitted as a void.
 
 On an ACH payment that has not settled, the **Sales** tab also shows a **Pending** badge. Hover it for: **This bank (ACH) debit has not settled yet. Void it to cancel the charge; Refund becomes available once it settles.** When void is not offered: **This bank (ACH) debit has not settled yet. Refund becomes available once it settles.** On Finix, the tip can also include **Estimated deposit:** and the weekday date Campium expects the funds (same estimate as **Est. deposit** on Payments).
