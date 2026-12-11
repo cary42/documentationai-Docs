@@ -130,6 +130,10 @@
                     "path": "deposit-summary"
                   },
                   {
+                    "title": "Bank Reconciliation",
+                    "path": "bank-reconciliation"
+                  },
+                  {
                     "title": "Revenue Summary",
                     "path": "revenue-summary"
                   },

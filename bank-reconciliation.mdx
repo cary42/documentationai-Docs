@@ -1,0 +1,156 @@
+---
+title: Bank Reconciliation
+description: >-
+  Match the deposits on your bank statement to the deposits Campium expects from
+  your payment processor, by uploading a statement or connecting your bank.
+---
+## Overview
+
+Bank Reconciliation checks that every deposit your payment processor sent actually reached your bank. You give Campium your bank activity, either by uploading a statement or by connecting your bank, and Campium matches each processor line to the deposit it expected. What is left over is what needs your attention: money at your bank that Campium cannot explain, and deposits that never arrived.
+
+Open it from **Financials → Bank Reconciliation**.
+
+<Callout kind="info" collapsed="false">
+  Bank Reconciliation is available when your camp takes payments through Finix, Payabli or USIO, and it is included at no extra cost. On other processors the menu item does not appear; use [Deposit Summary](/deposit-summary) to check your deposits.
+</Callout>
+
+## Get your bank activity in
+
+You can do either or both. Lines from a statement and from a connected bank go through the same matching.
+
+### Upload a statement
+
+<Steps>
+  <Step title="Download a statement from your bank" icon="download" title-type="p">
+    In your online banking, export the account your processor deposits into as **CSV** or **OFX/QFX** (QuickBooks **QBO** files work too).
+  </Step>
+
+  <Step title="Upload it" icon="upload" title-type="p">
+    On Bank Reconciliation, click **Upload statement** and pick the file.
+  </Step>
+
+  <Step title="Review the matches" icon="check-circle" title-type="p">
+    Campium reads the file and matches the lines right away.
+  </Step>
+</Steps>
+
+Uploading a statement that covers days you already uploaded adds nothing new, so you never get duplicate lines. Under **Your bank statement**, the page shows the last day your statements cover so far.
+
+A CSV needs a header row with a date column and either an **Amount** column or separate **Debit** and **Credit** columns. Most bank exports already look like this.
+
+### Connect your bank
+
+<Steps>
+  <Step title="Click Connect your bank" icon="link" title-type="p">
+    In the **Your bank connection** card, click **Connect your bank**.
+  </Step>
+
+  <Step title="Sign in through Plaid" icon="lock" title-type="p">
+    Pick your bank, sign in, and choose the account your processor deposits into.
+  </Step>
+
+  <Step title="Let it run" icon="refresh-cw" title-type="p">
+    Campium reads new bank activity every hour and matches it for you. Click **Check now** to read it right away.
+  </Step>
+</Steps>
+
+What Campium keeps from a connected bank:
+
+- Only your processor deposits and fee pulls. Payroll, bills and other lines are never saved.
+- Pending transactions are skipped until they post.
+- Your bank login stays with Plaid. Campium never sees your bank username or password.
+
+If your bank asks you to sign in again, the card shows **Reconnect needed**. Click **Reconnect** to fix it. **Disconnect** stops reading your bank; the lines already brought in stay on the page.
+
+## Pick the dates
+
+Use the date range at the top of the page to choose the period you are reconciling.
+
+## Summary tiles
+
+The tiles above the table total the lines in your date range. Click a tile to filter the table to those lines.
+
+- **Processor lines at your bank** - Every processor deposit and fee pull on your statement.
+- **Matched** - Lines paired with a deposit Campium expected.
+- **Unexplained at your bank** - Processor lines Campium could not pair with any deposit.
+- **Missing at your bank** - Deposits Campium expected that are not on your statement. Clicking it scrolls to **Deposits not at your bank yet**.
+- **To confirm** - Lines with a likely match that need your OK. This tile only shows when there are some.
+
+## How matching works
+
+Campium compares each processor line on your statement to the deposits it expects from your processor, the same deposits you see on [Deposit Summary](/deposit-summary). A deposit can land a few days after the batch closes, so Campium looks at a window around each expected deposit day.
+
+- **One amount, one deposit** - A line and a deposit with the same amount to the cent are matched.
+- **Repeating amounts** - When the same amount comes in several times, such as weekly tuition, lines and deposits are paired oldest first.
+- **Combined deposits** - When your processor sends two or three batches as one bank deposit, or nets a return out of a deposit, Campium finds the deposits that add up to the line. If only one set adds up, it is matched. If more than one could, the line goes to **To confirm**.
+
+Finix fee withdrawals are matched too, so a fee pull is not left unexplained.
+
+When a line is matched, the deposit is also marked **Reconciled** on [Deposit Summary](/deposit-summary#deposit-summary-reconciliation). Unmatching the line clears it there.
+
+## The Bank lines table
+
+Use **Open**, **Matched** and **All** above the table to choose which lines you see. **Open** is the default.
+
+Each line shows its date, the description from your bank, the amount, a status, and the deposit it was matched to. Click a deposit to open its detail.
+
+### Statuses
+
+- **Matched** - Campium paired the line with a deposit.
+- **Matched by you** - You paired the line yourself.
+- **To confirm** - Campium found a likely match and wants your OK.
+- **Unexplained** - A processor line with no deposit to pair it with.
+- **Not a deposit** - A line that does not come from your processor, such as payroll on an uploaded statement. Campium leaves these alone.
+- **Ignored** - A line you set aside, with the reason you gave.
+
+### Actions
+
+- **Confirm** - Accept a suggested match.
+- **Not a match** - Reject a suggested match. The line goes back to open.
+- **Match** - Pick the deposits a line covers yourself. The pop-up lists deposits within 10 days of the line and shows the line amount next to the total you have picked.
+- **Ignore** - Set a line aside. You must say why, for example "payment taken outside Campium".
+- **Unmatch** - Undo a match.
+- **Undo** - Bring an ignored line back.
+
+**Re-run matching** matches everything again, for example after new deposits show up from your processor.
+
+## Deposits not at your bank yet
+
+This table lists deposits Campium expects in your date range that have no bank line.
+
+- **Not posted yet** - The deposit is not due yet, or your statement does not reach the day it was due.
+- **Missing at your bank** - Your statement covers the day the deposit was due, and it is not there. Check with your processor.
+
+## Recommended workflow
+
+<Steps>
+  <Step title="Bring in your bank activity" icon="upload" title-type="p">
+    Upload last month's statement, or connect your bank once.
+  </Step>
+
+  <Step title="Confirm the suggestions" icon="check-circle" title-type="p">
+    Click **To confirm** and **Confirm** or **Not a match** each line.
+  </Step>
+
+  <Step title="Explain what is left" icon="search" title-type="p">
+    Click **Unexplained at your bank**. **Match** each line to its deposits, or **Ignore** it with a reason.
+  </Step>
+
+  <Step title="Chase missing deposits" icon="alert-triangle" title-type="p">
+    Review **Missing at your bank** and contact your processor about any deposit that never arrived.
+  </Step>
+</Steps>
+
+## Common questions
+
+### Why is a deposit I can see at my bank still unexplained?
+
+The most common reasons are a payment taken outside Campium on the same processor account, or a deposit that combines more batches than Campium tries together. Use **Match** to pick the deposits yourself, or **Ignore** it with a note.
+
+### Does uploading the same statement twice double count?
+
+No. Lines Campium already has are skipped.
+
+### Do I need to mark deposits on Deposit Summary too?
+
+No. Matching a line here marks the deposit **Reconciled** on Deposit Summary for you.
