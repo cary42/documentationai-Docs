@@ -9,7 +9,7 @@ Open **Financials** in the left menu to find these three reports. They appear on
 
 ## What these reports are for
 
-These reports list discounts **one row per discount applied**, with the person, their primary contact, the season, and the amount, so you can hand your accounting office a line-by-line record. They differ from the standard [Discount reports](/discount-reports), which roll usage up to one row per discount with a quantity and total.
+These reports list discounts **one row per discount applied**, with the person, their Guardian 1, the season, and the amount, so you can hand your accounting office a line-by-line record. They differ from the standard [Discount reports](/discount-reports), which roll usage up to one row per discount with a quantity and total.
 
 <Callout kind="info" collapsed="false">
   You need the **Access To financial reports and financials in profiles** permission (in the **Financial** group on **Admin → Roles & Permissions**). The **Financials** menu is hidden on the free plan.
@@ -21,7 +21,7 @@ All three reports share the same season filter:
   Opening a report from the menu starts with your default season. Use the season picker at the top of the page to choose another season, or pick **All Seasons** to include every season.
 </ParamField>
 
-In every report, the **Name** and **Primary Contact** columns link to that person's profile, the footer totals the **Amount** column, and you can use the table export buttons to copy or download the rows.
+In every report, the **Name** and **Guardian 1** columns link to that person's profile, the footer totals the **Amount** column, and you can use the table export buttons to copy or download the rows.
 
 ## Discount Summary - For your accounting office
 
@@ -35,8 +35,8 @@ This report, titled **Discount Summary For Accounting** on screen, lists every d
   The person the discount was applied to, shown last name first.
 </ParamField>
 
-<ParamField body="Primary Contact" param-type="text" required="true" deprecated="false">
-  The primary contact on that person's family account.
+<ParamField body="Guardian 1" param-type="text" required="true" deprecated="false">
+  Guardian 1 on that person's family account.
 </ParamField>
 
 <ParamField body="Season" param-type="text" required="true" deprecated="false">
@@ -59,7 +59,7 @@ This report, titled **Discount Summary For Accounting** on screen, lists every d
 
 Open **Financials → Financial Aid Report - For your accounting office** in the left menu.
 
-This report, titled **Financial Aid Breakdown for** followed by the season name, lists only financial aid discounts. It has the same columns as the accounting discount summary: **Name**, **Primary Contact**, **Season**, **School**, **Code**, and **Amount**.
+This report, titled **Financial Aid Breakdown for** followed by the season name, lists only financial aid discounts. It has the same columns as the accounting discount summary: **Name**, **Guardian 1**, **Season**, **School**, **Code**, and **Amount**.
 
 A discount counts as financial aid when its **Code** on **Admin → Discounts** contains **FA** as its own word, with a space on each side (for example, `SUMMER FA 500`). Upper or lower case does not matter.
 
@@ -81,8 +81,8 @@ A discount is included when its **Description** on **Admin → Discounts** does 
   The person the discount was applied to, shown last name first.
 </ParamField>
 
-<ParamField body="Primary Contact" param-type="text" required="true" deprecated="false">
-  The primary contact on that person's family account.
+<ParamField body="Guardian 1" param-type="text" required="true" deprecated="false">
+  Guardian 1 on that person's family account.
 </ParamField>
 
 <ParamField body="Season" param-type="text" required="true" deprecated="false">
