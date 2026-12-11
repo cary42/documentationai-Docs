@@ -273,6 +273,8 @@ When it is off, the Integrations page shows a **Campium API** card with **Add fo
 
 Without the add-on, **New API Key** is hidden. Staff who open the keys area can see: **API keys are part of Campium API. An admin can add it on the Integrations page.**
 
+While Campium API is off, if a key was still used in the last 24 hours, Integrations can warn: **Your API key** "Label" **was used in the last 24 hours. Campium API is off, so those calls are being refused. Add Campium API to turn them back on.** (or the same wording for more than one key).
+
 ## API keys
 
 When Campium API is on, the keys table on **Admin → Integrations** lists your camp's API keys.
@@ -293,7 +295,11 @@ Each row includes menu actions to edit or delete the key. Delete is hidden if th
 
 ## API usage
 
-When you have at least one API key, an **API usage** card on Integrations shows call counts for **Today**, **Last 7 days**, and **Last 30 days**, plus **Last call:** and **Most called (last 30 days)** with **Calls**. Footer: **Calls made with your API keys, all keys together. Updated hourly.**
+When you have at least one API key, an **API usage** card on Integrations shows call counts for **Today**, **Last 7 days**, and **Last 30 days**, plus **Last call:** (or **None in the last 30 days**).
+
+When calls can be tied to a key, a table breaks usage down by **Key** with **Today**, **7 days**, **30 days**, and **Last call**. Older calls from before keys were recorded show as **Key not recorded (calls before Dec 10, 2026)**. Deleted keys can show as **Deleted key**.
+
+**Most called (last 30 days)** still lists endpoints with **Calls**. Footer: **Calls made with your API keys. Updated hourly.**
 
 ## Troubleshooting
 

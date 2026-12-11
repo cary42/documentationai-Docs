@@ -313,6 +313,8 @@ For **Upload a File** forms, Campium hides the **Questions** tab, because famili
 
 On the parent portal, file uploads show helper text **JPG, PNG, or PDF · up to 16 MB**. Files larger than 16 MB are rejected with an error that names the size limit. After a successful upload, the row status badge changes to **Received** without a page reload.
 
+Once staff approve a form by hand, parents cannot remove that form's uploaded files (file questions and **Upload a File** forms). The trash control is hidden, and the server refuses with **Your camp already approved this file, so it can no longer be removed. Contact your camp to change it.** Forms whose completed status is itself **Approved** (auto-approve on upload) stay removable. If a parent removes the last file from an auto-approved upload form, the form moves back to **In Progress** and Campium leaves a profile note that they removed the last file.
+
 Profile photo questions on the parent portal show **JPG, PNG, or GIF. Maximum size is 15 MB.** Oversized photos are rejected with a message such as **This photo is X MB. The maximum size is 15 MB. Please choose a smaller photo.** Large JPEGs are compressed before that size check. iPhone HEIC photos are converted to JPEG on upload; if conversion fails, families see **We could not read this iPhone photo (HEIC). Please save it as a JPG and try again. On iPhone, you can go to Settings > Camera > Formats and choose Most Compatible.**
 
 On the crop step, helper text reads **Click the image to choose the center of the crop square. If it is sideways, press Rotate.** Use **Rotate** to turn the photo before you save.
@@ -423,6 +425,8 @@ The copy keeps minimum deposit settings, who the form is for (user types), and r
 **Copy Season** uses the same copy path for every form in the season. See [Seasons & Sessions](/seasons-and-sessions#copy-an-existing-season).
 
 ## Print form responses
+
+Camper form response PDFs label guardians as **Guardian 1** and **Guardian 2**. Staff form PDFs keep **Primary Contact** and **Secondary Contact**.
 
 Use the **Print** controls on the **Responses** tab (or the print icon on a profile / Staff Hub completed form) to generate a PDF of filled answers. Choose **Layout** and optional **Hide** options before you confirm:
 

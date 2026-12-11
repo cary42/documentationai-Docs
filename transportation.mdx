@@ -49,6 +49,19 @@ You use buses to:
 - Order riders in the sequence they will be picked up or dropped off.
 - Track the bus live on a map when tracking is on.
 
+Buses, riders, and bus attendance stay available with Transportation. Live bus location in the Campium app (**Bus tracking**) is a paid add-on. See [Bus tracking add-on](#bus-tracking-add-on).
+
+### Bus tracking add-on
+
+Live GPS for bus staff and parents in the Campium app is the **Bus tracking** paid add-on on **Admin → Site Settings → Modules**.
+
+- The card describes live bus location: bus staff share where the bus is, and parents see it on a map with an arrival time.
+- Default price is **$400 a year** (your price may differ). Camps that already had bus tracking on when the add-on launched stay covered (grandfathered) without a new charge for that term.
+- Use **Turn on** to buy it, **Go to Billing** when an unpaid fee is waiting, **Open Buses** while it is on, and **Turn off** to stop sharing and showing bus locations (your buses, riders, and bus attendance stay as they are).
+- Buying it turns on **Bus Tracking for Staff** and **Bus Tracking for Parents**. Without the add-on (or a Campium comp), the app does not offer bus tracking.
+
+See [Site Settings](/settings#tabs-and-settings-reference) and [Billing](/billing).
+
 ### The Bus list page
 
 The **Buses** tab on the **Bus Information** page summarizes each bus. Its columns are:
@@ -59,6 +72,7 @@ The **Buses** tab on the **Bus Information** page summarizes each bus. Its colum
 - **# Riders**
 - **Arrival Time** (optional)
 - **Default Destination** (optional)
+- **Runs**: **Morning and afternoon** (or **One run**). Administrators can tick **Morning and afternoon** so that vehicle keeps morning and afternoon marks apart (before and after noon in your camp's time). An afternoon boarding mark does not replace the morning mark, and undo only affects the run you are on. Marking **Absent** ahead of time still covers the whole day.
 
 Use the Bus list to confirm buses exist, review rider counts, and open a bus's Riders page or the **Map** tab.
 
@@ -89,8 +103,8 @@ Open it from **Transportation** in the left menu, then click a bus name.
 On the Riders page, staff can:
 
 - Review the rider list for that bus.
-- Mark riders **On Bus** as they board (column tip: **Mark a rider on the bus. The bus app sees the same mark.**). Marking someone **On Bus** also clears an absent mark set in the app. **On Bus** is available for every rider on the bus, not only when the attendance-date filter is on. In **Bus Tracking** on the mobile app, riders also start not boarded until staff mark them, matching this **On Bus** mark.
-- Mark a rider **Absent** ahead of time from the row menu (**Mark Absent**). The modal uses **From** and **Through** (helper: **Leave Through empty for one day. A range skips Saturdays and Sundays. The bus app shows the rider as absent on these days, and the route skips the stop.**). Campium refuses a range whose first day is already past, and it writes every day in the range or none. **Upcoming absences** lists future marks with **Remove**. Success can read **Marked absent** or **Marked absent for N days**. Use **undo** next to **Absent** to clear a same-day mark.
+- Mark riders **On Bus** as they board (column tip: **Mark a rider on the bus. The bus app sees the same mark.**). Marking someone **On Bus** also clears an absent mark set in the app. **On Bus** is available for every rider on the bus, not only when the attendance-date filter is on. In **Bus Tracking** on the mobile app, riders also start not boarded until staff mark them, matching this **On Bus** mark. Staff can tap again to undo boarding, or choose **Absent** as its own action (not only a toggle).
+- Mark a rider **Absent** ahead of time from the row menu (**Mark Absent**). The modal uses **From** and **Through** (helper: **Leave Through empty for one day. A range skips Saturdays and Sundays. The bus app shows the rider as absent on these days, and the route skips the stop.**). Campium refuses a range whose first day is already past, and it writes every day in the range or none. **Upcoming absences** lists future marks with **Remove**. Success can read **Marked absent** or **Marked absent for N days**. Use **undo** next to **Absent** to clear a same-day mark. Ahead-of-time absences cover the whole day even when the bus uses **Morning and afternoon** runs.
 - See which riders bus staff marked **Passed** in the app, and when (**Marked At**).
 - Reorder riders.
 - Edit stop times and addresses.
