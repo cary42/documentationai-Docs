@@ -94,11 +94,11 @@ Use this first column for row-level actions: the email icon (**Send a payment em
 
 **Payment Since** shows whether a later successful payment covers this missed charge:
 
-- **Covered by $X on** a date (green check) with **Dismiss**. Tooltip: **Payments since this failed cover it.** If a covering bank payment has not settled yet, the line ends with **(pending)** and the tip notes that a bank payment among them has not settled yet.
+- **Covered by $X on** a date (green check) with **Dismiss** once covering payments have settled. Tooltip: **Payments since this failed cover it.** If a covering bank payment has not settled yet, the line ends with **(pending)**, **Dismiss** stays hidden, and the tip reads **Payments since this failed cover it, but a bank payment among them has not settled yet. Dismiss shows once it settles.**
 - **Partial: $X of $Y** (amber) with **Email parent**. Tooltip: paid since the failure, but not enough to cover it.
 - No later payment: red mark / **No successful payment since**.
 
-**Dismiss** appears only when the amount is fully covered. Confirm with **Dismiss this declined charge?** (or the ACH wording when the row is a return).
+**Dismiss** appears only when the amount is fully covered by settled payments. Confirm with **Dismiss this declined charge?** (or the ACH wording when the row is a return).
 
 #### Note
 
