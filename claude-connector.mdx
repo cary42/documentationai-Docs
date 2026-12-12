@@ -23,9 +23,23 @@ https://campiumdb.com/mcp
 
 Claude is now connected. To use it in a chat, turn on **Campium** in the chat's tools menu.
 
+When someone connects, Campium emails them from support@campium.com. Subject: the app name **can now read Campium as you**. The message names the app and host, when it connected, that it can read as them for up to 30 days, and how to disconnect it in **Connected apps**.
+
 <Callout kind="info">
 On a Team or Enterprise plan, an owner may need to add the connector for your organization first. Each person still connects their own Campium account.
 </Callout>
+
+## Who can connect Claude
+
+Administrators choose who may connect on **Admin → Integrations** (needs the Integrations permission). The **Claude** card shows **Who can connect Claude**:
+
+- **Everyone on staff** (default)
+- **Administrators only**
+- **Off**
+
+Helper text explains that Claude reads Campium as each person, only sees what their role allows, and cannot change anything. Choosing **Administrators only** or **Off** disconnects anyone it leaves out. The helper also shows how many connections are live and points to **Connected apps**. Only an Administrator for this camp can change the setting; others see it disabled with **Only Administrators can change this.**
+
+When you narrow the setting, Campium asks **Disconnect anyone this leaves out?** Confirm with **Yes, save**. People shut out see **Your camp turned off Claude.** or **Your camp lets only Administrators connect Claude.** on the Allow page.
 
 ## What Claude can read
 
@@ -41,8 +55,8 @@ Reports cover one season. When you don't name a season, Claude uses your current
 
 ## See or disconnect connected apps
 
-Open your name at the top right, then **Connected apps**. Each connection shows when it was connected and last used. Click **Disconnect** to stop it right away.
+Open your name at the top right, then **Connected apps**. Each connection shows when it was connected and last used, plus a **Recent activity** column with the last 3 tool titles that connection called (or **None yet**). Click **Disconnect** to stop it right away.
 
 Administrators see every connection in your camp and can disconnect any of them.
 
-A connection also stops working when your account is suspended, loses its staff role in the camp, or must set up two-step sign-in first. A connection that is not used for 30 days must be connected again.
+A connection also stops working when your account is suspended, loses its staff role in the camp, must set up two-step sign-in first, or when **Who can connect Claude** on Integrations no longer includes you. A connection that is not used for 30 days must be connected again.

@@ -313,7 +313,7 @@ For **Upload a File** forms, Campium hides the **Questions** tab, because famili
 
 On the parent portal, file uploads show helper text **JPG, PNG, or PDF · up to 16 MB**. Files larger than 16 MB are rejected with an error that names the size limit. After a successful upload, the row status badge changes to **Received** without a page reload.
 
-Once staff approve a form by hand, parents cannot remove that form's uploaded files (file questions and **Upload a File** forms). The trash control is hidden, and the server refuses with **Your camp already approved this file, so it can no longer be removed. Contact your camp to change it.** Forms whose completed status is itself **Approved** (auto-approve on upload) stay removable. If a parent removes the last file from an auto-approved upload form, the form moves back to **In Progress** and Campium leaves a profile note that they removed the last file.
+Once a response is **Approved**, parents cannot remove that form's uploaded files (file questions and **Upload a File** forms), whether staff approved it or it approved on upload. The trash control is hidden, and the server refuses with **Your camp already approved this file, so it can no longer be removed. Contact your camp to change it.** (file questions say **Your camp already approved this form, so this file can no longer be removed. Contact your camp to change it.**).
 
 Profile photo questions on the parent portal show **JPG, PNG, or GIF. Maximum size is 15 MB.** Oversized photos are rejected with a message such as **This photo is X MB. The maximum size is 15 MB. Please choose a smaller photo.** Large JPEGs are compressed before that size check. iPhone HEIC photos are converted to JPEG on upload; if conversion fails, families see **We could not read this iPhone photo (HEIC). Please save it as a JPG and try again. On iPhone, you can go to Settings > Camera > Formats and choose Most Compatible.**
 
@@ -371,8 +371,8 @@ On the responses table:
 - **Approve** (and **Bulk Approve**) opens **Approve this form?** with **Set their account status to**: **Active** (default), **Pending**, **Inactive**, or **Leave as is**. Confirm with **Yes, approve**.
 - **Reject** opens a prompt that names the person and form (for example **Reject Emma Smith's Summer 2027 Registration?**), or **Reject this form?** when names are unavailable. Choose **Set their account status to**: **Archived**, **Active**, **Pending**, **Inactive**, or **Leave as is**. **Archived** is preselected only on a main registration form (a camper registration form, or a staff form marked **Is this your main staff registration form?**). Other forms default to **Leave as is**. When **Archived** or **Inactive** is selected and no one else in the family is **Active** or **Pending**, a note can say the person's guardians will become **Inactive** too. An optional **Reason** field is labeled **Reason (included in the rejection email)** when a rejection email will send, or **Reason (saved to their notes)** otherwise. Confirm with **Yes, reject** or **Cancel**. The same prompt appears from the profile **Forms** tab, Camper Hub, Season Setup Responses, and **Save & Reject**.
 - Open a response to use **Save Only**, **Save & Approve**, **Save & Pending Approval**, or **Save & Reject**. **Save & Reject** matches the profile **Forms** tab: if the person still has removable sessions for that season, confirm with the reject prompt above and **Remove any of their** season sessions (checkboxes for each session). Helper: **Removing all of them also cancels the season's payment plan.** When the family has already paid toward that season, the dialog also shows **This family has paid $X.XX toward** that season, with **Leave it as a credit** or **Open the Sales tab to refund after rejecting**. Confirm with **Yes, reject** or **Cancel**.
-- Use the **View** column (eye icon) to open that person's responses in a new tab. The row menu also includes **View Responses** and **Delete**. Deleting one response asks **Are you sure you want to remove this form?** Confirm with **Yes, remove.** You can restore it from **Recently deleted** for 30 days.
-- Use **Bulk Delete** when rows are selected. Confirm **Delete N responses? You can restore them from Recently deleted for 30 days.** with **Yes, delete.**
+- Use the **View** column (eye icon) to open that person's responses in a new tab. The row menu also includes **View Responses** and **Delete**. Deleting one response asks **Are you sure you want to remove this form?** Confirm with **Yes, remove it**. You can restore it from **Recently deleted** for 30 days.
+- Use **Bulk Delete** when rows are selected. Confirm **Delete N responses? You can restore them from Recently deleted for 30 days.** with **Yes, delete it**.
 - Use the filled primary **Print Responses** dropdown for **Print All**, **Print Approved**, **Print Pending**, or **Print In Progress**. **Bulk Approve** stays beside it. Those dialogs include a **Layout** choice and optional **Hide** checkboxes:
   - **Compact**: *Smaller type and tighter spacing. Keeps answers on fewer pages when possible.*
   - **Expanded**: *Larger type and more spacing. Each answer follows its question on the same line.*
@@ -945,13 +945,21 @@ The **Email settings** box controls which staff get notified and which emails Ca
 
 #### Send Admin Email Notification To
 
-Use **Send Admin Email Notification To** to pick the staff users who get an email when someone submits the form. Helper: **The selected users will receive an email with a summary of responses and a copy of the invoice.** The helper also notes that sending health-related answers this way means you can no longer say you are HIPAA compliant.
+Use **Send Admin Email Notification To** to pick the staff users who get an email when someone submits the form. Helper: **The selected users will receive an email with a summary of responses and a copy of the invoice. Health answers are left out unless you turn on Include Health Answers In Notification Emails below.**
 
 This notification goes to staff, not families.
 
 #### Other Email Addresses
 
 **Other Email Addresses** sits under **Send Admin Email Notification To**. Enter addresses for anyone who should get the same admin notification even when they do not have a Campium login. Separate addresses with commas. Helper: **Anyone else who should get the same email, even if they do not have a login. Separate addresses with commas.**
+
+#### Include Health Answers In Notification Emails
+
+**Include Health Answers In Notification Emails** sits under the addresses above. The switch label is **Include health answers in the email**. Helper: **Off: the email leaves out health answers (they read "Open in Campium to view"). Only applies when this form asks health questions. Upload forms always attach their files.**
+
+"Health answers" means answers to profile fields with **Include on health report** or **Mask on screens**. The response PDF is still attached. New forms start with this off. Turning it on asks **Include health answers in notification emails?** with body text that email is not a secure channel, that health answers will leave Campium and sit in each recipient's inbox, that you are responsible for who receives them, and that Campium records that you turned this on. Confirm with **Yes, include them** or **Cancel** (Cancel leaves it off).
+
+On Campium 5.0 Season Setup, the same switch appears in **Notifications** as **Include health answers in the email**.
 
 #### Also Notify When Additional Sessions Are Added
 

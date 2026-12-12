@@ -111,15 +111,15 @@ Click **Add New Field** to open the **New Profile Field** dialog.
 </ParamField>
 
 <ParamField body="Include on health report" param-type="boolean" required="false" deprecated="false" show-location="false">
-  Adds the field to the health report when selected.
+  Adds the field to the health report when selected. Sharing the field with a role (or turning this on while roles are already picked) asks you to confirm, because those staff will need two-step sign-in.
 </ParamField>
 
 <ParamField body="Mask on screens" param-type="boolean" required="false" deprecated="false" show-location="false">
-  For text fields only, when you edit the field. When on, profiles, Quick View, reports, and exports show only the last 4 characters as `xxxxx1234`. Staff can click the eye (**Show full value** / **Hide full value**) on a profile field to reveal the full answer; exports stay masked. New fields named like SSN or Social Security start with masking on. Helper on the switch: **Show only the last 4 characters (xxxxx1234) on reports and profiles. Click the eye to see the full value.**
+  For text fields only, when you edit the field. When on, profiles, Quick View, reports, and exports show only the last 4 characters as `xxxxx1234`. Staff can click the eye (**Show full value** / **Hide full value**) on a profile field to reveal the full answer; exports stay masked. New fields named like SSN or Social Security start with masking on. Helper on the switch: **Show only the last 4 characters (xxxxx1234) on reports and profiles. Click the eye to see the full value.** Sharing a masked field with a role also asks you to confirm two-step coverage.
 </ParamField>
 
 <ParamField body="Who has access" param-type="string" required="false" deprecated="false" show-location="false">
-  Limits field visibility by role. Roles you leave out cannot see this field. With no role picked, only Administrators can see it.
+  Limits field visibility by role. Roles you leave out cannot see this field. With no role picked, only Administrators can see it. Giving a role access to a health or masked field asks first (see [Control access and visibility](#control-access-and-visibility)).
 </ParamField>
 
 <ParamField body="Description" param-type="string" required="false" deprecated="false" show-location="false">
@@ -300,6 +300,8 @@ Field access is controlled on the field itself. This role-based access is separa
 By default, all CampiumDB users can see all profile field data. Restrict access on sensitive fields when only certain roles should view or work with that information.
 
 Use **Access Rights** on a field (or **Who has access?** when you create or edit the field) to choose which staff roles can see that field's answers. Profile search and autocomplete also respect those grants, so staff only see matching answers for fields their role can access. Changes apply right away.
+
+When a role newly gets access to a field with **Include on health report** or **Mask on screens**, or when you turn either of those on while roles are already picked, Campium asks **Share a health field with these roles?** Body: **Everyone with these roles will be asked to set up two-step sign-in at their next sign-in.** Confirm with **Share it** or **Cancel** (Cancel removes the new role tick or unticks the box). Staff covered only by this rule have until **December 28, 2026** to finish setup. See [Account](/account#who-needs-two-step-sign-in).
 
 On the Profile Fields list, a lock icon appears after the field name when at least one staff role cannot see that field. Hover the lock for a short summary (for example **Only Administrators can see this field.** or **Hidden from Counselor and Unit Head.**). With the **Access Rights** permission, click the lock to open Access Rights. Beside the **Filter** box, chips **All**, **Active**, **Inactive**, and **Limited access** (with counts) let you focus on fields by status or access.
 
