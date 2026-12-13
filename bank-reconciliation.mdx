@@ -34,9 +34,11 @@ You can do either or both. Lines from a statement and from a connected bank go t
   </Step>
 </Steps>
 
-Uploading a statement that covers days you already uploaded adds nothing new, so you never get duplicate lines. Under **Your bank statement**, the page shows the last day your statements cover so far.
+Uploading a statement that covers days you already uploaded, or days your connected bank already read, adds nothing new, so you never get duplicate lines. Under **Your bank statement**, the page shows the last day your statements cover so far.
 
 A CSV needs a header row with a date column and either an **Amount** column or separate **Debit** and **Credit** columns. Most bank exports already look like this.
+
+On Campium 5.0, if Campium cannot find those columns, it opens **Which columns are which?** so you can pick **Date**, **Description**, and **Amount** (or **Debit (money out)** and **Credit (money in)**) from the file's first rows. Click **Upload with these columns**. Campium remembers the pick for that bank's layout and uses it the next time. Classic CampiumDB still needs a recognizable header unless you already saved a layout from Campium 5.0.
 
 ### Connect your bank
 
@@ -46,7 +48,7 @@ A CSV needs a header row with a date column and either an **Amount** column or s
   </Step>
 
   <Step title="Sign in through Plaid" icon="lock" title-type="p">
-    Pick your bank, sign in, and choose the account your processor deposits into.
+    Pick your bank, sign in, and choose the account your processor deposits into. Connecting the same bank account twice is refused, with a message that names the account already on file and tells you to use **Check now** or **Reconnect**.
   </Step>
 
   <Step title="Let it run" icon="refresh-cw" title-type="p">
@@ -59,6 +61,7 @@ What Campium keeps from a connected bank:
 - Only your processor deposits and fee pulls. Payroll, bills and other lines are never saved.
 - Pending transactions are skipped until they post.
 - Your bank login stays with Plaid. Campium never sees your bank username or password.
+- Statement uploads always go to your file account. They never land inside a connected-bank feed.
 
 If your bank asks you to sign in again, the card shows **Reconnect needed**. Click **Reconnect** to fix it. **Disconnect** stops reading your bank; the lines already brought in stay on the page.
 
@@ -96,12 +99,12 @@ Each line shows its date, the description from your bank, the amount, a status, 
 
 ### Statuses
 
-- **Matched** - Campium paired the line with a deposit.
-- **Matched by you** - You paired the line yourself.
+- **Matched** - Campium paired the line with a deposit automatically, or a hand match made before Campium started recording who matched it.
+- **Matched by Ana, Dec 11** - A teammate paired the line by hand (you see **you** instead of a name for your own matches).
 - **To confirm** - Campium found a likely match and wants your OK.
 - **Unexplained** - A processor line with no deposit to pair it with.
 - **Not a deposit** - A line that does not come from your processor, such as payroll on an uploaded statement. Campium leaves these alone.
-- **Ignored** - A line you set aside, with the reason you gave.
+- **Ignored** - A line you set aside, with the reason you gave. Hand ignores also show who ignored them and when (**Ignored by Ana, Dec 11**, or **you** for yourself).
 
 ### Actions
 
@@ -149,7 +152,7 @@ The most common reasons are a payment taken outside Campium on the same processo
 
 ### Does uploading the same statement twice double count?
 
-No. Lines Campium already has are skipped.
+No. Lines Campium already has are skipped, including lines for the same day and amount that your connected bank already brought in.
 
 ### Do I need to mark deposits on Deposit Summary too?
 
