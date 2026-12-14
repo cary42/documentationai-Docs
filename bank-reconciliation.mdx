@@ -34,11 +34,11 @@ You can do either or both. Lines from a statement and from a connected bank go t
   </Step>
 </Steps>
 
-Uploading a statement that covers days you already uploaded, or days your connected bank already read, adds nothing new, so you never get duplicate lines. Under **Your bank statement**, the page shows the last day your statements cover so far.
+Uploading a statement that covers days you already uploaded, or days your connected bank already read, adds nothing new, so you never get duplicate lines. After an upload, Campium can say how many lines were already here from your connected bank (for example **2 lines were already here from your connected bank**, or **1 line was already here from your connected bank**). Under **Your bank statement**, the page shows the last day your statements cover so far.
 
-A CSV needs a header row with a date column and either an **Amount** column or separate **Debit** and **Credit** columns. Most bank exports already look like this.
+A CSV needs a date column and either an **Amount** column or separate **Debit** and **Credit** columns. Most bank exports already look like this.
 
-On Campium 5.0, if Campium cannot find those columns, it opens **Which columns are which?** so you can pick **Date**, **Description**, and **Amount** (or **Debit (money out)** and **Credit (money in)**) from the file's first rows. Click **Upload with these columns**. Campium remembers the pick for that bank's layout and uses it the next time. Classic CampiumDB still needs a recognizable header unless you already saved a layout from Campium 5.0.
+If Campium cannot find those columns, Campium 5.0 opens **Which columns are which?** so you can pick **Date**, **Description**, and **Amount** (or **Debit (money out)** and **Credit (money in)**) from the file's first transaction rows. Click **Upload with these columns**. Campium remembers the pick by the file's layout (column count, each column's kind across those rows, and the header right above them), so headerless exports and files with a dated summary line on top are recognized again next month. On classic CampiumDB, when the columns are not readable, **Pick your columns** offers **Open the new page** to finish the upload on Campium 5.0.
 
 ### Connect your bank
 
@@ -100,11 +100,11 @@ Each line shows its date, the description from your bank, the amount, a status, 
 ### Statuses
 
 - **Matched** - Campium paired the line with a deposit automatically, or a hand match made before Campium started recording who matched it.
-- **Matched by Ana, Dec 11** - A teammate paired the line by hand (you see **you** instead of a name for your own matches).
+- **Matched by Ana, Dec 11** - A teammate paired the line by hand (you see **you** instead of a name for your own matches). The short label uses a first name and the date; hover shows the full name, and the date includes the year when it is not this year.
 - **To confirm** - Campium found a likely match and wants your OK.
 - **Unexplained** - A processor line with no deposit to pair it with.
 - **Not a deposit** - A line that does not come from your processor, such as payroll on an uploaded statement. Campium leaves these alone.
-- **Ignored** - A line you set aside, with the reason you gave. Hand ignores also show who ignored them and when (**Ignored by Ana, Dec 11**, or **you** for yourself).
+- **Ignored** - A line you set aside, with the reason you gave. Hand ignores also show who ignored them and when (**Ignored by Ana, Dec 11**, or **you** for yourself). Hover shows the full name the same way as **Matched by**.
 
 ### Actions
 
@@ -152,7 +152,7 @@ The most common reasons are a payment taken outside Campium on the same processo
 
 ### Does uploading the same statement twice double count?
 
-No. Lines Campium already has are skipped, including lines for the same day and amount that your connected bank already brought in.
+No. Lines Campium already has are skipped. Same-day, same-amount dedupe runs between a statement file and your connected bank, not between two connected bank accounts, so a deposit that lands in a second account is not dropped as a copy of one in the first.
 
 ### Do I need to mark deposits on Deposit Summary too?
 
