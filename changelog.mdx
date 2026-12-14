@@ -10,6 +10,40 @@ description: >-
   Campium releases updates regularly to enhance camp management features like registration, billing, attendance, and reporting. Check this page for the latest changes and migration guidance.
 </Callout>
 
+<Update label="2026-12-14" description="Data Views Everyone, Payment Follow-up card risk, Bank Reconciliation polish, Claude who can connect" tags={["feature","improvement","bugfix"]}>
+  ## New
+
+  - **Data Views Everyone** - On Campium 5.0, each data view has **Who sees it**: **Just Me** or **Everyone**. Shared views show a **Shared** badge on profiles. Administrators can edit or delete a teammate's **Everyone** view; **Share** (a copy) stays with the owner. See [How to create data views for profiles](/how-to-create-data-views-for-profiles).
+  - **Mini-profile Add note** - On Campium 5.0, hover a name and use **Add note** (when you can add notes) to open that person's **New Note** dialog. See [Profiles](/profiles#quick-view).
+  - **Card expired / Card expiring** - On Payment Follow-up **Everyone**, these badges sit beside **Schedule at risk** when the card is the risk, with a line that names the expiry and the charge it misses. See [Payment Follow-up](/payment-issues#payment-plan-and-schedule-detail).
+  - **Claude Who can connect** - Administrators set **Who can connect Claude** on **Admin → Integrations**. See [Connect Claude to Campium](/claude-connector#who-can-connect-claude).
+  - **Bus tracking add-on** - Live GPS in the Campium app is a paid module; buses and riders stay available without it. See [Transportation](/transportation#bus-tracking-add-on).
+  - **Payabli refunds queued for evening send** - Payabli bank refunds can wait for the evening send while the balance updates right away. See [Processing Refunds and Voids](/processing-refunds-and-voids#payabli-refunds-queued-for-evening-send).
+  - **W-4 and New York IT-2104 on one page** - Staff can answer and sign both on the same portal page when New York collection is on. See [W-4 Collection](/w4-collection#collect-new-york-it-2104).
+
+  ## Updates
+
+  - **Bank Reconciliation** - Remembers CSV column picks by file layout; classic offers **Pick your columns** when headers are unclear; upload notes when connected-bank lines were already here; **Matched by** / **Ignored by** show the full name on hover. See [Bank Reconciliation](/bank-reconciliation).
+  - **Health access log** - Records report, People list, hub, and export reads of health fields; **Who**, **About**, and **What** link to the person or destination. See [Health Center](/health-center#health-access-log).
+  - **Include health answers** - The form notification switch shows only when the form asks health questions (or is already on), with help that names how many. See [Forms](/forms#include-health-answers-in-notification-emails).
+  - **Payment Follow-up Last contact** - Profile texts and no-primary **Send Email** / **Send Text** share the same contact history as Payment Follow-up. See [Payment Follow-up](/payment-issues#next-charge-and-last-contact).
+  - **Product YoY Any Session Retention** - Retention for a group is the share who bought any session in the compared season (Keeping plus Purchased different). See [Product YoY Comparison](/system-report-charts).
+  - **Paying vs Non-paying Family total** - Person drill-in amounts use the family's season charges after discounts. See [Paying vs Non-paying](/system-report-paying-vs-non-paying).
+  - **Returning Family** - Family Registration marks a family that registered in an earlier-starting season. See [Family Registration](/family-registration).
+  - **Chosen at checkout** - After staff change a plan, the Sales tab can show the plan the family first picked at checkout and who changed it. See [Profiles](/profiles).
+  - **Passkey on login** - A browser where a passkey has worked can open the passkey prompt as the login page loads. See [Account](/account#passkey-prompt-on-the-login-page).
+  - **Hide helper text** - Two-step setup step explanations (including **Add a backup**) stay visible. See [Account](/account).
+  - **Draft with AI / Rewrite with AI**, System Emails menu polish, Payment Plans **Message selected**, Contact history badges, Bus Riders AM/PM, Profile Fields two-step coverage, and related polish from the week.
+
+  ## Fixes
+
+  - **ACH Dismiss** - **Dismiss** stays hidden while a covering bank payment is still pending. See [Payment Follow-up](/payment-issues).
+  - **Guardian 2 email** - **Add Family** checks Guardian 2's email against existing logins the same way as Guardian 1. See [Profiles](/profiles#add-family).
+  - **Bank Reconciliation dedupe** - Same-day, same-amount skip runs between a statement file and your connected bank, not between two connected accounts; a later sync can keep a second same-day Plaid deposit.
+  - **Attendance kiosk camera** - **Scan With Camera** shows a camera error instead of crashing the page when the camera cannot start.
+  - **Custom reports Just Me**, bad URL or date fallthrough on reports, Weeks Sold signed difference, Form Status Other count, attendance empty-day zeros, Season Recap vs baseline decimals, and related report polish from the week.
+</Update>
+
 <Update label="2026-12-11" description="Bank Reconciliation" tags={["feature"]}>
   ## New
 

@@ -78,6 +78,10 @@ Open **People → New Person** to create a parent, camper, or staff member.
 
 When **User Type** is staff and you set **Role**, helper text reads: **Assigning a role gives them access to log in to campiumdb.com. This can be left empty.** When Welcome emails are on for your organization, the hint also says **An Administrator also gets Campium's welcome emails.** Choosing **Administrator** starts your camp's Welcome sequence for that person when Welcome emails are on, the same way **Admin → CampiumDB Users** does. Success can show **Welcome emails started for** that person's first name. See [Welcome Sequence](#welcome-sequence) and [CampiumDB Users](/campiumdb-users).
 
+## Add Family
+
+On **People → All People**, use **Add Family** when you are creating both guardians together. Enter **Guardian 1 Email** and **Guardian 2 Email** as needed. Campium checks each address against existing logins. If that email already has an account, you see **Email already exists. Click here for account.** Guardian 2 is checked the same way as Guardian 1, even when Guardian 1 has no email.
+
 ## Add children when creating a parent
 
 When you create a new parent from **People → New Person**, set **User Type** to **Parent**. A **Children** section appears with the helper: **Add each child you want in this family. You can leave this empty.**
@@ -379,6 +383,8 @@ When **Hebrew Dates** is on under **Admin → Site Settings → Modules**, the H
 
 Hovering a person's name (the mini-profile Quick View) shows a larger headshot next to the name when a profile photo exists. Without a photo, the tooltip still shows the name, status badge, and Quick View fields. Click the photo or the name in the hover card to open that person's full profile.
 
+On Campium 5.0, when your role can add notes, the hover card also shows **Add note**. Click it to open that person's **Notes** tab **New Note** dialog without leaving the list or page you were on.
+
 With **View the 'Sales' tab** permission, the hover card also lists this season's registrations under **This season** (or **Latest season**) and the season name, with product names and optional **(pending)** / **(waitlist)** suffixes. After eight sessions it shows **, +N more**.
 
 When the camper **Group** profile field is in Quick View, its value is a link (or **None set**). Click it to open a modal titled with that field's label and the person's name. You can:
@@ -564,7 +570,7 @@ Each tab focuses on a different part of the person’s record. Use these section
 
 <Tabs>
   <Tab title="All User Data" icon="list">
-    The **Data Views** or **User Data** tab shows custom fields and answers for the person, such as grade, cabin preferences, or other questions from your setup.
+    The **Data Views** or **User Data** tab shows custom fields and answers for the person, such as grade, cabin preferences, or other questions from your setup. Views marked **Shared** were set to **Everyone** so the whole team sees the same tab; see [How to create data views for profiles](/how-to-create-data-views-for-profiles).
 
     - Review responses collected from registrations and forms.
 
@@ -615,7 +621,7 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     Pick a season button at the top of the tab to see that season's sessions, payments, and balance.
 
-    When a payment plan is set but the family has no primary card or bank account, a red card can read **Next charge will fail: no primary account on file** (with the next payment date and amount) or **No primary account on file**. A muted line under the card shows when they were last contacted about it: **Emailed** or **Texted** plus the date and who sent it (or **automatically**), **Not contacted yet**, or **Emailed just now by you** / **Texted just now by you** right after you send. That line counts payment notice emails (not reminders) and staff texts. Use **Message** for **Email** and, when a cell number is on file, **Text**. The **Text** preset includes your camp's short link to the parent payment method page (for example **Add one:** plus the link) so a parent on a phone can open it in one tap.
+    When a payment plan is set but the family has no primary card or bank account, a red card can read **Next charge will fail: no primary account on file** (with the next payment date and amount) or **No primary account on file**. A muted line under the card shows when they were last contacted about it: **Emailed** or **Texted** plus the date and who sent it (or **automatically**), **Not contacted yet**, or **Emailed just now by you** / **Texted just now by you** right after you send. That line uses the same contact history as [Payment Follow-up](/payment-issues#next-charge-and-last-contact), so **Send Email** / **Send Text** from this card, and texts from the profile, count on both screens. Use **Message** for **Email** and, when a cell number is on file, **Text**. The **Text** preset includes your camp's short link to the parent payment method page (for example **Add one:** plus the link) so a parent on a phone can open it in one tap.
 
     When the registration form offered payment plans at checkout and staff later changed the plan, the season line can show **Chosen at checkout:** with the plan the family first picked (the plan name, **Pay in full**, **No plan selected**, or **A plan since removed**), then **· changed by** the staffer's name **on** that date (for example **· changed by Jen Smith on Dec 3, 2026**). The note is hidden while the plan on file is still the checkout pick.
 

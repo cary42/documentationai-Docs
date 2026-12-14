@@ -1,101 +1,94 @@
 ---
 title: How to create data views for profiles
-description: Create a custom Data View for user profiles so you see only the fields you care about on the All User Data tab, then edit and reorder those fields.
+description: >-
+  Build profile Data Views with the fields you need, keep them private or share
+  them with Everyone, and open them from any matching profile.
 ---
 
 ## Overview
 
-Data Views give you a simplified version of the **All User Data** tab so you only see the profile fields that matter for your work. Each Data View is a subset of all available fields, arranged in the order you choose.
+A **Data View** is a profile tab that shows only the fields you pick, such as Medical or Bus, in the order you choose. Use one when **All User Data** is too long for the work you do every day.
 
-Last Updated: **February 3, 2026**
+Open the manager from **Admin → Data Views**, or from a profile's **Data Views** menu gear (**Manage Data Views**). You need access to Profile Fields and Data Views for your role.
+
+Custom views use the same **Season snapshot** comparison menu as **All User Data** when ready snapshots exist for that person.
+
+## Just Me or Everyone
+
+On Campium 5.0, each view has a **Who sees it** column:
+
+- **Just Me** - Only your login sees the view on profiles.
+- **Everyone** - Every staff member sees it on profiles of that user type. The profile **Data Views** menu marks those views with a **Shared** badge (title: **A teammate shared this data view with everyone**). Teammates still only see fields their role can see.
+
+Only the owner and camp **Administrator**s can change an **Everyone** view (rename, fields, or switch it back to **Just Me**). Administrators can also **Delete** a teammate's **Everyone** view; the confirm names the owner and says the whole team stops seeing it. **Share** (make a personal copy for another staff member) stays with the owner.
+
+Classic CampiumDB still lists your own views without a **Who sees it** column. Shared **Everyone** views still appear by name on the profile **Data Views** menu there.
 
 <Callout kind="info">
-
-Data Views are specific to your login. Any Data View you create or edit is visible only to you and does not affect what other staff members see.
-
+  **Share** on the list is different from **Everyone**. **Share** copies the view to a staff member you pick (they get the fields their role can see). **Everyone** is one shared tab for the whole team.
 </Callout>
 
 ## When to use a Data View
 
 Use a Data View when you:
 
-- Spend time scrolling through the All User Data tab to find a few key fields.
-- Want a different field layout than other staff members without changing their view.
-- Need different field sets for different user types, such as campers, parents, or staff.
-
-Once you set up a Data View, you can switch to it from the **Data Views** tab on any profile of the matching user type. Custom views use the same **Season snapshot** comparison menu as **All User Data** when ready snapshots exist for that person.
+- Spend time scrolling **All User Data** for a few key fields.
+- Want a Medical or Bus layout your whole team can open the same way (**Everyone**).
+- Need different field sets for campers, parents, or staff without changing everyone else's private views.
 
 ## Create a new Data View
 
-Follow these steps to create a new Data View from any profile.
-
 <Steps>
-  <Step title="Open a profile and go to the Data Views tab" icon="users" title-type="p">
+  <Step title="Open Data Views" icon="settings" title-type="p">
 
-  - Go to the relevant user's profile.
-  - Click the **Data Views** tab on the profile.
-
-  </Step>
-
-  <Step title="Open Data View settings" icon="settings" title-type="p">
-
-  - On the **Data Views** tab, click the **gear** icon to open Data View settings.
+  - Go to **Admin → Data Views**, or open any profile, open the **Data Views** menu, and click the gear **Manage Data Views**.
 
   </Step>
 
-  <Step title="Choose a user type and add a new view" icon="plus" title-type="p">
+  <Step title="Choose a user type and add a view" icon="plus" title-type="p">
 
-  - From the settings screen, choose the **user type** the view should apply to, such as camper, parent, or staff.
-  - Click **Add New Data View**.
-  - Enter a clear name for the view if prompted and save your changes.
-
-  </Step>
-
-  <Step title="Edit fields for your Data View" icon="edit" title-type="p">
-
-  - In the list of Data Views, find the one you just created.
-  - Click the **icon to the right** of the Data View name.
-  - Select **Edit Fields** to open the field selection popup.
+  - Pick the **user type** the view should apply to.
+  - Click **Add data view** (classic: **Add New Data View**).
+  - Name the view and save.
 
   </Step>
 
-  <Step title="Select and add profile fields" icon="code" title-type="p">
+  <Step title="Choose who sees it" icon="users" title-type="p">
 
-  - In the popup, browse or search for the profile fields you want in this view.
-  - Select each field you want to include.
-  - Click **Add** to add the selected fields into the view.
-
-  </Step>
-
-  <Step title="Reorder fields by drag and drop" icon="folder" title-type="p">
-
-  - After you add fields, drag and drop them into the order you prefer.
-  - Move the most important fields to the top so they are visible without scrolling.
+  - On Campium 5.0, set **Who sees it** to **Just Me** or **Everyone**.
+  - Leave **Just Me** while you are still picking fields, then switch to **Everyone** when the team should use the same tab.
 
   </Step>
 
-  <Step title="Use your new Data View on profiles" icon="play-circle" title-type="p">
+  <Step title="Edit fields" icon="edit" title-type="p">
 
-  - Return to the user's profile.
-  - Open the **Data Views** tab.
-  - From the Data View selector, choose the Data View you just created.
-  - Confirm that only the selected fields appear, in the order you set.
+  - Click **Edit** on the row (or **Add fields** when the view is empty).
+  - In **Edit Data View**, use **Fields to show** to add profile fields, then arrange them under **Your layout**.
+  - Changes save as you go. On an **Everyone** view, everyone who sees it gets those changes.
+  - Click **Done** or **Close** when finished.
+
+  </Step>
+
+  <Step title="Open it on a profile" icon="play-circle" title-type="p">
+
+  - Open a profile of that user type.
+  - Open the **Data Views** menu and choose your view.
+  - Confirm only the selected fields appear, in the order you set.
 
   </Step>
 </Steps>
 
-## Verify and adjust your Data View
+## Share a copy with one teammate
 
-After you apply the new Data View, review it on a few different profiles of the same user type to make sure it works as expected.
+On Campium 5.0, owners can click **Share** on their own view. Choose a staff member and confirm **Share data view**. That person gets a copy filtered to the fields their role can see. This does not turn the original into **Everyone**.
 
-If you need to change the fields or their order:
+## Edit or delete later
 
-- Go back to the **Data Views** tab.
-- Click the **gear** icon.
-- Locate your Data View and use **Edit Fields** again to update the configuration.
+- **Edit** - Change the name, fields, layout, or **Just Me** / **Everyone**. Owners edit their own views. Administrators can **Edit** any **Everyone** view.
+- **Delete** - Removes the view from profiles. For an **Everyone** view, the confirm explains that the whole team stops seeing it. Owners delete their own; administrators can delete any **Everyone** view.
+- **Share** - Owner only.
 
-Your changes take effect the next time you select that Data View on a profile.
+## Related guides
 
-## Source
-
-Source: [Creating a custom data view for user profiles](https://dev.campiumdb.com/help/article-public.php?param=Creating%20a%20custom%20data%20view%20for%20user%20profiles_41)
+- [Profiles](/profiles)
+- [Profile Fields](/profile-fields)

@@ -13,7 +13,7 @@ You can access these pages from the admin navigation:
 
 - Click your name in the top right, then click **Settings**.
 
-In that same user menu, use **Hide helper text** or **Show helper text** to hide or restore the small gray help lines under fields on admin pages. The choice is saved for your login only and reloads the page when you change it. Table cells that store answers in that style stay visible.
+In that same user menu, use **Hide helper text** or **Show helper text** to hide or restore the small gray help lines under fields on admin pages. The choice is saved for your login only and reloads the page when you change it. Table cells that store answers in that style stay visible. Step explanations in the two-step setup wizard (for example **Add a backup**) stay visible even when helper text is hidden.
 
 <Callout kind="info" collapsed="false">
   Changes you make in the Account section affect only your user login and messages. They do not change other admins or family accounts.
@@ -204,6 +204,10 @@ Use a recovery code if you lose your phone or passkey. Each code works once. The
 On the sign-in challenge after your password, you can check **Remember this browser for 30 days** (checked by default). That browser skips the second step for 30 days.
 
 On **Sign-in security**, **Sign out all browsers** clears every remembered browser for your account.
+
+#### Passkey prompt on the login page
+
+On a browser where a passkey has already worked for your account, opening the staff login page can start the passkey prompt right away (fingerprint, face, or device PIN) with no extra tap. If you cancel, or the browser refuses an untapped prompt, the page falls back to password autofill and the usual **Sign in with a passkey** control.
 
 #### Require a passkey to sign in
 
