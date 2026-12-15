@@ -20,7 +20,7 @@ The report only includes ACH payments that match all of the following:
 Results default to the most recent returns first, sorted by **Return Date** in descending order.
 
 <Callout kind="info" collapsed="false">
-  Use this report as your working list of unresolved ACH returns. Once you receive a valid replacement payment, dismiss the original return so the list stays focused and current.
+  Use this report as your working list of unresolved ACH returns. When later payments fully cover a return and those bank payments have settled, Campium moves the return to **Dismissed** on its own. You can still **Dismiss** other Active rows by hand once you have resolved them.
 </Callout>
 
 ## What the report shows
@@ -80,10 +80,11 @@ Each column in the ACH Returns and Rejects table provides specific information t
 - **Actions**\
   Quick tools for handling the return directly from the row:
   - **Send Email** (envelope icon) to notify the family.
-  - **Dismiss** when a later payment fully covers the return (see **Payment since?**).
-  - On **Dismissed**: **Restore** to move the row back to **Active**.
+  - **Dismiss** when you have resolved the return by hand (see **Dismiss** below). Confirm: **Dismiss this ACH return for** the person's name **?**
+  - On Campium 5.0, when cover is complete but a covering bank payment is still clearing, **Settling** appears instead of **Dismiss** (tip: **Waiting for the bank payment to settle. It is dismissed on its own once it settles.**).
+  - On **Dismissed**: **Restore** to move the row back to **Active**. Confirm: **Restore this ACH return for** the person's name **?**
 - **Name**\
-  The account holder or family name. Click the name to open their profile in a new view. The link is tied to the family’s account number so you can review their full balance and history.
+  The account holder or family name. Click the name to open their profile in a new view. The link is tied to the family's account number so you can review their full balance and history.
 - **Amount**\
   The gross amount of the original ACH payment that was returned.
 - **Reason**\
@@ -93,12 +94,13 @@ Each column in the ACH Returns and Rejects table provides specific information t
 - **Return Date**\
   The date the return was recorded. The report uses this column for its default sorting (newest returns first).
 - **Payment since?**\
-  Shows whether a later successful payment covers this return:
-  - **Covered by $X on** a date (green) with **Dismiss** when later payments fully cover it and those payments have settled. Tooltip: **Payments since this return cover it.** If a covering bank payment has not settled yet, the line ends with **(pending)**, **Dismiss** stays hidden, and the tip reads **Payments since this return cover it, but a bank payment among them has not settled yet. Dismiss shows once it settles.**
+  Shows whether a later successful payment covers this return. Cover counts payments since the bank charge was **attempted**, not only since the return posted:
+  - **Covered by $X on** a date (green). When every covering bank payment has settled, Campium moves the return to **Dismissed** on its own (and it leaves [Payment Follow-up → ACH return](/payment-issues#returned-payment-ach-return)). Tip: **Payments since this return cover it.**
+  - If a covering bank payment has not settled yet, the line ends with **(pending)** and Actions show **Settling**. Tip: **Payments since this return cover it, but a bank payment among them has not settled yet. It is dismissed on its own once it settles.**
   - **Partial: $X of $Y** (amber) with **Email parent**. Tooltip explains that money came in since the return, but not enough.
   - No later payment: a red mark / **No successful payment since**.
 
-  **Dismiss** appears only when the return is fully covered by settled payments. Confirm: **Dismiss this returned ACH charge?** / **It comes off this list and the ACH Returns list.**
+  A dismissed return still keeps its share of later payments, so one replacement payment cannot clear two returns.
 
 The table is configured for a large page size and can display up to roughly 1000 rows at once, so you can work through a backlog of returns without constantly paging through results.
 
@@ -122,7 +124,7 @@ When you click **Send Email**:
 - While the wording loads, the modal can show **Loading the email...**
 - Click **Send Email**.
 
-Sending the email does **not** remove or hide the row. The return stays visible in the report until you explicitly dismiss it after you receive a valid payment.
+Sending the email does **not** remove or hide the row. The return stays visible until it is covered and settled (auto-dismiss) or you click **Dismiss**.
 
 <Callout kind="info" collapsed="false">
   Use Send Email as many times as needed for follow-up. Dismiss is a separate action so you keep a clear separation between communication attempts and final resolution.
@@ -130,12 +132,14 @@ Sending the email does **not** remove or hide the row. The return stays visible 
 
 ### Dismiss
 
-Use **Dismiss** to mark a returned ACH payment as resolved once you have collected a valid replacement payment or otherwise handled the situation. Confirm with **Dismiss this ACH return?**
+Use **Dismiss** when you have resolved a return that is not already clearing itself (for example you wrote it off, or you collected a replacement outside the cover rules). Confirm with **Dismiss this ACH return for** the person's name **?**
 
 When you click **Dismiss**:
 
 - Campium marks the underlying payment record as resolved for this list.
 - The row leaves the Active view and appears under **Dismissed**.
+
+Covered returns that still show **Settling** clear themselves once the bank payment settles. You do not need to click **Dismiss** for those.
 
 <Callout kind="alert" collapsed="false">
   Only click Dismiss after you have fully resolved the return and recorded any replacement payment.
@@ -186,9 +190,8 @@ Use this quick workflow to open and work with the ACH Returns and Rejects report
   </Step>
 
   <Step title="Dismiss resolved returns" icon="check-circle" title-type="p">
-    - Once you receive a valid replacement payment or otherwise resolve a returned ACH, return to the report row.
-    - Confirm the replacement payment is recorded in the family’s profile.
-    - Click **Dismiss** on the original returned payment row.
+    - When later payments fully cover a return and those bank payments have settled, the row moves to **Dismissed** on its own (and leaves Payment Follow-up). While a covering bank payment is still clearing, the row shows **Settling**.
+    - For returns you resolve another way, confirm the replacement is recorded on the family's profile, then click **Dismiss** on the row.
 
     Your list now reflects only unresolved ACH returns, making it easier to spot new issues as they come in.
   </Step>
