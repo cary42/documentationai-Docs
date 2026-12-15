@@ -40,6 +40,8 @@ A CSV needs a date column and either an **Amount** column or separate **Debit** 
 
 If Campium cannot find those columns, Campium 5.0 opens **Which columns are which?** so you can pick **Date**, **Description**, and **Amount** (or **Debit (money out)** and **Credit (money in)**) from the file's first transaction rows. Click **Upload with these columns**. Campium remembers the pick by the file's layout (column count, each column's kind across those rows, and the header right above them), so headerless exports and files with a dated summary line on top are recognized again next month. On classic CampiumDB, when the columns are not readable, **Pick your columns** offers **Open the new page** to finish the upload on Campium 5.0.
 
+On Campium 5.0, when any layout is saved, **Saved bank layouts** lists each bank's picked columns. Open it to review **Date**, **Description**, and **Amount** (or **Debit** / **Credit**) as **Column N** plus the header name, with the date you picked them. **Change** reopens **Which columns are which?** (helper: **You picked these columns on** that date **. Change them and the next statement from this bank is read with the new ones.**) and saves with **Save columns** (toast: **Columns saved. The next statement from this bank is read with them.**). **Forget** confirms **Forget this bank layout?** / **The next statement from this bank asks you to pick its columns again.** / **Forget** (toast: **Forgotten. The next statement from this bank asks for its columns again.**). When an upload uses a saved layout, the toast can end with **Read with the columns you picked on** that date.
+
 ### Connect your bank
 
 <Steps>

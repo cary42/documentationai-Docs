@@ -40,7 +40,9 @@ See also [No payment method](/system-report-families-without-primary-payment-met
 
 On the **ACH return** tab, the **Returned payment** column shows the bank payment that came back (date, amount, and return reason under it). Click it to open that return on **Financials → ACH Returns & Rejects** (filtered to that payment, with **Showing one return. Show all returns**). See [ACH returns](/ach-returns).
 
-When later payments fully cover that return, the row can show **Covered by $X on** a date, with **Dismiss** once those payments have settled. Confirm: **Dismiss this returned ACH charge?** / **It comes off this list and the ACH Returns list.** / **Dismiss**. Toast: **The returned ACH charge was dismissed.** If a covering bank payment has not settled yet, the line ends with **(pending)**, **Dismiss** stays hidden, and the tip reads **Payments since this return cover it, but a bank payment among them has not settled yet. Dismiss shows once it settles.** When settled, the tip is **Payments since this return cover it.** Partial cover shows **Partial: $X of $Y**.
+When later payments fully cover that return, the row can show **Covered by $X on** a date. Cover counts payments since the bank charge was **attempted**, not only since the return posted, so a card paid between the attempt and the return still counts. Partial cover shows **Partial: $X of $Y**.
+
+On Campium 5.0, when cover is complete but a covering bank payment has not settled yet, the line ends with **(pending)** and the Actions column shows **Settling** (tip: **Waiting for the bank payment to settle. It comes off this list on its own once it settles.**). Once every covering bank payment has settled, the return leaves this tab on its own and moves to **Dismissed** on **ACH Returns & Rejects**. Tip when settled: **Payments since this return cover it.** Tip while pending: **Payments since this return cover it, but a bank payment among them has not settled yet. It is dismissed on its own once it settles.** There is no manual **Dismiss** on this tab in Campium 5.0. Classic CampiumDB still offers **Dismiss** once cover has settled.
 
 ### Payment Plan and schedule detail
 
