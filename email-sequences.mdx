@@ -1,9 +1,9 @@
 ---
 title: "Sequences"
-description: "Write a series of emails Campium sends on a schedule after session registration, a new lead, or when you add people from a list."
+description: "Write emails and (with Campium CRM) text steps Campium sends on a schedule after registration, a new lead, an abandoned cart, or when you add people from a list."
 ---
 
-A **sequence** is a series of emails you write once. Campium sends each one on its day: after a family registers for a session, before or after the session, after someone becomes a lead, or after you add people from a list.
+A **sequence** is a series of messages you write once. Campium sends each one on its day: after a family registers for a session, before or after the session, after someone becomes a lead, after a family leaves sessions in their cart without checking out (Campium CRM), or after you add people from a list. With Campium CRM you can also add **text** steps alongside emails.
 
 ## Who can use Sequences
 
@@ -45,8 +45,9 @@ When a sequence has replies that could not be forwarded, its row shows a chip su
    - **Session registration** - Helper: **Families join this sequence when they register for the sessions you pick.**
    - **New lead** - Helper: **People join this sequence when their status is set to Lead, including inquiries from your website form.** On an inquiry form you can also pick a specific sequence under **Start this email sequence**. When a Lead family has both a Lead camper and a Lead guardian, only the guardian joins, so the guardian is not emailed twice. The **Also enroll** count on **Turn On** matches that rule. Each email address also gets a given step only once (any day), even if more than one enrollment would have sent it.
    - **Lead went Cold** - With [Campium CRM](/leads) on. Helper: **Leads join this sequence when they were Warm or Hot and have gone quiet. Use it to win them back.** Leads that were always Cold never join. Enrollment uses behavioral heat (not a staff pin). A lead can join again the next time they drop from Warm or Hot to Cold. Without Campium CRM you cannot create this trigger (**Lead went Cold is part of Campium CRM.**).
+   - **Left sessions in the cart** - With [Campium CRM](/leads) on. Helper: **Families join this sequence when they put sessions in their cart and leave without checking out. They stop getting emails as soon as they register.** One sequence covers every season. Families join about two hours after their last cart add. Timing uses **days after they leave the cart** (or **At 9am right after they leave the cart** on day 0). Without Campium CRM you cannot create this trigger (**Left sessions in the cart is part of Campium CRM.**). For a live list of who still has items in a cart, see [Active Cart Report](/system-report-active-cart).
    - **Added from a list** - Helper: **You add people from a report or a group, and they join this sequence that day.**
-4. Save. The sequence opens as a **Draft**. Nobody gets these emails until you turn it on.
+4. Save. The sequence opens as a **Draft**. Nobody gets these messages until you turn it on.
 
 ## Work on one sequence
 
@@ -54,7 +55,7 @@ The sequence page uses tabs:
 
 | Tab | What it is for |
 | --- | --- |
-| **Emails (N)** | Write and edit each email in place |
+| **Emails (N)** | Write and edit each email or text step in place |
 | **People (N)** | Who is enrolled, their status, and **Remove from sequence** |
 | **Sent** | What the sequence has already sent |
 | **Settings** | Name, description, sessions (for session sequences), stop on reply |
@@ -65,7 +66,9 @@ The bottom bar shows what the status means, then actions such as **Copy to anoth
 
 ### Emails tab
 
-Each email is a card with its timing, optional **Only** badge naming one session, subject, and a preview of the message. Cards that have already sent show a line such as **N sent · N opened · N clicked** (people, not scanners). Click **N clicked** to open the **People** tab filtered to people who clicked a link in that email. On a closed card, **Send test to me** sits next to **Edit** so you can send yourself a copy without opening the editor. Use **Edit** to change it, or **Add Email** under the list.
+Each step is a card with its timing, optional **Only** badge naming one session, subject (emails) or message (texts), and a preview. Email cards that have already sent show a line such as **N sent · N opened · N clicked** (people, not scanners). Click **N clicked** to open the **People** tab filtered to people who clicked a link in that email. Text cards show a **Text** badge and a sent count such as **N sent** (no opens or clicks). On a closed email card, **Send test to me** sits next to **Edit** so you can send yourself a copy without opening the editor. Use **Edit** to change a step, or **Add Email** / **Add Text** under the list.
+
+**Add Text** needs [Campium CRM](/leads) and your camp's own texting number under **Communications → SMS**. Without CRM, the control explains that text steps are part of Campium CRM. Without a camp number, it asks you to set up your text number first. See [SMS](/sms).
 
 The side **Progress** panel can show **Clicked a link** among its counts.
 
@@ -73,18 +76,19 @@ If a session sequence has no sessions yet, a panel above the emails says **Pick 
 
 When you edit:
 
-- **When it goes out** - Days plus one of: **days after they are enrolled**, **days before the session starts**, **days after the session starts**, or **days after the session ends** (session sequences). List sequences use **days after they are enrolled** (or **At 9am right after they are enrolled** on day 0). **New lead** sequences use **days after they inquire** (or **At 9am right after they inquire** on day 0). **Lead went Cold** sequences use **days after they go Cold** (or **At 9am right after they go Cold** on day 0).
+- **When it goes out** - Days plus one of: **days after they are enrolled**, **days before the session starts**, **days after the session starts**, or **days after the session ends** (session sequences). List sequences use **days after they are enrolled** (or **At 9am right after they are enrolled** on day 0). **New lead** sequences use **days after they inquire** (or **At 9am right after they inquire** on day 0). **Lead went Cold** sequences use **days after they go Cold** (or **At 9am right after they go Cold** on day 0). **Left sessions in the cart** sequences use **days after they leave the cart** (or **At 9am right after they leave the cart** on day 0).
 - For session sequences, choose **for every session** or a single session option labeled **for** that session **only**.
 - On person sequences with Campium CRM (**New lead**, **Lead went Cold**, or **Added from a list**), **Who gets it** can be **Send to everyone**, **Only if the lead is Cold**, or **Stop the sequence if the lead is Hot**. Helper: **Hot, Warm and Cold come from what the lead did with your emails and website. "Stop" ends the sequence for a Hot lead so your team can call instead.** Closed cards can show badges **Only if Cold** or **Stops if Hot**. These rules use how active the lead was, not a staff pin on Lead Activity. See [Lead heat](/leads#lead-heat).
-- **Subject** and **Message** (required). Optionally **Start from a saved template**.
-- Next to **Message**, **Import HTML** opens the same import flow as Mass Emails and Email Templates: paste or upload HTML from another tool, then **Import**. After import, use **Preview** and **Edit HTML** for the full design, or **Switch to the simple editor**. See [Email Templates](/email-templates#import-html-from-another-email-tool).
+- For an **email** step: **Subject** and **Message** (required). Optionally **Start from a saved template**.
+- Next to **Message** on an email, **Import HTML** opens the same import flow as Mass Emails and Email Templates: paste or upload HTML from another tool, then **Import**. After import, use **Preview** and **Edit HTML** for the full design, or **Switch to the simple editor**. See [Email Templates](/email-templates#import-html-from-another-email-tool).
 - When Import HTML leaves merge tags Campium does not recognize, a panel titled **Match the merge tags from your old email** lists each leftover tag. Helper text: **These are not Campium fields. Pick a field for each one. A tag you leave as written goes out exactly as typed.** For each tag, choose **Leave as written**, **Remove it**, or a Campium merge field / profile field, then **Replace tags** or **Not now**. Sequence imports map first and last name tags to `{first_name}` and `{last_name}` for the person in the sequence.
-- In the message toolbar, **Insert button** places a styled link button (**Button label**, **Link URL**, **Button color**, then confirm **Insert button**), matching [Mass Emails](/mass-emails#insert-button).
-- Next to **Message**, **AI Rewrite** opens rewrite styles, then **Original** vs **Rewritten**. Choose **Use This Text** or cancel. It does not save until you click **Save Email**. A failed rewrite leaves the body unchanged with **The AI rewrite could not finish just now, so nothing was changed. Please try again in a moment.** Oversized pasted formatting can offer **Clean formatting and try again**. See [Mass Emails: AI Rewrite](/mass-emails#ai-rewrite).
-- **Preview as…** opens **Preview as**. Pick a person to fill merge fields. Badges can read **Blank**, **Not a field**, or **Filled**. Leftover tags from another email tool show as **Not a field**. A line such as **Filled in for** that person appears above the preview. Unsaved edits note that **Send test** still uses the saved version. **Send test to me** asks you to confirm first when the saved email still has unrecognized merge tags.
-- **Send test to me**, **Cancel**, **Save Email**, or **Delete**. Leaving with unsaved edits asks **Discard your changes to this email?** (**Yes, discard** / **Keep editing**).
+- In the email message toolbar, **Insert button** places a styled link button (**Button label**, **Link URL**, **Button color**, then confirm **Insert button**), matching [Mass Emails](/mass-emails#insert-button).
+- Next to **Message** on an email, **AI Rewrite** opens rewrite styles, then **Original** vs **Rewritten**. Choose **Use This Text** or cancel. It does not save until you click **Save Email**. A failed rewrite leaves the body unchanged with **The AI rewrite could not finish just now, so nothing was changed. Please try again in a moment.** Oversized pasted formatting can offer **Clean formatting and try again**. See [Mass Emails: AI Rewrite](/mass-emails#ai-rewrite).
+- For a **text** step: **Text message** (plain text). Helper: texts go from your camp's text number, between 9am and 8pm camp time, only to people who said yes to texts. A live counter shows length and how many SMS segments the message uses. Closed cards can say **Sends as N texts, from your camp's number…**. Save with **Save Text**.
+- **Preview as…** opens **Preview as**. Pick a person to fill merge fields. Badges can read **Blank**, **Not a field**, or **Filled**. Leftover tags from another email tool show as **Not a field**. A line such as **Filled in for** that person appears above the preview. Unsaved edits note that **Send test** still uses the saved version. **Send test to me** asks you to confirm first when the saved email still has unrecognized merge tags. A text test confirms before it goes to your cell phone.
+- **Send test to me**, **Cancel**, **Save Email** or **Save Text**, or **Delete**. Leaving with unsaved edits asks **Discard your changes to this email?** (**Yes, discard** / **Keep editing**).
 
-The side column **How it runs** shows **Starts when**, **Sessions** (or **Pick sessions**), **Sends at** (**9am your time**), **Replies go to**, and **Stop when they reply**. **Progress** counts link into the **People** tab. **Merge fields** insert tags such as `{first_name}`, `{campers}`, `{session_name}`, `{session_start_date}`, `{session_end_date}`, `{days_until_session}`, `{agency_name}` (your camp's name), and `{magic_login}` where you are typing.
+The side column **How it runs** shows **Starts when**, **Sessions** (or **Pick sessions**), **Sends at** (**9am your time**), **Replies go to**, and **Stop when they reply**. **Progress** counts link into the **People** tab. **Merge fields** insert tags such as `{first_name}`, `{campers}`, `{session_name}`, `{session_start_date}`, `{session_end_date}`, `{days_until_session}`, `{agency_name}` (your camp's name), and `{magic_login}` where you are typing. On **Left sessions in the cart** sequences, also use `{cart_sessions}` (**Sessions in the cart**: up to three session names, then "and N more").
 
 Under **Merge fields**, **Profile fields** lets you insert a custom profile answer. Placeholder: **Pick a profile field**. Fields are grouped for the person in the sequence, **Family**, **Guardian 1**, and **Guardian 2**. The value fills in the subject and message when that person has answered the field, and stays blank when they have not.
 
@@ -106,7 +110,7 @@ When that date cell is a menu, open it for:
 
 The menu only appears while the sequence is **Active**, the person is **In progress**, and a next step exists.
 
-Statuses include **In progress**, **Finished**, **Converted** (lead sequences), **Replied**, **Stopped (no longer registered)**, **Removed**, and **Warmed up** (a **Lead went Cold** enrollment ends when the lead becomes Warm or Hot again). The **Progress** filter for **stopped or removed** includes **Warmed up**.
+Statuses include **In progress**, **Finished**, **Converted** (lead sequences, and **Left sessions in the cart** when the family finishes registering; the **Progress** filter can show **Finished registering**), **Replied**, **Stopped (no longer registered)**, **Removed**, and **Warmed up** (a **Lead went Cold** enrollment ends when the lead becomes Warm or Hot again). The **Progress** filter for **stopped or removed** includes **Warmed up**.
 
 On lead sequences, if older enrollments left a Lead camper beside a Lead guardian, the **People** tab can show a banner such as **N campers are enrolled beside their Lead guardian.** (or **1 camper is enrolled beside their Lead guardian.**). Use **End these enrollments**, then confirm with **Yes, end them**. The campers move to **Removed**; their guardians stay and keep getting each email once. Campium also skips a step when that address already received it from another enrollment (any day); the **Sent** tab records status **Already sent** with detail **Already sent to this address**. Session sequences still send a shared step once per session enrollment.
 
@@ -117,6 +121,8 @@ For **Added from a list** sequences, helper text points you to **Add to Sequence
 ### Sent tab
 
 Columns: **Sent**, **To**, **Email**, **Status**, **Opened**, **Clicked**, **Replied**.
+
+Text steps can show status **No text consent** when the person has not opted in to texts (or is otherwise ineligible). Those people are skipped for that step.
 
 Above or beside the send log, **Links people clicked** lists which tracked links people opened. Helper text: people, not clicks. Link scanners are not counted. Columns: **Link**, **Email**, **People**, **Clicks**.
 
@@ -137,12 +143,12 @@ Above or beside the send log, **Links people clicked** lists which tracked links
 
 ## Turn a sequence on
 
-1. Finish at least one email with a subject and message.
+1. Finish at least one step (an email with a subject and message, or a text with a message).
 2. For session sequences, choose a **Season** and sessions on **Settings** (or **Choose sessions** from the Emails tab).
 3. Confirm **Contact Email Address** under **Admin → Site Settings → Basic**.
 4. Click **Turn On**.
 
-The confirm modal explains that matching people join automatically from now on. If people already match, you can check **Also enroll the N families who already match** (or **leads** / **people**, depending on how the sequence starts). They skip any email whose day has already passed.
+The confirm modal explains that matching people join automatically from now on. If people already match, you can check **Also enroll the N families who already match** (or **leads** / **people**, depending on how the sequence starts). For **Left sessions in the cart**, **Also enroll** looks back about seven days. They skip any step whose day has already passed.
 
 Problems before the modal opens (shown as a warning):
 
