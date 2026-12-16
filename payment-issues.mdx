@@ -42,7 +42,7 @@ On the **ACH return** tab, the **Returned payment** column shows the bank paymen
 
 When later payments fully cover that return, the row can show **Covered by $X on** a date. Cover counts payments since the bank charge was **attempted**, not only since the return posted, so a card paid between the attempt and the return still counts. Partial cover shows **Partial: $X of $Y**.
 
-On Campium 5.0, when cover is complete but a covering bank payment has not settled yet, the line ends with **(pending)** and the Actions column shows **Settling** (tip: **Waiting for the bank payment to settle. It comes off this list on its own once it settles.**). Once every covering bank payment has settled, the return leaves this tab on its own and moves to **Dismissed** on **ACH Returns & Rejects**. Tip when settled: **Payments since this return cover it.** Tip while pending: **Payments since this return cover it, but a bank payment among them has not settled yet. It is dismissed on its own once it settles.** There is no manual **Dismiss** on this tab in Campium 5.0. Classic CampiumDB still offers **Dismiss** once cover has settled.
+On Campium 5.0, when cover is complete but a covering bank payment has not settled yet, the line ends with **(pending)** and the Actions column shows **Settling, clears about Dec 18** (or plain **Settling** when no date is available). The date is about two bank business days after the covering payment. Tip: **Waiting for the bank payment to settle. It comes off this list on its own once it settles.** Once every covering bank payment has settled, the return leaves this tab on its own and moves to **Dismissed** on **ACH Returns & Rejects**. Tip when settled: **Payments since this return cover it.** Tip while pending: **Payments since this return cover it, but a bank payment among them has not settled yet. It is dismissed on its own once it settles.** There is no manual **Dismiss** on this tab in Campium 5.0. Classic CampiumDB still offers **Dismiss** once cover has settled.
 
 ### Payment Plan and schedule detail
 
@@ -96,6 +96,12 @@ That makes the card useful for staff who monitor billing health throughout the d
 Each line in the card links to a focused report or screen. Click the line to open that list and review the families or payments that need follow-up.
 
 Some links may open in a new browser tab. If that happens, keep the dashboard open so you can return to the card and move through other payment checks.
+
+### Hide a row (only for you)
+
+On the **Payment Issues** card (classic dashboard, Campium 5.0, and the mobile Money list), each row can show **Hide this row (only for you)**. That hides the row for your login only. Other staff still see it. On Campium 5.0, a toast can read **Jamie Chen hidden for you.** (using that family's name) with **Undo**.
+
+When you have hidden rows, use **Show hidden rows (N)** to bring them back into view, or **Hide hidden rows** to tuck them away again. Use **Show this row again** on a hidden row to unhide that one.
 
 ## Numbers on the right
 

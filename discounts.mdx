@@ -179,9 +179,10 @@ Create a discount to run a promotion, offer financial aid, make a staff-only adj
   </Step>
 
   <Step title="Choose how sessions are counted across children" icon="settings" title-type="p">
-    For a **Code discount**, tick **Combine all children's sessions** (off by default) to control how a percent discount is calculated when a family has more than one child:
+    For a **Code discount**, tick **Combine all children's sessions** (off by default) when a family has more than one child:
 
-    - On: The discount is computed across all children's sessions combined. At portal checkout, that entire-sale code applies **once per cart**, not once per camper. Entering it again shows **Discount already applied.**
+    - On for a **Percent** discount: The percent is computed across all children's sessions combined. At portal checkout, that entire-sale code applies **once per cart**, not once per camper. Entering it again shows **Discount already applied.**
+    - On for a **Fixed amount** discount: The flat amount credits **once per family per season** (not once per child), and Campium skips it if that sale already has the same discount for the season.
     - Off: The discount is computed separately for each child.
 
     Sibling discounts hide this setting and always calculate per child (not combined across the cart).
