@@ -76,6 +76,26 @@ In particular, check whether a change is gated before describing it as general:
 by payment processor, by module toggle, by role, by a purchase the family made,
 or by a flag limiting it to one camp for now.
 
+## Cover v5 (the new layout) as well as classic
+
+Campium's admin has two front ends. Classic is the PHP and mustache pages under
+`www/prod/`. v5 (the new layout) is the React app in `www/prod/ui/` (screens in
+`www/prod/ui/src/routes/`, API in `www/prod/src/AdminApi/`). New admin work
+ships in v5 first, so a run that reads only the PHP pages misses most changes.
+
+- When scoping a run, include commits under `www/prod/ui/`,
+  `www/prod/src/AdminApi/` and `openapi/admin-v1.yaml`, not just the PHP pages.
+- `AdminUiV3::PAGES` in `include/class.admin_ui_v3.php` maps each classic page
+  to its v5 route. If a page has a v5 route, read the v5 screen in
+  `www/prod/ui/src/routes/` before writing button, tab and field names.
+- When v5 and classic name or place something differently, describe v5 and add
+  one line for classic (for example, "In the classic layout, this is under
+  **Options**."). When only classic has the screen, describe classic.
+- Menu paths are the same in both: v5 builds its sidebar from the same
+  `header.php` menu (`GET /nav`), so the rules below apply to both.
+- Code and docs say "v5" or "the new layout". Code ids still say `ui3`; never
+  put `ui3` in page copy.
+
 ## Adding a page
 
 A new `.mdx` file is invisible until `documentation.json` lists it in
