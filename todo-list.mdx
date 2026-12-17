@@ -171,6 +171,7 @@ Use these fields when creating a todo:
 | **Status** | Usually **Open** for a new item. |
 | **Assigned** | Pick one or more staff members, or leave it unassigned. |
 | **Due Date** | Optional due date. |
+| **Repeats** (Campium 5.0) | **Does not repeat**, **Weekly**, **Monthly**, or **Yearly**. Helper: **When you set it to Resolved, the next one is added with the due date moved on.** Classic CampiumDB has no **Repeats** field. |
 
 After you save, the todo is immediately visible to anyone assigned to it. It also appears in the header badge count and in the mobile app for assigned staff.
 
@@ -198,6 +199,17 @@ You can also click the **Due Date** cell to open a date picker. Each of these ch
 ### Duplicate a todo (Campium 5.0)
 
 On Campium 5.0, open a row's actions and choose **Duplicate**. The dialog title is **Duplicate todo #N**. Helper: **Change the due date and who it is assigned to, then save it as a new todo.** Campium copies the subject, description, category, priority, and assignees, resets status, and leaves the due date blank. Toast: **Todo duplicated.** Classic CampiumDB does not offer **Duplicate**.
+
+### Repeats (Campium 5.0)
+
+On Campium 5.0, set **Repeats** under **Due Date** when you create or edit a todo (list or detail). Options: **Does not repeat**, **Weekly**, **Monthly**, **Yearly**.
+
+- Helper: **When you set it to Resolved, the next one is added with the due date moved on.**
+- When you resolve a repeating todo, toast: **Saved. The next one is on your list.** (detail page: **Todo saved. The next one is on your list.**)
+- From the list, **Stop repeating** ends the series. Toast: **This todo no longer repeats.**
+- A repeating row can tip: **Repeats weekly: the next one is added when this is Resolved** (or monthly / yearly).
+
+Classic CampiumDB does not offer repeating todos.
 
 ### Understand each status
 

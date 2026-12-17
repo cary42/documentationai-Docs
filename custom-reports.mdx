@@ -108,7 +108,7 @@ The **Season** filter is the place to look at another year. While it is set to y
 When the Season filter is set to exactly one season that has a ready snapshot (**Season is**, **contains any**, or **last attended is** that season), **Profile answers as of** appears under that row:
 
 - **Today** - current profile answers (the default whenever you change the season)
-- **`{Season} close`** - answers from that season's snapshot (or **`{Season} frozen`** when the season was frozen early while still active)
+- **`{Season} close`** - answers from that season's snapshot (or **`{Season} frozen`** when the season was frozen early while still active). Encrypted profile text answers (for example salary fields your camp marked encrypted) show in the snapshot the same way they do for Today.
 
 **Profile answers as of** stays available when you also keep **Season is not** rows or empty Season rows beside that picked season. Those **is not** and empty rows are ignored for the as-of choice (they always use today's answers). You can add the same field more than once (for example three Season rows); each extra copy is its own filter row on reports and on email, SMS, and form Recipients.
 
@@ -309,7 +309,7 @@ These actions always use the **current report matches**, so your filters control
 
 #### Print address labels
 
-From report results, select **Labels** to open the labels modal. On Campium 5.0, Labels follow the table's current sort and search order (the same people and order you see on screen).
+From report results, select **Labels** to open the labels modal. On Campium 5.0, Labels follow the table's current sort and search order (the same people and order you see on screen). When Filter or search narrows the table, the control can read **Labels (N shown)**.
 
 1. Set **Label Type** to **Address Labels** (the default).
 2. Under **Name on Label**, choose whose name prints on the first line:

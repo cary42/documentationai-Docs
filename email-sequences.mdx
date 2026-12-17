@@ -26,10 +26,10 @@ For one-off or scheduled blasts, use [Mass Emails](/mass-emails). For messages C
 ## Open the list
 
 1. Go to **Leads → Lead Sequences** when Campium CRM is on, or **Communications → Sequences** when it is not.
-2. The page title is **Sequences**. Subtitle: **Emails Campium sends for you on a schedule**.
+2. The page title is **Sequences**. Subtitle on Campium 5.0: **Emails and texts Campium sends for you on a schedule** (classic still reads **Emails Campium sends for you on a schedule**).
 3. Click **New Sequence**, or open an existing row by its name.
 
-The list panel **Your sequences** shows columns **Sequence**, **Starts when**, **Status**, **Emails**, **In progress**, and **Sent**. Use **Archived** (or **Back to your sequences**) to switch views. When a sequence has a future **Start date**, the row can show a badge such as **Starts Dec 1**.
+The list panel **Your sequences** shows columns **Sequence**, **Starts when**, **Status**, **Messages** (Campium 5.0; classic still labels this **Emails**), **In progress**, and **Sent**. Use **Archived** (or **Back to your sequences**) to switch views. When a sequence has a future **Start date**, the row can show a badge such as **Starts Dec 1**.
 
 Each row has a first-column **Actions** menu (the more icon): **Copy** (opens the sequence with the copy flow), **Archive** / **Unarchive**, and **Delete** when the sequence was never turned on. Archive confirms with **Yes, archive it**. Delete confirms with **Yes, delete it**.
 
@@ -55,7 +55,7 @@ The sequence page uses tabs:
 
 | Tab | What it is for |
 | --- | --- |
-| **Emails (N)** | Write and edit each email or text step in place |
+| **Messages (N)** or **Emails (N)** | Write and edit each email or text step in place. On Campium 5.0 the tab is **Messages (N)** when the sequence has a text step; otherwise **Emails (N)**. Classic always uses **Emails**. |
 | **People (N)** | Who is enrolled, their status, and **Remove from sequence** |
 | **Sent** | What the sequence has already sent |
 | **Settings** | Name, description, sessions (for session sequences), stop on reply |
@@ -64,9 +64,9 @@ Status badges: **Draft**, **Active**, **Paused**, **Archived**.
 
 The bottom bar shows what the status means, then actions such as **Copy to another season** (session sequences) or **Make a copy**, **Archive** / **Restore**, **Pause**, **Turn On**, or **Resume**.
 
-### Emails tab
+### Messages / Emails tab
 
-Each step is a card with its timing, optional **Only** badge naming one session, subject (emails) or message (texts), and a preview. Email cards that have already sent show a line such as **N sent · N opened · N clicked** (people, not scanners). Click **N clicked** to open the **People** tab filtered to people who clicked a link in that email. Text cards show a **Text** badge and a sent count such as **N sent** (no opens or clicks). On a closed email card, **Send test to me** sits next to **Edit** so you can send yourself a copy without opening the editor. Use **Edit** to change a step, or **Add Email** / **Add Text** under the list.
+Each step is a card with its timing, optional **Only** badge naming one session, subject (emails) or message (texts), and a preview. Email cards that have already sent show a line such as **N sent · N opened · N clicked** (people, not scanners). Click **N clicked** to open the **People** tab filtered to people who clicked a link in that email. Text cards show a **Text** badge and a sent count such as **N sent** (no opens or clicks). On Campium 5.0 a text card (and the text editor) can also show how many people in the sequence can get texts now, such as **38 of 120 people in this sequence can get texts now (a cell phone and a yes to texts).** Empty enrollments can say **No one is in this sequence right now.** On a closed email card, **Send test to me** sits next to **Edit** so you can send yourself a copy without opening the editor. Use **Edit** to change a step, or **Add Email** / **Add Text** under the list.
 
 **Add Text** needs [Campium CRM](/leads) and your camp's own texting number under **Communications → SMS**. Without CRM, the control explains that text steps are part of Campium CRM. Without a camp number, it asks you to set up your text number first. See [SMS](/sms).
 
@@ -84,11 +84,11 @@ When you edit:
 - When Import HTML leaves merge tags Campium does not recognize, a panel titled **Match the merge tags from your old email** lists each leftover tag. Helper text: **These are not Campium fields. Pick a field for each one. A tag you leave as written goes out exactly as typed.** For each tag, choose **Leave as written**, **Remove it**, or a Campium merge field / profile field, then **Replace tags** or **Not now**. Sequence imports map first and last name tags to `{first_name}` and `{last_name}` for the person in the sequence.
 - In the email message toolbar, **Insert button** places a styled link button (**Button label**, **Link URL**, **Button color**, then confirm **Insert button**), matching [Mass Emails](/mass-emails#insert-button).
 - Next to **Message** on an email, **AI Rewrite** opens rewrite styles, then **Original** vs **Rewritten**. Choose **Use This Text** or cancel. It does not save until you click **Save Email**. A failed rewrite leaves the body unchanged with **The AI rewrite could not finish just now, so nothing was changed. Please try again in a moment.** Oversized pasted formatting can offer **Clean formatting and try again**. See [Mass Emails: AI Rewrite](/mass-emails#ai-rewrite).
-- For a **text** step: **Text message** (plain text). Helper: texts go from your camp's text number, between 9am and 8pm camp time, only to people who said yes to texts. A live counter shows length and how many SMS segments the message uses. Closed cards can say **Sends as N texts, from your camp's number…**. Save with **Save Text**.
+- For a **text** step: **Text message** (plain text). Helper: texts go from your camp's text number, between 9am and 8pm camp time, only to people who said yes to texts. A live counter shows length and how many SMS segments the message uses. Closed cards can say **Sends as N texts, from your camp's number…**. Save with **Save Text** (toast: **Text saved.**). Delete toast: **Text deleted.** Emails still use **Save Email** / **Email saved.** / **Email deleted.**
 - **Preview as…** opens **Preview as**. Pick a person to fill merge fields. Badges can read **Blank**, **Not a field**, or **Filled**. Leftover tags from another email tool show as **Not a field**. A line such as **Filled in for** that person appears above the preview. Unsaved edits note that **Send test** still uses the saved version. **Send test to me** asks you to confirm first when the saved email still has unrecognized merge tags. A text test confirms before it goes to your cell phone.
 - **Send test to me**, **Cancel**, **Save Email** or **Save Text**, or **Delete**. Leaving with unsaved edits asks **Discard your changes to this email?** (**Yes, discard** / **Keep editing**).
 
-The side column **How it runs** shows **Starts when**, **Sessions** (or **Pick sessions**), **Sends at** (**9am your time**), **Replies go to**, and **Stop when they reply**. **Progress** counts link into the **People** tab. **Merge fields** insert tags such as `{first_name}`, `{campers}`, `{session_name}`, `{session_start_date}`, `{session_end_date}`, `{days_until_session}`, `{agency_name}` (your camp's name), and `{magic_login}` where you are typing. On **Left sessions in the cart** sequences, also use `{cart_sessions}` (**Sessions in the cart**: up to three session names, then "and N more").
+The side column **How it runs** shows **Starts when**, **Sessions** (or **Pick sessions**), **Sends at** (**9am your time**), **Replies go to**, and **Stop when they reply**. **Progress** counts link into the **People** tab. **Merge fields** insert tags such as `{first_name}`, `{campers}`, `{session_name}`, `{session_start_date}`, `{session_end_date}`, `{days_until_session}`, `{agency_name}` (your camp's name), and `{magic_login}` where you are typing. On **Left sessions in the cart** sequences, also use `{cart_sessions}` (**Sessions in the cart**: up to three session names, then "and N more"). While a text step is open (or on a text-only sequence with no step open), **Merge fields** hides `[logo]`.
 
 Under **Merge fields**, **Profile fields** lets you insert a custom profile answer. Placeholder: **Pick a profile field**. Fields are grouped for the person in the sequence, **Family**, **Guardian 1**, and **Guardian 2**. The value fills in the subject and message when that person has answered the field, and stays blank when they have not.
 
