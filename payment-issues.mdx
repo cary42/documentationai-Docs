@@ -101,7 +101,7 @@ Some links may open in a new browser tab. If that happens, keep the dashboard op
 
 On the **Payment Issues** card (classic dashboard, Campium 5.0, and the mobile Money list), each row can show **Hide this row (only for you)**. That hides the row for your login only. Other staff still see it. On Campium 5.0, a toast can read **Jamie Chen hidden for you.** (using that family's name) with **Undo**.
 
-When you have hidden rows, use **Show hidden rows (N)** to bring them back into view, or **Hide hidden rows** to tuck them away again. Use **Show this row again** on a hidden row to unhide that one.
+When you have hidden rows, use **Show hidden rows (N)** to bring them back into view, or **Hide hidden rows** to tuck them away again. Use **Show this row again** on a hidden row to unhide that one. When a hidden row's count grows after you hid it, **Show hidden rows** can show a red **N new** badge so you know something changed. On the mobile Money list, a hidden row that grew can come back into view on its own.
 
 ## Numbers on the right
 
@@ -140,6 +140,8 @@ At the bottom of the Payment Issues card, you may see the checkbox for **Email m
 When the checkbox is on, CampiumDB sends a payment health digest ahead of upcoming automatic charges. The digest is designed to surface families who may have trouble when the next charge runs.
 
 The reminders are sent when the next charge is 10 days away and again when it is 5 days away. When relevant, the digest can also summarize open ACH returns or rejects, families who owe a balance but do not have a primary payment method on file, and a section titled **Charges in the next 30 days that will fail as scheduled** (expired cards, cards that expire before the charge within 45 days, or no method on file).
+
+Sections for rows you hid on the **Payment Issues** card (upcoming charge issues, no primary method, charges that will fail, and open ACH returns) stay out of your digest. If every section is hidden for you, Campium skips that digest email.
 
 Families can also get a separate email asking them to update a payment method before a scheduled charge that would fail. Subject: **Update your payment method before your next payment**. CTA: **Update Payment Details**. That email uses the same send switch as the payment decline email, covers charges up to 14 days ahead (and locked rows with no method), and sends at most once per family every 14 days. It is not an editable Automated Emails template.
 
