@@ -92,17 +92,21 @@ On a form's row **Actions** menu, choose **Copy** to duplicate the form. Follow-
   </Step>
 
   <Step title="Start a new form" icon="plus" title-type="p">
-    - Click the **New Form** button at the top of the list.
-    - Enter a **Form Name**, choose a season under **Select Season**, and pick a **Form Type**. In this dialog the types read **Registration (with sessions for sale)**, **Standard (No Products for Purchase)**, and **Upload a File**. In the editor they read **Registration, sells sessions**, **Standard, nothing to buy**, and **Upload a file**.
-    - Choose **Who fills it out?**: **Campers and families** (default) or **Staff**. For **Staff**, Campium also asks **Is this your main staff registration form?** (**Yes** / **No**). Helper: **Yes adds staff to this season when you hire them. Choose No for references or extra forms.** The same questions appear when you create a form from Guided Season Setup.
+    - Click the **New Form** button at the top of the list. The dialog title is **New Form**.
+    - **Step 1 of 2**: Enter a **Form Name**, choose a season under **Select Season**, and pick a **Form Type**. In this dialog the types read **Registration (with sessions for sale)**, **Standard (No Products for Purchase)**, and **Upload a File**. In the editor they read **Registration, sells sessions**, **Standard, nothing to buy**, and **Upload a file**.
     - When the form name looks like an immunization form (for example it contains "immunization" or "immunisation"), Campium offers **Include our immunization form?** Parents download Campium's blank fillable PDF, take it to their doctor, and upload the completed copy. Checking it sets **Form Type** to **Upload a File**. Use **Preview the form** to open the PDF. The same offer appears when you create a form from Guided Season Setup.
-    - Or click **Import from a PDF** to create the form and open the packet import flow. Helper text: **Import from a PDF: upload the registration packet you send families, and we turn it into this form's questions for you. You check every question before anything is added.** See [Import from a PDF](#import-from-a-pdf).
+    - Or click **Import from a PDF** to create the form and open the packet import flow after step 2. Helper text: **Import from a PDF: upload the registration packet you send families, and we turn it into this form's questions for you. You check every question before anything is added.** See [Import from a PDF](#import-from-a-pdf).
+    - Click **Next** (or finish step 1 with **Import from a PDF** still selected so step 2 ends on **Create and import**).
 
-    <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/forms-new-form-dialog.png" width="1024" height="1056" alt="The New Form dialog with Form Name, Select Season, Form Type, Who fills it out, and the Cancel, Import from a PDF, and Create buttons" />
+    <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/forms-new-form-dialog.png" width="1024" height="1056" alt="The New Form dialog with Form Name, Select Season, Form Type, and the Cancel, Import from a PDF, and Next buttons" />
 
-    - Click **Create**. Campium creates the form and opens the form editor with the **Settings** tab active (unless you chose **Import from a PDF**).
+    - **Step 2 of 2**: Choose **Who is this form for?** Person-type chips match your camp (for example **Campers**, **Staff**, **Guardians**). Helper: **This is who the form is about. A parent can still log in and complete it for a camper.** On a **Registration** form, the chips follow **Admin → Site Settings → Basic → Session signup user types**. Adding **Guardians** can ask **Will guardians be attending these sessions?** (**Yes, they attend** / **No**). For **Staff**, Campium also asks **Is this your main staff registration form?** (**Yes** / **No**). Helper: **Yes adds staff to this season when you hire them. Choose No for references or extra forms.**
+    - Then choose **Who can open it?**: **Everyone** (help: **Open to every active, inactive, and pending person of the types above.**) or **Only certain people** (filters open after you create the form). A summary line under the choices confirms what you picked.
+    - Click **Create** (or **Create and import**). Use **Back** to return to step 1. When you chose **Only certain people**, Campium can show **Form created. Choose who can open it, then open the form.** then **Open the form**, with filter title **Only people who match**. Otherwise it opens the form editor with the **Settings** tab active (unless you are importing a PDF).
 
-    The editor shows additional tabs such as **Recipients**, **Questions**, and **Responses**, and may show **Products Layout** depending on the Form Type. A new camper registration form seeds **Camper Information** and **Guardian One Information** questions as required, and **Guardian Two Information** as optional.
+    The same two-step **New Form** / **New form** flow appears from Guided Season Setup and from the Staff Hub setup wizard (**Make a staff application** preselects **Standard** and **Staff**). See [Staff Hub](/staff-hub#set-up-step-by-step-campium-50).
+
+    The editor shows additional tabs such as **Recipients**, **Questions**, and **Responses**, and may show **Products Layout** depending on the Form Type. A new camper registration form seeds **Camper Information** and **Guardian One Information** questions as required, and **Guardian Two Information** as optional. You can still change who the form is for and who can open it later on **Recipients**.
   </Step>
 
   <Step title="Complete required Settings fields" icon="settings" title-type="p">
