@@ -71,15 +71,15 @@ Use these steps to send a new email to a group of families or users.
 
     - From **Communications → Mass Emails**, click **New email**.
 
-    - If your camp already has email templates, Campium opens **New email** and asks how to start:
+    - Campium opens **New email** and asks how to start:
       - **Blank email** - open an empty draft.
-      - **Start from a template** - pick a template (**Choose a template**), then **Create email**.
-      - The template list can show **Your recent templates** (up to three you last started from) above **All templates**.
+      - **Start from a template** - pick from **Your recent templates**, **Your templates**, and **Starter designs**, then **Create email**.
+      - Use **Preview templates** to open a dialog titled **Preview templates** (description: **Merge fields fill in for each recipient when you send.**). Pick a design on the left, review it on the right, then **Use this template**.
       - After you pick one, a preview shows its subject and the first lines of the message (or **No subject** / **This template has no message yet.**).
       - **Cancel** closes the dialog without creating a draft.
       - If you pick **Start from a template** without choosing one, Campium warns **Choose a template, or pick Blank.**
       - If that template cannot load, Campium opens a blank draft and warns **That template couldn't be loaded. You're starting from a blank email.**
-    - If you have no templates yet, **New email** opens a blank draft right away.
+    - News for Portal does not offer starter designs in its start dialog.
 
     - The email composer opens on the **Settings** tab with a new Draft.
 
@@ -293,7 +293,9 @@ You can also start from a template when you click **New email** (see [Create and
 
 Click **Library** beside the dropdown to open **Template Library** (*Click a template to use it.*) and pick one with **Use**.
 
-Campium also provides starter full-design templates you can insert the same way once they are available for your camp, including **Monthly Newsletter**, **Registration Is Open**, **Deadline Reminder**, **Event Invitation**, **Season Recap**, **Director's Letter**, **Fundraising Appeal**, **You're Registered**, **Opening Day**, **Forms Still Needed**, **Refer a Friend**, and **Now Hiring**. See [Email Templates](/email-templates).
+Campium also provides starter full-design templates you can insert the same way once they are available for your camp, including **Monthly Newsletter**, **Registration Is Open**, **Deadline Reminder**, **Event Invitation**, **Season Recap**, **Director's Letter**, **Fundraising Appeal**, **You're Registered**, **Opening Day**, **Forms Still Needed**, **Refer a Friend**, and **Now Hiring**. Starting from a Campium starter fills portal, forms, register, and re-enroll links with your camp's portal addresses and swaps sample season text (such as Summer 2027) for your current season. If a sample link is still in the message when you send, schedule, turn on auto-send, or save a sequence step, Campium blocks the action with **Replace the sample link (URL) with your own web address before you send.** (or the plural form for two or more).
+
+On **Forms Still Needed**, use Insert merge field **Forms still needed (this person's open forms)** so each recipient sees their own open forms (or **Every form is done. Thank you!**). See [Email Templates](/email-templates).
 
 ### Import HTML
 
@@ -311,7 +313,7 @@ When the body already has a full design (from **Import HTML**, a starter templat
 
 ### Picture and Use camp logo
 
-In the email body toolbar, open **Picture** to add an image. Choose **Upload a picture**, or **Use camp logo** when your camp has a logo under **Admin → Business Info & Logo**. **Use camp logo** inserts that logo in one click (also available when you edit a footer picture). Drag a corner handle to resize while keeping proportions; **Center** and **Align right** place the picture in the line.
+In the email body toolbar, open **Picture** to add an image. Choose **Upload a picture**, or **Use camp logo** when your camp has a logo under **Admin → Business Info & Logo**. **Use camp logo** inserts that logo in one click (also available when you edit a footer picture) and uses your camp name as the picture description. For any picture, fill **Picture description** (placeholder **What the picture shows**) so screen readers and blocked images still have a short description. Drag a corner handle to resize while keeping proportions; **Center** and **Align right** place the picture in the line.
 
 ### Save as template
 
@@ -553,13 +555,21 @@ Use the **Logs** tab and the **Opens / Sends** column on the list page to decide
 
 Use attachments to share schedules, forms, or flyers.
 
-- Supported file types:
+- Supported file types (hint: **PDF, image, Office, text or video file, up to 10MB**):
 
-  - JPG, PNG, or GIF images.
+  - JPG, PNG, GIF, WebP, or HEIC images.
 
   - PDFs for documents, forms, and handouts.
 
-  - QuickTime videos for short clips.
+  - Word, Excel, PowerPoint, CSV, plain text, or RTF.
+
+  - MP4 or QuickTime videos for short clips.
+
+- When a file type cannot be attached, Campium explains why instead of graying the file out with no message:
+
+  - Apple **Pages** / **Numbers** / **Keynote**: export to PDF in that app, then attach the PDF.
+  - Google **Docs** / **Sheets** / **Slides** shortcuts: open in Google, **File → Download → PDF**, then attach the PDF.
+  - Other unsupported types: **cannot be attached. Attach a PDF, image, Office, text or video file.**
 
 - Size limit:
 

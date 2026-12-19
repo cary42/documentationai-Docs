@@ -7,7 +7,7 @@ description: Review deposit batches, summary totals, estimated bank deposit date
 
 The Deposit Summary report shows your payments in two parts:
 
-- **Pending cash and check payments** - individual payments that are ready to be deposited but are not in a deposit yet.
+- **Pending cash, check and Zelle payments** - individual payments that are ready to be deposited but are not in a deposit yet.
 
 - **Deposit summary** - existing deposit batches, each with a total and, on Payabli and Finix, the fees and net amount.
 
@@ -21,14 +21,14 @@ Use this report to reconcile check and cash activity, group payments into deposi
 
 The page contains two main areas:
 
-- **Pending cash and check payments**\
+- **Pending cash, check and Zelle payments**\
   A **collapsed card** that lists check, cash, and manual adjustment payments that **are not in any deposit yet**, with a count badge beside the heading. Click the heading or **Show payment list** to expand it. The card appears only when at least one payment is waiting, and it is hidden in the **All transactions** view. When the canteen module is on, eligible canteen payments are included too.
 
 - **Deposit summary**\
   Shows deposits that have already been grouped and sent through your normal processing. Each row is one deposit, with the total amount and, on Payabli and Finix, the fees and net amount.
 
 <Callout kind="info" collapsed="false">
-  The **Pending cash and check payments** card holds money you still need to group into a deposit. The **Deposit summary** table is your history of deposits to match against bank and processor reports.
+  The **Pending cash, check and Zelle payments** card holds money you still need to group into a deposit. The **Deposit summary** table is your history of deposits to match against bank and processor reports.
 </Callout>
 
 ### Switch between By-batch and All-transactions views
@@ -70,7 +70,7 @@ Choose the dates with the date range picker at the top of the page.
 
 - The **date range applies only to the Deposit summary table** (batched deposits).
 
-- The **Pending cash and check payments card always shows every payment that is not yet in a deposit**, no matter which dates you choose.
+- The **Pending cash, check and Zelle payments** card always shows every payment that is not yet in a deposit, no matter which dates you choose.
 
 - The range defaults to the current month. After you pick a range, Campium keeps it for the rest of your session.
 
@@ -79,18 +79,18 @@ Choose the dates with the date range picker at the top of the page.
 </Callout>
 
 <Callout kind="info" collapsed="false">
-  The **Pending cash and check payments** list is **independent of the date range**. It always shows the check, cash, and manual adjustment payments that are not yet grouped into a deposit.
+  The **Pending cash, check and Zelle payments** list is **independent of the date range**. It always shows the check, cash, Zelle, and manual adjustment payments that are not yet grouped into a deposit.
 </Callout>
 
-## Columns in the Pending cash and check payments table
+## Columns in the Pending cash, check and Zelle payments table
 
-The **Pending cash and check payments** table shows individual payments that can be added to a deposit.
+The **Pending cash, check and Zelle payments** table shows individual payments that can be added to a deposit.
 
 - **Select** - Checkbox for choosing which payments go into a new deposit. The **Toggle All** link above the table selects or clears every checkbox.
 
 - **Date Entered** - The date and time the payment was recorded in Campium, not when money moved between banks.
 
-- **Type** - The payment method: **Check**, **Cash**, or **Manual Adjustment**.
+- **Type** - The payment method: **Check**, **Cash**, **Zelle**, or **Manual Adjustment**.
 
 - **Name** - The name attached to the payment, such as the payer, family, or account holder.
 
@@ -296,29 +296,29 @@ Open the Deposit Summary from **Financials** to reconcile deposits.
 
     - Check that deposit totals, and the fees and net amounts when shown, look right for the period.
 
-    - Expand **Pending cash and check payments** to see which payments are **not yet included** in any deposit.
+    - Expand **Pending cash, check and Zelle payments** to see which payments are **not yet included** in any deposit.
   </Step>
 </Steps>
 
 When the page updates successfully, you see:
 
-- A **Pending cash and check payments** card with the check, cash, and manual adjustment payments that still need to be grouped into deposits (when there are any).
+- A **Pending cash, check and Zelle payments** card with the check, cash, Zelle, and manual adjustment payments that still need to be grouped into deposits (when there are any).
 
 - A **Deposit summary** table listing deposits whose payments were entered within your chosen date range.
 
 ## Create a deposit from new payments
 
-Use the **Pending cash and check payments** table to group selected payments into a deposit and give it the date you deposit the funds.
+Use the **Pending cash, check and Zelle payments** table to group selected payments into a deposit and give it the date you deposit the funds.
 
 <Steps>
   <Step title="Select payments to include" icon="check-circle" title-type="p">
-    - Expand **Pending cash and check payments** and use the checkboxes to select the payments you want to include.
+    - Expand **Pending cash, check and Zelle payments** and use the checkboxes to select the payments you want to include.
 
     - Click **Toggle All** above the table to select or clear all listed payments.
 
     - Check the count and total beside **Create Deposit #** (for example **3 selected, $85.00**) to confirm it matches what you expect to deposit.
 
-    <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/deposit-summary-pending.png" width="1984" height="944" alt="The expanded Pending cash and check payments card with three payments ticked and the Create Deposit # button in the footer" />
+    <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/deposit-summary-pending.png" width="1984" height="944" alt="The expanded Pending cash, check and Zelle payments card with three payments ticked and the Create Deposit # button in the footer" />
   </Step>
 
   <Step title="Open the Create Deposit window" icon="play-circle" title-type="p">
@@ -338,7 +338,7 @@ Use the **Pending cash and check payments** table to group selected payments int
   <Step title="Understand what happens to the payments" icon="info" title-type="p">
     - Campium groups the selected payments into deposits by type: cash and checks go into one deposit, and manual adjustments into another.
 
-    - Each payment is now part of a deposit and no longer appears under **Pending cash and check payments**.
+    - Each payment is now part of a deposit and no longer appears under **Pending cash, check and Zelle payments**.
 
     - The deposits will appear in the **Deposit summary** section once they move through your normal processing and receive a batch number.
   </Step>
@@ -346,7 +346,7 @@ Use the **Pending cash and check payments** table to group selected payments int
   <Step title="Return to the Deposit Summary" icon="arrow-right" title-type="p">
     - The window closes and you stay on the **Deposit Summary** page.
 
-    - The payments you grouped no longer appear under **Pending cash and check payments**, and show in deposit views as processing continues.
+    - The payments you grouped no longer appear under **Pending cash, check and Zelle payments**, and show in deposit views as processing continues.
   </Step>
 </Steps>
 
