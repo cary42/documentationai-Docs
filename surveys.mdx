@@ -1,0 +1,102 @@
+---
+title: "Surveys"
+description: "Turn on the Surveys add-on, send end-of-season family and staff surveys, edit questions, and read scores and comments."
+---
+
+**Surveys** asks families and the staff you hired how the season went, then adds up scores, a recommendation score, and comments for you.
+
+You need the Communication module and the **Manage Forms** permission (under **Communication** on **Admin → Roles & Permissions**). Without that permission, the page shows **You don't have access to Surveys**.
+
+Surveys runs on Campium 5.0. Opening **Communications → Surveys** from classic CampiumDB takes you there.
+
+## Surveys add-on
+
+Surveys is a paid add-on at **$99 a year**. Camps whose yearly Campium contract is **$3,600** or more get Surveys included at no extra charge.
+
+Without the add-on, **Communications → Surveys** still opens. You see a locked preview titled **Find out how your summer really went**, with sample results under **Your season results** / **Sample data**, and the add-on card to turn Surveys on. An admin can buy it from that card or from **Admin → Site Settings → Modules** on the **Surveys** card (description: **End-of-season surveys for families and for the staff you hired…**). Use **Open Surveys** on that card to return to the list. Mutations stay blocked until Surveys is on: **Add Surveys first, in Site Settings > Modules.**
+
+Turning Surveys off stops new invites and answers. Your questions and answers stay saved.
+
+See [Site Settings](/settings) and [Billing](/billing).
+
+## Open Surveys
+
+1. Open **Communications → Surveys**.
+2. Use **Families** or **Staff** at the top to switch which list you see.
+3. Each row shows the **Season**, whether a survey is set up, how it opens (**Whole season**, **N session(s)**, or **Not set up**), **Responses**, and **Recommendation**.
+4. Click a season name to open that season's survey.
+
+## Family survey
+
+### Turn it on
+
+1. Open a season under **Families**.
+2. On **Settings**, click **Turn on the survey**. The season needs an end date first.
+3. By default it goes out the day after the season ends and stays open for **21 days**. You can change the dates after it is on.
+
+### Who gets a survey
+
+Under **Who gets a survey**, choose:
+
+- **One survey for the season** - every enrolled child gets one survey for the whole season.
+- **A survey for each session** - pick sessions under **Sessions**, then **Save**. Each session survey opens the day after that session ends. Use **Edit** on a session row for its own questions, or keep **Season questions**.
+
+Staff surveys never use per-session mode.
+
+### Questions
+
+Under **Questions** (or **Season questions** / **Questions for this session**):
+
+1. Click **Add question**, pick a type, and write the prompt.
+2. Types include **Score, 1 to 5**, **Score, 1 to 10**, **Recommendation, 0 to 10**, **Choose one**, **Dropdown**, **Choose many**, **Yes or no**, **Short answer**, and **Long answer**.
+3. Mark **Required** when you need an answer. Use **Remove this question** when you do not need one.
+4. Click **Save questions**. **Undo changes** drops unsaved edits.
+
+Once someone has answered a question, its type stays locked.
+
+### Anonymous answers
+
+Check **Let families answer anonymously**. Families see a **Keep my answers anonymous** box. You still see scores and comments; those rows show as **Anonymous**.
+
+### Invite email and dates
+
+1. Under **Invite families**, click **Edit email** to open **Invite email**.
+2. Set **Subject** and **Message**. Tags such as `{child}`, `{camp}`, and `{close_date}` fill in when you send. A **Fill out the survey** button is always added.
+3. Use **Preview**, **Use the default**, then **Save**.
+4. Set **Survey goes out** and **Closes**, then **Save dates**.
+5. Once the survey is open, click **Invite families** to email everyone not invited yet. Confirm **Send N invite(s) now?** with **Send invites**. Families also get the invite on the open day, and a reminder later if they have not answered (subject prefixed **Reminder:**).
+
+### Results
+
+Open the **Results** tab.
+
+- Tiles: **Responses**, **Recommendation score** (promoters 9-10, passives 7-8, detractors 0-6), and **Overall**.
+- **Scores at a glance**, yes/no lines such as **Said yes:** plus the prompt, and **Comments** (**Show all N** / **Show fewer**).
+- On a whole-season family survey, filter by **Session** (**All sessions** or a session name).
+- **Download CSV** saves `family-survey.csv`.
+- Click a score bar to see who answered. Anonymous rows stay unnamed.
+
+## Staff survey
+
+1. On **Communications → Surveys**, switch to **Staff**, then open a season.
+2. Click **Turn on the staff survey**. Everyone with that season on their **Staff Season** can answer. Staff surveys are whole season only (no session picker on **Results**).
+3. Edit questions the same way as the family survey. Use **Let staff answer anonymously** when you want the same anonymous option for staff.
+4. Under **Invite staff**, click **Edit email** to open **Staff invite email**. Tags include `{name}`, `{camp}`, and `{close_date}`. Default subject: **How was your summer at {camp}?**
+5. Use **Invite staff** once the survey is open. Confirm with **Send invites**.
+6. On **Results**, review scores and comments, then **Download CSV** (`staff-survey.csv`). There is no session filter for staff.
+
+## What families and staff see
+
+On the parent or staff portal home, an open survey shows **Start** or **Update**, with **Open through** the close date (or **Complete** when finished).
+
+- Family title examples: **Survey for** the child's name.
+- Staff title: **Staff survey**.
+- They can check **Keep my answers anonymous** when you allow it.
+- **Save survey** stores answers. Success: **Saved. Thank you. You can update this until it closes.** After the close date: **This survey is closed.**
+
+## Related pages
+
+- [Forms](/forms) for registration and standard forms (separate from Surveys)
+- [Site Settings](/settings) for the Modules card
+- [Billing](/billing) for add-on invoices
+- [Roles & Permissions](/roles-and-permissions) for **Manage Forms**

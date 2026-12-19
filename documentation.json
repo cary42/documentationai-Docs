@@ -629,6 +629,11 @@
                 "icon": "lucide-mail"
               },
               {
+                "title": "Surveys",
+                "path": "surveys",
+                "icon": "clipboard-list"
+              },
+              {
                 "title": "Sequences",
                 "path": "email-sequences",
                 "icon": "list-ordered"
