@@ -123,12 +123,14 @@ When you click **Send Email**:
 - The modal loads your camp's **ACH payment returned** wording from [Automated Emails](/automated-emails#payments).
 - Edit **Subject** and **Message**. Helper: **You can change any of the wording before you send it.**
 - While the wording loads, the modal can show **Loading the email...**
-- Click **Send Email**.
+- First send on Campium 5.0: confirm **Send this email to** the name **?** then **Send email**.
+- If you already emailed this return, Campium 5.0 shows a muted line such as **Emailed Dec 18 by Pat Lee** under the mail control (including on **Dismissed**), and asks **Email** the name **about this return again?** with **Send again**. Classic still uses **Send Email** without that line or repeat ask.
+- Each send updates **Last contact** as **ACH return email** and appears on [Scheduled Payment Email Log](/system-report-scheduled-payment-email-log) under **All Types** as **ACH Returned**.
 
 Sending the email does **not** remove or hide the row. The return stays visible until it is covered and settled (auto-dismiss) or you click **Dismiss**.
 
 <Callout kind="info" collapsed="false">
-  Use Send Email as many times as needed for follow-up. Dismiss is a separate action so you keep a clear separation between communication attempts and final resolution.
+  You can send again for follow-up. On Campium 5.0, Campium asks before a repeat send. Dismiss is a separate action so you keep a clear separation between communication attempts and final resolution.
 </Callout>
 
 ### Dismiss
