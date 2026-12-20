@@ -50,14 +50,20 @@ Printed health charts include a **Documents on file** section with names and dat
 
 ### Review a parent upload (Campium 5.0)
 
-Family uploads need a quick look before you treat them as done. Staff uploads count as reviewed when you save them.
+Family uploads need a quick look before you treat them as done. Staff uploads count as reviewed when you save them. Review is Campium 5.0 only (classic has no review dialog).
 
 On the chart **Documents** card, the profile Health **Documents** window, or the Health Center **Documents** tab:
 
-1. Find a file with the **Not reviewed** badge.
-2. Click **Mark reviewed**. The dialog title is **Mark as reviewed**. Optionally fill **Review note (optional)**, then **Mark reviewed**. Toast: **Marked reviewed.**
-3. A reviewed file shows **Reviewed** and a line such as **Reviewed** the date **by** the staff name **:** the note.
-4. Use **Mark not reviewed** if you need to put it back. Toast: **Marked not reviewed.**
+1. Find a file with the **Not reviewed** badge (or **Needs a new copy** when you already asked for one).
+2. Click **Mark reviewed**. The dialog title is **Review document**.
+3. Choose **Reviewed** or **Needs a new copy**.
+   - **Reviewed**: optional **Review note**, and optionally check **Let the family know** (off by default; helper: **Emails the guardians that you reviewed it, with your note.**). Primary button: **Mark reviewed**. Toast: **Marked reviewed.** or **Marked reviewed. Emailed the family.**
+   - **Needs a new copy**: helper **Stays Not reviewed. The family gets an email with your note and sees it on their Documents page.** Fill **What should the family send?** (required; placeholder example: blurry photo). Primary button: **Ask for a new copy**. Toast: **Asked the family for a new copy. Emailed the family.** The badge becomes **Needs a new copy** and still counts as waiting. Line: **New copy asked for by** the staff name **:** the note.
+4. If no guardian has a usable email: **Marked reviewed, but no guardian has an email we can use, so nobody was emailed.** (or the same wording for a new-copy ask).
+5. A reviewed file shows **Reviewed** and a line such as **Reviewed** the date **by** the staff name **:** the note.
+6. Use **Mark not reviewed** if you need to put it back. Toast: **Marked not reviewed.**
+
+Emails go to Guardian 1 and Guardian 2 for a camper when they still receive transactional email. Subjects name the camper and document type (for example **Sam's Physical exam was reviewed** or **Please send a new copy of Sam's Physical exam**).
 
 ### Health Center Documents tab (Campium 5.0)
 
@@ -92,7 +98,7 @@ Families need the portal **Health Center** button (Medication Module and/or Heal
 4. Click **Upload a document**. Choose type, optional note, **Which medications is this for?**, and the file. Helper text covers physicals and allergy plans, plus **PDF, JPG, PNG or iPhone photo, up to 15 MB.**
 5. Use **Upload** or **Cancel**.
 
-Parents see their own uploads and staff uploads marked **Show to parents**. Camp uploads can show **Added by camp**. Parents can **Download** and can **Remove** only their own uploads.
+Parents see their own uploads and staff uploads marked **Show to parents**. Camp uploads can show **Added by camp**. Parents can **Download** and can **Remove** only their own uploads. When you ask for a new copy, the family **Documents** tab shows **The camp needs a new copy:** plus your note.
 
 On the **Medications** tab, a paperclip count links to Documents. When adding or editing a medication, **Attach a document (optional)** can include a doctor's order or a photo of the prescription label.
 
