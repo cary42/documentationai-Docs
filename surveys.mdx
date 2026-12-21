@@ -13,7 +13,7 @@ Surveys runs on Campium 5.0. Opening **Communications → Surveys** from classic
 
 Surveys is a paid add-on at **$99 a year**. Camps whose yearly Campium contract is **$3,600** or more get Surveys included at no extra charge.
 
-Without the add-on, **Communications → Surveys** still opens. You see a locked preview titled **Find out how your summer really went**, with sample results under **Your season results** / **Sample data**, and the add-on card to turn Surveys on. An admin can buy it from that card or from **Admin → Site Settings → Modules** on the **Surveys** card (description: **End-of-season surveys for families and for the staff you hired…**). Use **Open Surveys** on that card to return to the list. Mutations stay blocked until Surveys is on: **Add Surveys first, in Site Settings > Modules.**
+Without the add-on, **Communications → Surveys** still opens. You see a locked preview titled **Find out how your summer really went**, with sample results under **Your season results** / **Sample data** (including recommendation scores, **Not answered yet**, **Said yes**, **Low scores (0-6)**, and **Comments**), and the add-on card to turn Surveys on. An admin can buy it from that card or from **Admin → Site Settings → Modules** on the **Surveys** card (description: **End-of-season surveys for families and for the staff you hired…**). Use **Open Surveys** on that card to return to the list. Mutations stay blocked until Surveys is on: **Add Surveys first, in Site Settings > Modules.**
 
 Turning Surveys off stops new invites and answers. Your questions and answers stay saved.
 
@@ -42,7 +42,7 @@ See [Site Settings](/settings) and [Billing](/billing).
 Under **Who gets a survey**, choose:
 
 - **One survey for the season** - every enrolled child gets one survey for the whole season.
-- **A survey for each session** - pick sessions under **Sessions**, then **Save**. Each session survey opens the day after that session ends. Use **Edit** on a session row for its own questions, or keep **Season questions**.
+- **A survey for each session** - pick sessions under **Sessions**, then **Save**. Each session survey opens the day after that session ends. Click a session row (or use **Edit**) for its own questions, or keep **Season questions**.
 
 Staff surveys never use per-session mode.
 
@@ -50,7 +50,7 @@ Staff surveys never use per-session mode.
 
 Under **Questions** (or **Season questions** / **Questions for this session**):
 
-1. Click **Add question**, pick a type, and write the prompt.
+1. Click **Add question**, pick a type, and write the prompt. Click a question row to open or close it (same as **Edit** / **Done**).
 2. Types include **Score, 1 to 5**, **Score, 1 to 10**, **Recommendation, 0 to 10**, **Choose one**, **Dropdown**, **Choose many**, **Yes or no**, **Short answer**, and **Long answer**.
 3. Mark **Required** when you need an answer. Use **Remove this question** when you do not need one.
 4. Click **Save questions**. **Undo changes** drops unsaved edits.
@@ -75,20 +75,23 @@ If a family answers **Yes** on a yes/no question while anonymous is checked, the
 ### Invite email and dates
 
 1. Under **Invite families**, click **Edit email** to open **Invite email**.
-2. Set **Subject** and **Message**. Tags such as `{child}`, `{camp}`, and `{close_date}` fill in when you send. A **Fill out the survey** button is always added.
+2. Set **Subject** and **Message**. Tags such as `{child}`, `{camp}`, and `{close_date}` fill in when you send. Each family gets one invite email. When more than one child still needs an invite, `{child}` becomes names like **Kira and Sam**, and the message adds a button per child (**Fill out the survey for Kira**, **Fill out the survey for Sam**). One child still gets a single **Fill out the survey** button.
 3. Use **Preview**, **Use the default**, then **Save**.
 4. **Send me a test** emails the wording on screen (including unsaved edits) to you only, with sample names. It saves and logs nothing. Toast: **Test sent to** your email. The button in that test opens the survey preview in Campium (nothing is saved).
 5. **Test the reminder** does the same for the reminder subject and opening line (subject prefixed **Test: Reminder:**). You need an email on your staff account.
 6. Set **Survey goes out** and **Closes**, then **Save dates**.
-7. Once the survey is open, click **Invite families** to email everyone not invited yet. Confirm **Send N invite(s) now?** with **Send invites**. Families also get the invite on the open day, and a reminder later if they have not answered (subject prefixed **Reminder:**).
+7. Once the survey is open, click **Invite families** to email every family that still has a child not invited. Confirm **Send N invite(s) now?** with help **Each family gets one invite email, with a link for each child who has not been invited yet.** then **Send invites**. Toast examples: **Invited 2 families (4 children).** or **Invited 1 family.** Families also get the invite on the open day, and a reminder later if they have not answered (subject prefixed **Reminder:**). Skips can add **Skipped N children whose family has no email address.** or **N emails could not be sent; try again in a few minutes.**
 
 ### Results
 
-Open the **Results** tab.
+Open the **Results** tab. The tab can show a **N to contact** badge for named families who asked to be contacted or gave a low score and are not marked contacted yet.
 
 - Tiles: **Responses**, **Recommendation score** (promoters 9-10, passives 7-8, detractors 0-6), and **Overall**.
-- **Not answered yet** `(N)` lists who still needs to answer (hidden when enrolled is 0). Use **Email these people** while the survey is open to send each family their survey email (or a reminder if they were already invited). Confirm with **Send emails**. Empty: **Everyone has answered.** Use **Show all N** / **Show fewer** when the list is long. Honors the **Session** filter.
-- **Scores at a glance**, yes/no lines such as **Said yes:** plus the prompt, and **Comments** (**Show all N** / **Show fewer**).
+- **Not answered yet** is one line with the count. Click the count to open or hide who (**See who they are** / **Hide who they are**). Use **Email these people** while the survey is open to send each family one email with a survey link for each child who has not answered (a reminder if they were already invited). Confirm: **Each family gets one email with a survey link for each child who has not answered. Families already invited get it as a reminder.** Empty: **Everyone has answered.** Honors the **Session** filter.
+- **Scores at a glance**, **Said yes:** lists, **Low scores (0-6):** lists, and **Comments** (**Show all N** / **Show fewer**).
+- Each **Said yes:** heading uses the question prompt and can add **, N still to contact**. Empty: **Nobody said yes.**
+- Each **Low scores (0-6):** heading uses the recommendation (or other 0-10) prompt and can add **, N still to contact**. Empty: **No scores of 6 or lower.** Named rows show **· scored N**.
+- On those lists, tick **Contacted**, optionally type a **Short note (optional), e.g. called, all good**, then **Mark contacted** (or **Cancel**). Saved line: **Contacted by** the staff name **, ** the date **: ** the note. Untick to move them back (**Moved back to the follow-up list.**). Anonymous rows stay **Anonymous** with no checkbox. The note is stored on that response.
 - On a whole-season family survey with matching scored questions from the prior season, **Scores at a glance** can show **This season** and **Last season** (hover names the prior season). Footnote: **Last season is** that season **, for questions worded the same both years.** Not shown when you filter to one session.
 - On a whole-season family survey, filter by **Session** (**All sessions** or a session name).
 - **Download CSV** saves `family-survey.csv`.
@@ -99,9 +102,10 @@ Open the **Results** tab.
 1. On **Communications → Surveys**, switch to **Staff**, then open a season.
 2. Before the staff survey is on, choose **Questions to start with** when a prior staff survey with questions exists (**Start from last season's questions** or **Start from Campium's starter questions**), then click **Turn on the staff survey**. Everyone with that season on their **Staff Season** can answer. Staff surveys are whole season only (no session picker on **Results**).
 3. Edit questions the same way as the family survey. Use **See it as staff do** for a **Staff survey preview**. Use **Let staff answer anonymously** when you want the same anonymous option for staff. The anonymous + Yes note also applies when staff answer **Yes** (for example **Would you like to come back next summer?**) while anonymous.
-4. Under **Invite staff**, click **Edit email** to open **Staff invite email**. Tags include `{name}`, `{camp}`, and `{close_date}`. Default subject: **How was your summer at {camp}?** Use **Send me a test** and **Test the reminder** the same way as the family invite.
-5. Use **Invite staff** once the survey is open. Confirm with **Send invites**.
-6. On **Results**, review scores and comments, **Not answered yet** / **Email these people**, and optional **Last season** on **Scores at a glance**, then **Download CSV** (`staff-survey.csv`). The name column is headed **Staff member** (there is no Guardian or Sessions column). There is no session filter for staff.
+4. Under **Invite staff**, click **Edit email** to open **Staff invite email**. Tags include `{name}`, `{camp}`, and `{close_date}`. Default subject: `How was your summer at {camp}?`. Use **Send me a test** and **Test the reminder** the same way as the family invite. Staff invites stay one email per person.
+5. Use **Invite staff** once the survey is open. Confirm with **Send invites**. Toast examples: **Invited 3 staff.**
+6. On **Results**, review scores and comments, **Not answered yet** / **Email these people**, **Said yes** / **Low scores (0-6)** with the same **Contacted** flow, and optional **Last season** on **Scores at a glance**, then **Download CSV** (`staff-survey.csv`). The name column is headed **Staff member** (there is no Guardian or Sessions column). There is no session filter for staff.
+7. On a staff **Said yes** list with at least one named Yes, use **Email these staff**. Dialog title **Email these staff**. The description names how many staff said Yes to that prompt, and notes that anonymous answers are left out. Set **Subject** and **Message**. Hint: use `{name}` for the staff member's first name, `{camp}` for your camp's name, and `{season}` for the next season. An **Apply for** that season button with their own link is added at the end. Default subject: `Come back to {camp} for {season}`. Confirm **Email N staff now?** then **Send emails**. Toast: **Emailed N staff.** When the next season has no staff application yet: **Next season has no staff application yet. Add one in Staff Hub first, then come back to email these staff.** Use **Add one in Staff Hub** (**Admin → Staff Hub**). Send stays disabled until that form exists.
 
 ## What families and staff see
 
@@ -110,11 +114,13 @@ On the parent or staff portal home, an open survey shows **Start** or **Update**
 - Family title examples: **Survey for** the child's name.
 - Staff title: **Staff survey**.
 - They can check **Keep my answers anonymous** when you allow it.
+- Family emails with more than one child include a button for each (**Fill out the survey for** that child's name).
 - **Save survey** stores answers. Success: **Saved. Thank you. You can update this until it closes.** After the close date: **This survey is closed.**
 
 ## Related pages
 
 - [Forms](/forms) for registration and standard forms (separate from Surveys)
+- [Staff Hub](/staff-hub) for next season's staff application (used by **Email these staff**)
 - [Site Settings](/settings) for the Modules card
 - [Billing](/billing) for add-on invoices
 - [Roles & Permissions](/roles-and-permissions) for **Manage Forms**
