@@ -110,9 +110,10 @@ Supported field types: Choose One, Choose Many, Ranked Choice, Text, and Date. O
 Above the table, the toolbar includes:
 
 - **Search staff** - searches staff names only. Tile counts stay on the full season filter.
+- **Sort by** (Campium 5.0) - **Name** (default) or **Newest application**. Newest puts the latest finished main staff application first; people with no finished application sort last, then by last name. This browser remembers your choice. Classic Staff Hub still sorts by name only.
 - **Application status** - see [Filter by application status](#filter-by-application-status).
 - **Columns** - show or hide roster columns.
-- **Export** - tooltip: **Exports every staff member in the current filter, or only the selection when people are ticked**.
+- **Export** - tooltip: **Exports every staff member in the current filter, or only the selection when people are ticked**. Export includes an **Applied** column when that date exists.
 - **Rows per page** - **50**, **100**, **200**, **500**, or **All**, with **Previous** / **Next** and **Showing first-last of total** (and **Page n of pages** when there is more than one page). Staff Hub always opens at **50** rows; a larger choice is for this visit only.
 
 The header checkbox (**Select all staff on this page**) checks every row on the page. When every row on the page is checked and more pages match your filters, the bar offers **Select all N matching**. While that runs, the button reads **Selecting...**. With everyone matching selected, the bulk bar shows **N selected across all pages**, and confirmations say **across all pages**. **Clear** drops the selection. Your filters (season, status, name, profile fields, tiles) decide who counts as matching. If a page fails to load, you see **The list could not be loaded. Try again.**
@@ -127,7 +128,7 @@ Each staff member is one row. From left to right, the roster shows:
 
   <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/staff-hub-status-menu.png" width="848" height="1294" alt="The Application status menu open on a staff row, listing each status with its color dot and a check beside the current one" />
 
-- **Staff** - the person's name (a link to their profile), city and state when available, cell phone, email, and a **user status** badge (Active, Inactive, Pending, and so on). You can edit the user status in the table too. When the person has seasons on their profile, a muted **N season** / **N seasons** line appears at the bottom of the cell (hover for the full list).
+- **Staff** - the person's name (a link to their profile), city and state when available, cell phone, email, and a **user status** badge (Active, Inactive, Pending, and so on). You can edit the user status in the table too. On Campium 5.0, when they finished the main staff application, a muted **Applied** line shows that date and time under the name. When the person has seasons on their profile, a muted **N season** / **N seasons** line appears at the bottom of the cell (hover for the full list).
 
 - **Applying For** - appears only when someone on the roster has answered an activity-applying profile field.
 

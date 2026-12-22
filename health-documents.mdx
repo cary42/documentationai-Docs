@@ -54,24 +54,29 @@ Family uploads need a quick look before you treat them as done. Staff uploads co
 
 On the chart **Documents** card, the profile Health **Documents** window, or the Health Center **Documents** tab:
 
-1. Find a file with the **Not reviewed** badge (or **Needs a new copy** when you already asked for one).
+1. Find a file with the **Not reviewed** badge (or **Needs a new copy** when you already asked for one). After the family uploads a replacement, lists can also show muted **New copy** next to **Not reviewed**, plus **New copy of the one you sent back. You asked:** the send-back note.
 2. Click **Mark reviewed**. The dialog title is **Review document**.
 3. Choose **Reviewed** or **Needs a new copy**.
-   - **Reviewed**: optional **Review note**, and optionally check **Let the family know** (off by default; helper: **Emails the guardians that you reviewed it, with your note.**). Primary button: **Mark reviewed**. Toast: **Marked reviewed.** or **Marked reviewed. Emailed the family.**
-   - **Needs a new copy**: helper **Stays Not reviewed. The family gets an email with your note and sees it on their Documents page.** Fill **What should the family send?** (required; placeholder example: blurry photo). Primary button: **Ask for a new copy**. Toast: **Asked the family for a new copy. Emailed the family.** The badge becomes **Needs a new copy** and still counts as waiting. Line: **New copy asked for by** the staff name **:** the note.
-4. If no guardian has a usable email: **Marked reviewed, but no guardian has an email we can use, so nobody was emailed.** (or the same wording for a new-copy ask).
-5. A reviewed file shows **Reviewed** and a line such as **Reviewed** the date **by** the staff name **:** the note.
-6. Use **Mark not reviewed** if you need to put it back. Toast: **Marked not reviewed.**
+   - **Reviewed**: optional **Review note**, and optionally check **Let the family know** (off by default; helper: **Emails the guardians that you reviewed it, with your note.**). Primary button: **Mark reviewed**. Toast: **Marked reviewed.** or **Marked reviewed. Emailed the family.** (or **Emailed and texted the family.** when text is on).
+   - **Needs a new copy**: helper **Stays Not reviewed. The family gets an email (and a text, if ticked) with your note and sees it on their Documents page.** Fill **What should the family send?** (required; placeholder example: blurry photo). Primary button: **Ask for a new copy**. Toast: **Asked the family for a new copy. Emailed the family.** (or emailed and texted). The badge becomes **Needs a new copy** and still counts as waiting. Line: **New copy asked for by** the staff name **:** the note.
+4. After **Let the family know**, or whenever **Needs a new copy** is chosen, **Text them too** appears (on by default). Helper: **Sends the same message by text to guardians with a cell phone, with the link.** Texts go to Guardian 1 / 2 cell phones that have not replied STOP. Toast examples: **Texted the family.** / **No guardian has a cell phone we can text.**
+5. If nobody can be reached: **Marked reviewed, but no guardian has an email or cell phone we can use, so nobody was told.** (or **an email** if text is unticked).
+6. A reviewed file shows **Reviewed** and a line such as **Reviewed** the date **by** the staff name **:** the note.
+7. Use **Mark not reviewed** if you need to put it back. Toast: **Marked not reviewed.**
 
 Emails go to Guardian 1 and Guardian 2 for a camper when they still receive transactional email. Subjects name the camper and document type (for example **Sam's Physical exam was reviewed** or **Please send a new copy of Sam's Physical exam**). When the camp has a portal URL and the camper has an account, the message includes a button: **Upload a new copy** (for a new-copy ask) or **See your documents** (for a reviewed notice). Both open the child's **Health Center** **Documents** page after sign-in.
+
+When the family uploads that new copy, the staff member who asked for it gets an email if they have a usable address (subject like **New copy of Sam's Doctor's order is ready to review**, with **Review the new copy** opening that camper's health chart). A mail failure does not fail the family's upload.
 
 ### Health Center Documents tab (Campium 5.0)
 
 When Health documents are on, Campium 5.0 **Health Center** adds a **Documents** tab for every family upload across campers. Classic Health Center has no **Documents** tab; use the chart card or profile window there.
 
 - When uploads are waiting, the **Documents** tab shows a count badge for how many are **Not reviewed**. The same waiting count can appear on the left-menu **Health Center** row. The badge updates after you review a file.
-- Filters: **Not reviewed**, **Reviewed**, and **All**, plus **Document type** (**All types** or one of your types).
-- **Reviewed** and **All** follow the header season (and staff filter when you use one). **Not reviewed** stays camp-wide so waiting files do not hide when you change season.
+- Filters (pills): **Not reviewed**, **Waiting on family**, **Missing**, **Reviewed**, and **All**, plus **Document type** (**All types** or one of your types). **Not reviewed**, **Waiting on family**, and **Missing** show counts. Pill titles: **Waiting on family** is **You asked the family for a new copy**; **Missing** is **Campers this season without a required document**.
+- **Waiting on family** lists documents you sent back for a new copy (camp-wide). Empty: **You're not waiting on any family. To send a document back, choose Mark reviewed, then Needs a new copy.**
+- **Missing** lists this season's campers with no live document of a **Required** type (any upload counts). Heading: **Campers**. Each row can show **Missing:** plus type names. Empty when none are required: **No document types are required yet. Mark the ones every camper needs as Required in Settings.** Empty when all present: **Every camper this season has every required document.** (or **Every camper this season has a document of this type.** with a type filter).
+- **Reviewed** and **All** follow the header season (and staff filter when you use one). **Not reviewed** and **Waiting on family** stay camp-wide so waiting files do not hide when you change season.
 - Empty on **Not reviewed**: **You're all caught up. Every document families sent has been reviewed.**
 - Empty otherwise: **No documents yet.** or **No documents for campers in this season.** (and type variants when a type filter is on).
 
@@ -83,6 +88,8 @@ Edit the type list when Health documents are on:
 
 - With **Health Center** on: **Health Center → Settings**, heading **Document types**. Use **Add type** and **Remove**. Placeholder: **New type, e.g. Seizure plan**.
 - With **Health Center** off: **Medical → Settings**, card **Health document types**.
+
+On Campium 5.0, mark a type **Required** to track which campers lack one on the **Documents** tab (**Missing**). Helper: **Mark a type Required to see which campers don't have one yet on the Documents tab.** Toast examples: **Physical exam is required.** / **Physical exam is not required.** Saving **Required** needs document access plus administration. Classic type editors have no **Required** checkbox.
 
 Renaming a type updates every document that uses it. Removing a type only hides it for new uploads; existing files keep the old type name.
 
@@ -98,7 +105,9 @@ Families need the portal **Health Center** button (Medication Module and/or Heal
 4. Click **Upload a document**. Choose type, optional note, **Which medications is this for?**, and the file. Helper text covers physicals and allergy plans, plus **PDF, JPG, PNG or iPhone photo, up to 15 MB.**
 5. Use **Upload** or **Cancel**.
 
-Parents see their own uploads and staff uploads marked **Show to parents**. Camp uploads can show **Added by camp**. Parents can **Download** and can **Remove** only their own uploads. When you ask for a new copy, the family **Documents** tab shows **The camp needs a new copy:** plus your note, and a row button **Upload a new copy**. That opens the upload form for the same type (and medications when they apply), with helper **This new copy replaces the** type **the camp sent back.** Saving retires the sent-back file so staff see only the new upload as **Not reviewed**.
+Parents see their own uploads and staff uploads marked **Show to parents**. Camp uploads can show **Added by camp**. Parents can **Download** and can **Remove** only their own uploads. When you ask for a new copy, the family **Documents** tab shows **The camp needs a new copy:** plus your note, and a row button **Upload a new copy**. That opens the upload form for the same type (and medications when they apply), with helper **This new copy replaces the** type **the camp sent back.** Saving retires the sent-back file so staff see only the new upload as **Not reviewed** (with the **New copy** badge).
+
+On the default parent home (not the classic home), a camper card can show a to-do first: **The camp needs a new copy of** the child's name **'s** document type (or **Health document**), with your note and **Upload**. It counts in **N to do**. That needs Health documents on and a portal **Documents** tab (Medication Module and/or family Health page).
 
 On the **Medications** tab, a paperclip count links to Documents. When adding or editing a medication, **Attach a document (optional)** can include a doctor's order or a photo of the prescription label.
 

@@ -265,6 +265,36 @@ You don't need to add custom fields or special IDs in Salesforce. Campium tracks
 - A problem with one record doesn't stop the rest from syncing
 - Very large batches may take more than one sync run to finish
 
+## Webhooks
+
+**Webhooks** is a paid add-on on Campium 5.0. Campium sends a POST with a JSON body to your URL when one of the events you pick happens. Each request has a **Campium-Signature** header signed with your endpoint's secret.
+
+You need **Admin → Integrations** access to open the page. Only a camp administrator can turn the add-on on or off (**Only a camp administrator can change this.**). Classic Integrations has no Webhooks UI. Classic **Site Settings → Modules** has no Webhooks card either. On Campium 5.0 you can also use the **Webhooks** card under **Admin → Site Settings → Modules**.
+
+### Add the add-on
+
+Default price is **$29 a month** (your price may differ). Campium charges the payment method on file when you add it, then each month. You can turn it off any time.
+
+When it is off, Integrations shows a **Webhooks** card. Description: **Campium tells your own tools the moment something happens: a registration, a payment or refund, a new or changed person, or a submitted form.** Line: **$29 a month. We charge your payment method on file when you add it, then each month. Turn it off any time.** Button: **Add for $29/month**. Confirm: **Add Webhooks for $29 a month? Your first month runs through** the end date.
+
+Turn off: **Turn off Webhooks? Nothing more is sent to your endpoints and no more monthly charges go out. There is no refund.** Toast: **Webhooks are off. Nothing more is sent to your endpoints and no more monthly charges go out.**
+
+Without the add-on, endpoint changes refuse with: **Webhooks are part of the Webhooks add-on. An admin can add it on this page.**
+
+### Endpoints and deliveries
+
+When Webhooks is on, the page heading is **Webhooks**. Intro: **Campium sends a POST with a JSON body to your URL when one of the events you pick happens. Each request has a Campium-Signature header signed with your endpoint's secret.**
+
+1. Click **Add endpoint** (or **Edit** on an existing row).
+2. Set **Endpoint URL** (placeholder `https://`). The URL must be HTTPS and publicly reachable. You can have up to 10 endpoints.
+3. Under **Events to send**, pick any of: **Registration created**, **Registration status changed**, **Payment received**, **Payment refunded or voided**, **Person created**, **Person updated**, **Form submitted**.
+4. Leave **On (send events to this endpoint)** checked when you want deliveries.
+5. Save. The first time, a **Signing secret** dialog shows: **This secret is shown only once. Copy it into your endpoint so it can check the Campium-Signature header.** Use **New secret** later if you need to rotate it.
+
+Empty list: **No endpoints yet.** Badges **On** / **Off**. **Last delivered:** a date, or **Never**. Row actions: **Send test**, **Edit**, **New secret**, **Delete**.
+
+**Recent deliveries** lists **When**, **Event**, **Endpoint**, and **Result** (**Delivered**, **Failed**, **Retrying**, **Waiting**). Use **Resend** on a failed row. Empty: **Nothing sent yet.** After five failed deliveries in a row, the endpoint turns off.
+
 ## Campium API
 
 **Campium API** is a paid add-on for API keys that connect your camp to your own tools (for example Zapier, your website, or a spreadsheet). Admins can add it from **Admin → Integrations** or **Admin → Site Settings → Modules**. Default price is **$49 a month** (your price may differ). Campium charges the payment method on file when you add it, then each month. You can turn it off any time.
