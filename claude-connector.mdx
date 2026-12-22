@@ -1,19 +1,21 @@
 ---
-title: Connect Claude to Campium
-description: Add the free Campium connector to Claude so it can answer questions from your camp's data, as you, with your permissions.
+title: Connect Claude or ChatGPT to Campium
+description: Add the free Campium connector to Claude or ChatGPT so it can answer questions from your camp's data, as you, with your permissions.
 ---
 
-The Campium connector lets Claude read your camp's data and answer questions such as "how full is each session this summer?" or "which families owe money and have nothing scheduled?". It is free for every camp.
+The Campium connector lets Claude or ChatGPT read your camp's data and answer questions such as "how full is each session this summer?" or "which families owe money and have nothing scheduled?". It is free for every camp.
 
-Claude acts as you. It sees only what your role lets you see in Campium, in the camp you are signed in to. It can't change anything, and it can't see health records.
+The app acts as you. It sees only what your role lets you see in Campium, in the camp you are signed in to. It can't change anything, and it can't see health records.
 
 ## Connector URL
+
+Claude and ChatGPT use the same URL:
 
 ```
 https://campiumdb.com/mcp
 ```
 
-## Add the connector
+## Add the connector to Claude
 
 1. In Claude, open **Settings → Connectors** and click **Add custom connector**.
 2. Name it **Campium** and paste the connector URL above.
@@ -23,25 +25,42 @@ https://campiumdb.com/mcp
 
 Claude is now connected. To use it in a chat, turn on **Campium** in the chat's tools menu.
 
-When someone connects, Campium emails them from support@campium.com. Subject: the app name **can now read Campium as you**. The message names the app and host, when it connected, that it can read as them for up to 30 days, and how to disconnect it in **Connected apps**.
-
 <Callout kind="info">
-On a Team or Enterprise plan, an owner may need to add the connector for your organization first. Each person still connects their own Campium account.
+On a Claude Team or Enterprise plan, an owner may need to add the connector for your organization first. Each person still connects their own Campium account.
 </Callout>
 
-## Who can connect Claude
+## Add the connector to ChatGPT
 
-Administrators choose who may connect on **Admin → Integrations** (needs the Integrations permission). The **Claude** card shows **Who can connect Claude**:
+<Callout kind="info">
+OpenAI offers custom connections on ChatGPT Business, Enterprise and Edu, in ChatGPT on the web. Your ChatGPT workspace may let only its admins and owners add one.
+</Callout>
+
+1. In ChatGPT on the web, open [Plugins](https://chatgpt.com/plugins), click the plus button, then **Add custom MCP server**.
+2. Name it **Campium**. Under **Connection**, paste the connector URL above.
+3. If ChatGPT asks how to sign in, choose **OAuth**.
+4. Read the warning, select **I understand and want to continue**, then click **Create as a plugin**.
+5. Install the plugin. When ChatGPT sends you to Campium, sign in if asked. If you work at more than one camp, sign in to the camp you want ChatGPT to read.
+6. Check the page that opens, then click **Allow**.
+
+To use it, start a new chat, type **@** and pick **Campium**.
+
+## The email you get when you connect
+
+When someone connects, Campium emails them from support@campium.com. Subject: the app name **can now read Campium as you**. The message names the app and host, when it connected, that it can read as them for up to 30 days, and how to disconnect it in **Connected apps**.
+
+## Who can connect
+
+Administrators choose who may connect on **Admin → Integrations** (needs the Integrations permission). The **Claude and ChatGPT** card shows **Who can connect Claude or ChatGPT**. One choice covers both apps:
 
 - **Everyone on staff** (default)
 - **Administrators only**
 - **Off**
 
-Helper text explains that Claude reads Campium as each person, only sees what their role allows, and cannot change anything. Choosing **Administrators only** or **Off** disconnects anyone it leaves out. The helper also shows how many connections are live and points to **Connected apps**. Only an Administrator for this camp can change the setting; others see it disabled with **Only Administrators can change this.**
+Helper text explains that the app reads Campium as each person, only sees what their role allows, and cannot change anything. Choosing **Administrators only** or **Off** disconnects anyone it leaves out. The helper also shows how many connections are live and points to **Connected apps**. Only an Administrator for this camp can change the setting; others see it disabled with **Only Administrators can change this.**
 
-When you narrow the setting, Campium asks **Disconnect anyone this leaves out?** Confirm with **Yes, save**. People shut out see **Your camp turned off Claude.** or **Your camp lets only Administrators connect Claude.** on the Allow page.
+When you narrow the setting, Campium asks **Disconnect anyone this leaves out?** Confirm with **Yes, save**. People shut out see **Your camp turned off connecting AI apps such as Claude and ChatGPT.** or **Your camp lets only Administrators connect AI apps such as Claude and ChatGPT.** on the Allow page.
 
-## What Claude can read
+## What Claude and ChatGPT can read
 
 - Seasons and their ids
 - People: search by name, email, phone or account number
@@ -51,7 +70,7 @@ When you narrow the setting, Campium asks **Disconnect anyone this leaves out?**
 - Form completion for each form
 - Attendance by session: unique check-ins and absences
 
-Reports cover one season. When you don't name a season, Claude uses your current season.
+Reports cover one season. When you don't name a season, the app uses your current season.
 
 ## See or disconnect connected apps
 
@@ -59,4 +78,4 @@ Open your name at the top right, then **Connected apps**. Each connection shows 
 
 Administrators see every connection in your camp and can disconnect any of them.
 
-A connection also stops working when your account is suspended, loses its staff role in the camp, must set up two-step sign-in first, or when **Who can connect Claude** on Integrations no longer includes you. A connection that is not used for 30 days must be connected again.
+A connection also stops working when your account is suspended, loses its staff role in the camp, must set up two-step sign-in first, or when **Who can connect Claude or ChatGPT** on Integrations no longer includes you. A connection that is not used for 30 days must be connected again.
