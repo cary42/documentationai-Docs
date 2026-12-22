@@ -752,7 +752,7 @@
                 "icon": "bolt"
               },
               {
-                "title": "Connect Claude",
+                "title": "Connect Claude or ChatGPT",
                 "path": "claude-connector",
                 "icon": "link"
               },
