@@ -47,7 +47,9 @@ If your camp has not gone live yet, a banner across the top says **You are in te
 
 ### Merchant application banner
 
-When your Finix or Payabli merchant application needs something from you (or was not approved), a banner can appear on the dashboard even if you miss the email. It reads **Your merchant application needs your attention.** with the processor waiting on you, and **Open your application**, or **Your merchant application was not approved.** with the same link. The same flags drive the header merchant button indicator. See [Payment Processors](/payment-processors).
+When your Finix or Payabli merchant application needs something from you (or was not approved), a banner can appear on the dashboard even if you miss the email. It reads **Your merchant application needs your attention.** with the processor waiting on you, and **Open your application**, or **Your merchant application was not approved.** with the same link. The same flags drive the header merchant button indicator.
+
+When your camp is still on an older processor and Finix onboarding is open but not started, Campium 5.0 can show a full-width banner on every `/ui/` page: **Payment processing has moved to Finix.** **Fill out the new merchant application so your payments keep going through.** Link: **Start merchant application**. Classic shows the same **Start merchant application** header button without that banner. Administrators see it; it hides once Finix status is set, once you are already on Finix, or when onboarding is Payabli. See [Payment Processors](/payment-processors).
 
 ### QuickBooks connection banner
 
@@ -167,7 +169,7 @@ Custom reports that someone shared with your role or with you directly. Each nam
 
 When you have the **Camper Hub** permission, this card is titled **Camper Hub**. A segmented toggle switches the list:
 
-- **New** - the 10 people who most recently registered for a session in the past month, newest first, with the registration date. Each name shows a **New** or **Returning** pill, using the same rule as the Chronological report (**New** has no earlier-season registration that counts toward retention; **Returning** has an active registration in an earlier season). When your camp has at least four years of seasons in Campium and the person is enrolled now with more than one year of history, the Returning pill can show an ordinal such as **3rd year** or **5th year** instead.
+- **New** - the 10 people who most recently registered for a session in the past month, newest first, with the registration date. Staff sign-ups are left out; parents who register themselves stay. Each name shows a **New** or **Returning** pill, using the same rule as the Chronological report (**New** has no earlier-season registration that counts toward retention; **Returning** has an active registration in an earlier season). When your camp has at least four years of seasons in Campium and the person is enrolled now with more than one year of history, the Returning pill can show an ordinal such as **3rd year** or **5th year** instead.
 - **Missing forms** - campers who still need a required form. Empty state: **No one is missing forms.**
 - **Pending approval** - responses waiting for your approval (shown only when pending registration is on for your camp). Empty state: **Nothing is waiting for your approval.**
 

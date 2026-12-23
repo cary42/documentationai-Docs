@@ -239,7 +239,7 @@ Select **Print** on a health chart to open a PDF with **What to know**, **Guardi
 
 ## Documents
 
-On Campium 5.0, when **Health documents** are on, the **Documents** tab lists family uploads for your camp. When family uploads are waiting, the **Documents** tab shows a count badge for how many are **Not reviewed** (including **Needs a new copy**), and the left-menu **Health Center** row can show the same waiting count. The badge refreshes after you review a file or put it back. Filter with **Not reviewed**, **Waiting on family**, **Missing**, **Reviewed**, or **All**, plus **Document type** (**All types** or one type). **Not reviewed**, **Waiting on family**, and **Missing** show counts. **Waiting on family** is camp-wide send-backs; **Missing** is this season's campers without a **Required** document type. **Reviewed** and **All** follow the header season; **Not reviewed** and **Waiting on family** stay camp-wide. Open **Review document** to mark **Reviewed** (optional **Let the family know** and **Text them too**) or **Needs a new copy**. Empty on **Not reviewed**: **You're all caught up. Every document families sent has been reviewed.** Classic Health Center has no **Documents** tab. Full steps: [Health documents](/health-documents#health-center-documents-tab-campium-50).
+On Campium 5.0, when **Health documents** are on, the **Documents** tab lists family uploads for your camp. When family uploads are waiting, the **Documents** tab shows a count badge for how many are **Not reviewed** (including **Needs a new copy**), and the left-menu **Health Center** row can show the same waiting count. The badge refreshes after you review a file or put it back. Filter with **Not reviewed**, **Waiting on family**, **Missing**, **Reviewed**, or **All**, plus **Document type** (**All types** or one type). **Not reviewed**, **Waiting on family**, and **Missing** show counts. **Waiting on family** is camp-wide send-backs (longest wait first, with **Remind again**); **Missing** is this season's campers without a **Required** document type (with **Remind these families** when you have **Manage Email**, plus **Export**). **Reviewed** and **All** follow the header season; **Not reviewed** and **Waiting on family** stay camp-wide. Open **Review document** to mark **Reviewed** (optional **Let the family know** and **Text them too**) or **Needs a new copy**. Empty on **Not reviewed**: **You're all caught up. Every document families sent has been reviewed.** Classic Health Center has no **Documents** tab. Full steps: [Health documents](/health-documents#health-center-documents-tab-campium-50).
 
 ## Reports
 
@@ -269,6 +269,16 @@ Columns are **Photo**, **Name** (with an **EpiPen** badge when it applies), **Bu
 
 **Settings** holds how the Health Center works for your camp. Each change saves as you make it, except the flags and medication times, which have their own save buttons.
 
+On Campium 5.0, Settings is grouped into accordion sections. Closed rows show **Show**; open rows show **Hide**. Groups:
+
+- **Med pass workflow** (open) - **Medications families add** and **Who counts as here**
+- **Allergy and health flags** (open)
+- **Family portal and documents** (starts closed) - **Family Health page**, **Document types** (when Health documents are on), and **Over-the-counter medications**
+- **Medication times** (open)
+- **Compliance and links** (open when the access log or setting links apply) - **See who opened health information** and related links
+
+Classic Settings stays a flat list of the same headings (no accordion).
+
 <ParamField body="Medications families add" param-type="checkbox" required="false" deprecated="false">
   **Hold new and changed medications for review before they reach med pass**. On by default. Held medications show on **Today** as **Waiting for review** and on med pass as **Awaiting review**.
 </ParamField>
@@ -294,8 +304,8 @@ Columns are **Photo**, **Name** (with an **EpiPen** badge when it applies), **Bu
 Heading **Over-the-counter medications**. Helper: **Give over the counter lists the options on this profile field. Each camper's answer is what their parent approved.**
 
 1. Pick a **Choose Many** profile field, or leave **Find it for me** (**Find it for me (now** the current label**)** when one is already chosen, or **Find it for me: a Choose Many field with OTC in its name**).
-2. When you have no OTC field yet: **You don't have an over-the-counter field yet, so staff can type any medication name and nothing shows as parent approved.** Click **Add OTC Medications Approved**. Help: **Adds a Choose Many profile field with N common medications, such as Tylenol and ibuprofen. Then add it to your health form so parents can approve them.** Toast: **OTC Medications Approved added.**
-3. After you pick a field: toast **Over-the-counter field saved.** A line can say **Asked on** the forms that include it, or **It is not on any open form, so parents can't approve anything yet.**
+2. When you have no OTC field yet: **You don't have an over-the-counter field yet, so staff can type any medication name and nothing shows as parent approved.** Click **Add OTC Medications Approved**. Help: **Adds a Choose Many profile field with N common medications, such as Tylenol and ibuprofen. Then add it to your health form so parents can approve them.** Toast: **OTC Medications Approved added.** When the Family Health page is on, that empty-state help instead ends with **Parents approve them on the Family Health page.**
+3. After you pick a field: toast **Over-the-counter field saved.** With the Family Health page on: **Parents approve these on the Family Health page.** plus **Also asked on** form names when the field is on open forms. With the Family Health page off: **Asked on** those forms, or **It is not on any open form, so parents can't approve anything yet.**
 
 Saving the field or creating the library field also needs administration. Classic Settings still only prints which field is in use. See [Medications & health](/medications#set-up-parent-approved-otc-options-recommended).
 
