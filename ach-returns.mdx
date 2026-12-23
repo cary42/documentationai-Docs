@@ -81,7 +81,7 @@ Each column in the ACH Returns and Rejects table provides specific information t
 - **Actions**\
   Quick tools for handling the return directly from the row:
   - **Send Email** (envelope icon) to notify the family.
-  - **Dismiss** when you have resolved the return by hand (see **Dismiss** below). Confirm: **Dismiss this ACH return for** the person's name **?**
+  - **Dismiss** when you have resolved the return by hand (see **Dismiss** below). Confirm: **Dismiss this ACH return for** the person's name **?** (Canadian camps: **Dismiss this PAD return for** …)
   - On Campium 5.0, when cover is complete but a covering bank payment is still clearing, **Settling, clears about Dec 18** (or plain **Settling**) appears instead of **Dismiss** (tip: **Waiting for the bank payment to settle. It is dismissed on its own once it settles.**). The date is about two bank business days after the covering payment.
   - On **Dismissed**: **Restore** to move the row back to **Active**. Confirm: **Restore this ACH return for** the person's name **?**
 - **Name**\
@@ -115,7 +115,7 @@ Each row in the report includes two actions so you can follow up and then clear 
 
 ### Send Email
 
-Use **Send Email** (title **Send the ACH return email**) to notify the family that their ACH payment was returned and request updated payment or a replacement payment. On Campium 5.0 **Payment Follow-up**, the same mail control appears on uncovered ACH return lines under **Everyone** and on the **ACH return** tab. See [Payment Follow-up](/payment-issues#returned-payment-ach-return).
+Use **Send Email** (title **Send the ACH return email**, or **Send the PAD return email** at Canadian camps) to notify the family that their bank payment was returned and request updated payment or a replacement payment. Search uses **Search ACH returns** / **Search PAD returns**. Empty: **No ACH returns found.** / **No PAD returns found.** On Campium 5.0 **Payment Follow-up**, the same mail control appears on uncovered return lines under **Everyone** and on the **ACH return** / **PAD return** tab. See [Payment Follow-up](/payment-issues#returned-payment-ach-return).
 
 When you click **Send Email**:
 
@@ -125,7 +125,7 @@ When you click **Send Email**:
 - While the wording loads, the modal can show **Loading the email...**
 - First send on Campium 5.0: confirm **Send this email to** the name **?** then **Send email**.
 - If you already emailed this return, Campium 5.0 shows a muted line such as **Emailed Dec 18 by Pat Lee** under the mail control (including on **Dismissed**), and asks **Email** the name **about this return again?** with **Send again**. Classic still uses **Send Email** without that line or repeat ask.
-- Each send updates **Last contact** as **ACH return email** and appears on [Scheduled Payment Email Log](/system-report-scheduled-payment-email-log) under **All Types** as **ACH Returned**.
+- Each send updates **Last contact** as **ACH return email** (Canadian camps: **PAD return email**) and appears on [Scheduled Payment Email Log](/system-report-scheduled-payment-email-log) under **All Types** as **ACH Returned** (or the matching PAD wording in digests and notices).
 
 Sending the email does **not** remove or hide the row. The return stays visible until it is covered and settled (auto-dismiss) or you click **Dismiss**.
 
@@ -135,7 +135,7 @@ Sending the email does **not** remove or hide the row. The return stays visible 
 
 ### Dismiss
 
-Use **Dismiss** when you have resolved a return that is not already clearing itself (for example you wrote it off, or you collected a replacement outside the cover rules). Confirm with **Dismiss this ACH return for** the person's name **?**
+Use **Dismiss** when you have resolved a return that is not already clearing itself (for example you wrote it off, or you collected a replacement outside the cover rules). Confirm with **Dismiss this ACH return for** the person's name **?** (Canadian camps: **Dismiss this PAD return for** …). Toast examples: **The ACH return was dismissed.** / **The PAD return was dismissed.**
 
 When you click **Dismiss**:
 

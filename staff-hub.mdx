@@ -110,7 +110,7 @@ Supported field types: Choose One, Choose Many, Ranked Choice, Text, and Date. O
 Above the table, the toolbar includes:
 
 - **Search staff** - searches staff names only. Tile counts stay on the full season filter.
-- **Sort by** (Campium 5.0) - **Name** (default) or **Newest application**. Newest puts the latest finished main staff application first; people with no finished application sort last, then by last name. This browser remembers your choice. Classic Staff Hub still sorts by name only.
+- **Sort by** (Campium 5.0) - **Name** (default) or **Newest application**. Newest puts the latest finished main staff application first; people with no finished application sort last, then by last name. Profile-field column headers also sort the roster (first click A to Z or oldest first, second click reverses; blanks last). While a column sort is on, **Sort by** shows that column name; picking **Name** or **Newest application** clears it. **Family Balance** is not sortable. This browser remembers your choice. Classic Staff Hub still sorts by name only.
 - **Application status** - see [Filter by application status](#filter-by-application-status).
 - **Columns** - show or hide roster columns.
 - **Export** - tooltip: **Exports every staff member in the current filter, or only the selection when people are ticked**. Export includes an **Applied** column when that date exists.
@@ -210,6 +210,8 @@ If anyone already received a request, Campium warns (for example **N of them alr
 The person needs a valid email on their profile. You need the **Staff Hub** permission and at least one active email template under **Admin → Email Templates**.
 
 Setting **Application Status** to **Hired** or **Full Time** also makes the person's account **Active** (and assigns a staff season when one is available), whether you change status on the roster, in bulk, or on the profile. Success can read **{Name} is now Active.** or **{Name} is now Active and added to** a season (bulk: **N people are now Active.**). If you later move someone off **Hired**, Campium asks **Make {Name} Inactive too?** with **Make Inactive** or **Keep Active**.
+
+The first time someone at your camp is marked **Hired** or **Full Time**, Campium creates a staff profile field named **Hire Date** (description: **Filled in automatically when Application Status becomes Hired or Full Time. A later hire replaces the date.**). Each move onto **Hired** or **Full Time** stamps that day. A re-save of the same status does not change it. Staff can edit the field; the next hire overwrites it. People already hired before the field existed stay blank until a later hire (or a Campium backfill).
 
 Each Application Status change from Staff Hub also writes a profile note such as **Application Status changed from X to Y. [Staff Hub]** (blank values show as **(blank)**).
 

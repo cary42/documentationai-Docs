@@ -136,14 +136,13 @@ After import, switch between **Preview** and **Edit HTML** to review or adjust t
 
 The same **Import HTML** control is available when you compose a **Mass Email**, and on a **Sequences** email step when that module is on for your camp. See [Mass Emails](/mass-emails#import-html) and [Sequences](/email-sequences).
 
-If you paste HTML into the message area instead of using **Import HTML**, Campium can ask: **This looks like HTML code. Import it as a designed email? It replaces the current message.** Choose **Yes, import it** or **No, paste as text**.
+If you paste HTML into the message area instead of using **Import HTML**, Campium can ask: **This looks like HTML code. Import it as a designed email? It replaces the current message.** Choose **Yes, import it** or **No, paste as text**. On Campium 5.0, pasted HTML that uses another system's merge-field images turns those images into `[Field]` text, the same way the contract editor already does.
 
 ### Send a test email from the editor
 
 1. Open a template and click **Send preview** in the bottom action bar (next to **Preview** and **Save**).
-2. **Send Test Email** goes only to you: **To** shows your signed-in admin address.
-3. Note: **The test email uses the subject and body as they are on screen now. Merge fields are filled in from your own profile, so camper and guardian fields may come through blank.**
-4. Click **Send Test**, then confirm. Success feedback: **Email Sent.**
+2. On Campium 5.0, the dialog title is **Send preview**. Description: **A test copy of this template, only to the addresses you pick here.** Tick **Send it to me** for your own address. Use **Also send to** for up to 10 more addresses (hint: **Up to 10 addresses, separated by commas or semicolons.**). When more than one sender is available, choose **From** the same way mass email does. Note: **The preview uses the subject and body as they are on screen now. Merge fields are filled in from your own profile, so camper and guardian fields may come through blank. Password reset and setup links work only in your own copy.** Click **Send preview** (busy: **Sending…**). Success: **Preview sent to** the addresses.
+3. Classic still opens **Send Test Email**: **To** is your signed-in admin address, with **Or enter one or more email addresses below.** Note: **The test email uses the subject and body as they are on screen now. Merge fields are filled in from your own profile, so camper and guardian fields may come through blank.** Click **Send Test**, then confirm. Success: **Email Sent.**
 
 <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/email-templates-send-test.png" width="896" height="564" alt="Send Test Email dialog addressed to your own email, with the note about merge fields and Cancel and Send Test buttons" />
 
