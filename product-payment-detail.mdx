@@ -1,11 +1,13 @@
 ---
-title: Payment Detail by Camper and Session
+title: Product Payment Detail
 description: See how much each camper has paid toward each session, with charges, payments, discounts and credits, and the remaining balance.
 ---
 
 ## Overview
 
-Use Payment Detail to see how payments are landing across one season or across **All Seasons**. Switch between a line-by-line camper view and a session rollup.
+On Campium 5.0 the page title is **Product Payment Detail**. The description under it reads **What was charged, paid and still owed for each** camper's session, then explains that payments and discounts count only the dates you pick and are split across each family's sessions by price. Classic still titles the report **Payment Detail by Camper and Session**.
+
+Use this report to see how payments are landing across one season or across **All Seasons**. Switch between a line-by-line view and a session rollup.
 
 Payments are recorded against a season, not against a single line item, so each family's payments are split across their sessions in proportion to price. Charged minus Paid minus Discounts and Credits equals the Balance.
 
@@ -13,15 +15,15 @@ Payments are recorded against a season, not against a single line item, so each 
 
 Above the summary cards, choose:
 
-- **By Camper** (detail) – one row per camper and session, with family, charged, paid, discounts/credits, and balance
-- **By Session** (rollup) – one row per session with **Registrations**, charged, paid, discounts/credits, and balance totals
+- **By person** on Campium 5.0 (classic: **By Camper**) – one row per camper and session, with family, charged, paid, discounts/credits, and balance
+- **By product** on Campium 5.0 (classic: **By Session**) – one row per session with **Registrations**, charged, paid, discounts/credits, and balance totals
 
-Your camp's wording for people and products may replace **Camper** and **Session** on those buttons.
+Your camp's wording for people and products may replace those labels.
 
 ## Filters
 
 <ParamField body="Season" param-type="filter" show-location="false">
-Pick a single season, or choose **All Seasons** in the season selector. In **All Seasons** mode the title shows **All Seasons**, and both the By Camper and By Session tables add a **Season** column so you can tell which season each row belongs to.
+Pick a single season, or choose **All Seasons** in the season selector. In **All Seasons** mode the title shows **All Seasons**, and both the **By person** and **By product** tables (classic: **By Camper** and **By Session**) add a **Season** column so you can tell which season each row belongs to.
 </ParamField>
 
 <ParamField body="Date range" param-type="filter" show-location="false">
@@ -48,7 +50,7 @@ Charged minus what was paid and credited in the date range.
 
 ## Table columns
 
-### By Camper
+### By person (classic: By Camper)
 
 <ParamField body="Family" param-type="link" show-location="false">
 The family's name, linked to their profile.
@@ -78,7 +80,7 @@ The share of discounts and credits allocated to that line.
 Charged minus Paid minus Discounts / Credits for that line.
 </ParamField>
 
-### By Session
+### By product (classic: By Session)
 
 <ParamField body="Session" param-type="text" show-location="false">
 The session or product name.
@@ -100,7 +102,7 @@ Sums of the matching detail rows for that session.
 
 <Steps>
   <Step title="Open Payment Detail from Reports" icon="folder" titleType="p">
-    Go to **Reports → System Reports** and select **Payment Detail by Camper and Session** (your camper and session wording may differ).
+    Go to **Reports → System Reports** and select **Product Payment Detail** on Campium 5.0 (classic: **Payment Detail by Camper and Session**; your camper and session wording may differ).
   </Step>
 
   <Step title="Pick a season and date range" icon="calendar" titleType="p">

@@ -39,6 +39,8 @@ Open SMS from the main navigation:
 
 The SMS list opens. Each message you open has three tabs: **Settings**, **Recipients**, and **Logs**. You need the **Manage SMS** permission to see **SMS** in the menu.
 
+On Campium 5.0 the list can show **Reminder! This functionality has a $10 / 1,000 message cost associated with it.** Classic still adds **You are billed once your balance reaches $5.** Canadian camps pay **$15 per 1,000 texts**. See [SMS pricing](#sms-pricing).
+
 When Campium has enabled the texting-number module for your camp, the SMS page also shows **Texting Number**. After your number is **active** and your role has **Read and reply to text messages from families**, you also see **Texts**.
 
 Any administrator can open the **Texting Number** page directly. The texting-number module only controls whether the **Texting Number** link appears on **Communications → SMS** (and related hubs Campium turns on for your camp). Without that module, the page stays unlinked until Campium enables it.
@@ -222,7 +224,9 @@ On **Settings**, leave **Start with your camp name** checked (it is on by defaul
 
 ### Text families from a report
 
-On **Reports → System Reports → Payment Follow-up** (**No payment method** tab) and **Wait List Management**, use **Send Text** (or **Send Text To All Wait Listers**) to open a text modal for that report's list. Write the message, use **Show names** to review who has a cell phone, then click **Send Text** and confirm with **Yes, send it**. **Open in full editor** continues in **Communications → SMS**. You need the **Manage Emails** permission (the same permission used for **Send Email** on those reports). See [No payment method](/system-report-families-without-primary-payment-method) and [Waitlist Report](/waitlist#email-everyone-on-the-list).
+On **Reports → System Reports → Payment Follow-up** (**No payment method** tab) and **Wait List Management**, use **Send Text** (or **Send Text To All Wait Listers**) to open a text modal for that report's list. Write the message, use **Show names** to review who has a cell phone, then click **Send Text** and confirm with **Yes, send it**. You need the **Manage Emails** permission (the same permission used for **Send Email** on those reports). See [No payment method](/system-report-families-without-primary-payment-method) and [Waitlist Report](/waitlist#email-everyone-on-the-list).
+
+On Campium 5.0, **Text this group** and **Send Text** dialogs (including Staff Hub **Send text** and other group texts) include **Open in full editor**, the same control as email. That opens **Communications → SMS** with the same people and the draft you already typed. Nothing is sent yet.
 
 When you schedule a text that started from a report, Campium rechecks who still appears on that report at send time. People who left the report are dropped. Nobody new is added. People you unchecked in **View** / **Send** stay skipped when the scheduled send runs.
 

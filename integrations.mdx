@@ -293,7 +293,7 @@ When Webhooks is on, the page heading is **Webhooks**. Intro: **Campium sends a 
 
 Empty list: **No endpoints yet.** Badges **On** / **Off**. **Last delivered:** a date, or **Never**. Row actions: **Send test**, **Edit**, **New secret**, **Delete**.
 
-**Recent deliveries** lists **When**, **Event**, **Endpoint**, and **Result** (**Delivered**, **Failed**, **Retrying**, **Waiting**). Use **Resend** on a failed row. Empty: **Nothing sent yet.** After five failed deliveries in a row, the endpoint turns off. Campium emails the person who created the endpoint (subject **Your Campium webhook was turned off**), names the URL, and says to fix it then turn it back on under **Integrations > Webhooks**. Events from while it was off are not resent.
+**Recent deliveries** lists **When**, **Event**, **Endpoint**, and **Result** (**Delivered**, **Failed**, **Retrying**, **Waiting**). Use **Resend** on a failed row. Empty: **Nothing sent yet.** After five failed deliveries in a row, the endpoint turns off. Campium emails the person who created the endpoint (subject **Your Campium webhook was turned off**), names the URL, and says to fix it then turn it back on under **Integrations > Webhooks**. If that person cannot open Integrations, the email goes to Administrators who can open Integrations. Events from while it was off are not resent. **Send test** still works while the endpoint is **Off**. **Turn back on** sends a test first and turns the endpoint on only if the test works. Success: **The test worked. Your endpoint is back on.** If the test fails, the endpoint stays off.
 
 ## Campium API
 

@@ -42,7 +42,7 @@ On the **ACH return** tab (Canadian camps: **PAD return** on Campium 5.0), the *
 
 When later payments fully cover that return, the row can show **Covered by $X on** a date. Cover counts payments since the bank charge was **attempted**, not only since the return posted, so a card paid between the attempt and the return still counts. Partial cover shows **Partial: $X of $Y**.
 
-On Campium 5.0, when cover is complete but a covering bank payment has not settled yet, the line ends with **(pending)** and the Actions column shows **Settling, clears about Dec 18** (or plain **Settling** when no date is available). The date is about two bank business days after the covering payment. Tip: **Waiting for the bank payment to settle. It comes off this list on its own once it settles.** Once every covering bank payment has settled, the return leaves this tab on its own and moves to **Dismissed** on **ACH Returns & Rejects**. Tip when settled: **Payments since this return cover it.** Tip while pending: **Payments since this return cover it, but a bank payment among them has not settled yet. It is dismissed on its own once it settles.** There is no manual **Dismiss** on this tab in Campium 5.0. Classic CampiumDB still offers **Dismiss** once cover has settled.
+On Campium 5.0, when cover is complete but a covering bank payment has not settled yet, the line ends with **(pending)** and the Actions column shows **Settling, clears about Dec 18** (or plain **Settling** when no date is available). The date is about two bank business days after the covering payment. A covering bank payment the processor never confirms counts as settled after 7 bank business days with no return, and the return then auto-dismisses. If the processor says the debit did not settle, it stays **Settling**. Tip: **Waiting for the bank payment to settle. It comes off this list on its own once it settles.** Once every covering bank payment has settled, the return leaves this tab on its own and moves to **Dismissed** on **ACH Returns & Rejects**. Tip when settled: **Payments since this return cover it.** Tip while pending: **Payments since this return cover it, but a bank payment among them has not settled yet. It is dismissed on its own once it settles.** There is no manual **Dismiss** on this tab in Campium 5.0. Classic CampiumDB still offers **Dismiss** once cover has settled.
 
 ### Payment Plan and schedule detail
 
@@ -123,9 +123,9 @@ When **Admin → Site Settings → Payment Info** has **Run scheduled payments n
 
 ## ACH returns and rejects
 
-If your camp uses ACH bank account payments, you may also see **ACH returns & rejects** in the Payment Issues card. When there are open items, this line can show a count as well.
+If your camp uses bank account payments, you may also see **ACH Returns & Rejects** in the Payment Issues card. On Campium 5.0, Canadian camps see **PAD Returns & Rejects**. Classic still says **ACH**. When there are open items, this line can show a count as well.
 
-If you do not use ACH, this line may not appear. When it does appear, use it to open the ACH returns and rejects report and follow up on returned or rejected ACH payments.
+If you do not use bank payments, this line may not appear. When it does appear, use it to open the returns and rejects report and follow up on returned or rejected bank payments.
 
 ## Season context
 

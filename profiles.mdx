@@ -637,11 +637,21 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     On the **Sales** tab, use **Add Session** to enroll someone in a session. When that session's price depends on profile answers that are still missing, Campium shows those fields in the **Add Session** modal (heading such as **Set** the person's **answers and add**) instead of sending you elsewhere. Choose each answer, then **Save and add**. You need **Edit User Data** for the fields you can set in place (same idea as **Fix** on **Availability**). When you pick several sessions and one is refused, the result names what was **Added** and **Not added**.
 
+    **Waitlist status** starts on **Default**:
+
+    - **Default**: enroll them when the session has room. If it is full, they go on the wait list.
+    - **Add to session - ignore capacity**: enroll them even when the session is full.
+    - **Add onto the wait list**: put them on the wait list even when the session still has room.
+
+    A wait-listed session adds nothing to what the family owes until they come off the wait list. Confirm can say **This adds to what the family owes once they come off the wait list.** In the classic layout, the field is **Waitlist Status**, and the wait-list choice is **Add User Onto Waitlist**. See [Waitlist Report](/waitlist).
+
     ### Payment timeline
 
     On the **Sales** tab, open the payments area and click the history icon titled **Payment timeline** (needs **View the 'Sales' tab**). The modal title is **Payment timeline** or **Payment timeline:** plus the season name.
 
     Totals at the top: **Season total**, **Paid and credited**, and **Still owed**. Sort with **Newest first** (default) or **Oldest first**. Each row uses plain-language wording and badges such as **Paid** with a date, **Not paid**, **Skipped**, **Removed**, **Returned**, **Covered the** date **missed charge**, or **Not for this season**. Empty state: **No payments or scheduled charges for this season yet.**
+
+    When a scheduled charge is skipped as a possible duplicate, the timeline shows when it was skipped, with a **Skipped** badge. Camp staff can get an email titled **Scheduled charge skipped**. If the family still owes it, open the **Sales** tab and choose **Retry** on the skipped charge. If it is a duplicate, choose **Remove**.
 
     Act from the row when a charge still needs work:
 
@@ -681,6 +691,8 @@ Each tab focuses on a different part of the person’s record. Use these section
     ### Season invoice
 
     On the **Sales** tab, click **Invoice** (hover tip: **View invoice for this season**) to open a PDF of the family invoice for the season selected on that tab. It sits in the season summary at the top of the tab, beside **Request payment** (when the family owes a balance) and **Transfer balance**. The PDF opens in a new browser tab.
+
+    **Request payment** opens an email with the season's subject and message. On **Finix**, the payment link is created when you send, not when you open the box. Until then the message can show `[Payment link]`. Helper: `[Payment link]` **becomes the family's payment link when you press Send. The link works once and lasts 7 days.** If the balance changed since you opened the box, Campium says **The balance changed since you opened this. Close it and open it again to get the new amount.**
 
     Profiles open on your signed-in **Default Season** (from **Admin → Site Settings → Basic**). Changing the season filter on **Sales** keeps that choice while you stay on the same profile; opening a different profile starts again from your default season.
 
@@ -902,7 +914,7 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     - Under **Guardians**, use **Can pick up** to mark a guardian **Allowed** or **Not allowed** for each camper. Turning pickup off requires a staff-only **Reason**. The **Reason** column and **Pickup changes** history keep the audit trail. Blocked guardians are omitted from check-out on the web, app, and kiosk. See [Pickup privileges](/attendance#block-a-guardian-from-picking-up-a-camper).
 
-    - Under **Authorized Pickups**, review extra adults families added, and use **New Authorized Pickup** when needed. Contacts that match a blocked guardian show **Hidden at check-out**. On Campium 5.0, each row's menu offers **Edit** and **Turn off pickup** (or **Turn on pickup** for an **Inactive** row). Turn off confirm: **Stop offering** the name **at check-out for** the camper **?** / **They stay on this list as Inactive, and you can turn them back on. The Audit tab keeps a record.** / **Turn off pickup**. Turn on: **Let** the name **pick up** the camper **again?** / **Yes, allow pickup**. Toasts: **Authorized pickup turned off.** / **Authorized pickup turned on.** / **Authorized pickup saved.** Status shows **Active** or **Inactive**. Classic lists authorized people without those row actions. Edits from the portal, the app, and staff appear on the profile **Audit** tab as field **Authorized pickup**. The **Pickup Privileges** derived text lists only active people.
+    - Under **Authorized Pickups**, review extra adults families added, and use **New Authorized Pickup** when needed. Contacts that match a blocked guardian show **Hidden at check-out**. On Campium 5.0, each row's menu offers **Edit** and **Turn off pickup** (or **Turn on pickup** for an **Inactive** row). Turn off confirm: **Stop offering** the name **at check-out for** the camper **?** / **They stay on this list as Inactive, and you can turn them back on. The Audit tab keeps a record.** / **Turn off pickup**. Turn on: **Let** the name **pick up** the camper **again?** / **Yes, allow pickup**. Toasts: **Authorized pickup turned off.** / **Authorized pickup turned on.** / **Authorized pickup saved.** Status shows **Active** or **Inactive**. Each row can show **Added**, **Changed**, **Turned off**, or **Turned on** by the person's name on that date. A change from the parent portal or the app prefixes the name with **parent**. **See history** opens the **Audit** tab. Classic lists authorized people without those row actions and without a last-change line. Edits from the portal, the app, and staff appear on the profile **Audit** tab as field **Authorized pickup**. The **Pickup Privileges** derived text lists only active people.
 
     This tab helps front-desk and cabin staff verify that the person picking up a camper matches what the family has authorized.
 

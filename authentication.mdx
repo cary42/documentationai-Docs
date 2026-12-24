@@ -224,7 +224,7 @@ After a successful change, Campium marks the new address **Unverified**, sends a
 
     - Open the **Email Verification** message and select **Verify email address**.
 
-    - On **My Profile**, the primary address shows **Verified** or **Unverified**. Use **Resend** if the verification email is missing.
+    - On **My Profile**, the primary address shows **Verified** or **Unverified**. Use **Resend** if the verification email is missing. **Resend** only sends the verification link again. A different address is refused with **To use a different email address, go to My Profile and choose Change Email.**
   </Step>
 </Steps>
 
@@ -276,6 +276,10 @@ From an admin perspective, you should expect:
 - Campium still associates their provider account with a Campium user record.
 
 - Standard account-level restrictions in Campium (roles, permissions, status) still apply after sign-in.
+
+- If the login email was never verified, the first Google or Apple sign-in that proves that address takes over the account (**Sign in with Google** / **Sign in with Apple** on the admin site, **Continue with Google** / **Continue with Apple** on the portal). The old password stops working, other sessions end, and the person can use **Forgot password?** to set a new password.
+
+- If that account already has a passkey or two-factor sign-in, Google or Apple sign-in is refused until a password reset confirms the email. On the admin site the message is **The email address on your account has not been confirmed. Reset your password to confirm it, then sign in with Google or Apple.**
 
 <Callout kind="info" collapsed="false">
   If your organization prefers a specific sign-in method for admins versus portal users, communicate this in your onboarding materials so users know whether to use email and password or a social provider.

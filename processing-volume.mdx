@@ -1,12 +1,12 @@
 ---
 title: Processing volume report
 description: >-
-  See how much your camp processed by credit card and ACH over time, broken down
+  See how much your camp processed by credit card and bank payments over time, broken down
   by period and by card type.
 ---
 ## What the Processing volume report shows
 
-Use the Processing volume report to see how much money your camp processed through credit card and ACH payments over a date range. Summary tiles show the totals at a glance, a **By period** table (and chart) tracks volume over time, and a **card type** table breaks card volume down by brand.
+Use the Processing volume report to see how much money your camp processed through credit card and bank payments over a date range. Summary tiles show the totals at a glance, a **By period** table (and chart) tracks volume over time, and a **card type** table breaks card volume down by brand. On Campium 5.0, Canadian camps see **PAD** on the bank tiles, chart, and columns. Classic still says **ACH**.
 
 <Callout kind="info" collapsed="false">
   This report is for camp administrators. It focuses on **processed payment volume** by method, not on revenue, discounts, or balances.
@@ -33,7 +33,7 @@ Use the controls in the page header, then select **Apply**.
 Click a tile to open **Financials → Payments** with the same date range and seasons, and with the matching payment type already selected.
 
 <ParamField body="Total processed" param-type="currency" required="true" deprecated="false">
-  Combined credit card and ACH volume for the selected range. Title: **View these payments**.
+  Combined credit card and bank volume for the selected range. Title: **View these payments**.
 </ParamField>
 
 <ParamField body="Credit card" param-type="currency" required="true" deprecated="false">
@@ -41,19 +41,19 @@ Click a tile to open **Financials → Payments** with the same date range and se
 </ParamField>
 
 <ParamField body="ACH" param-type="currency" required="true" deprecated="false">
-  ACH volume, with the transaction count beneath it. Title: **View ACH payments**. Opens Payments with **ACH** checked.
+  Bank volume, with the transaction count beneath it. Title: **View ACH payments** (Canadian camps on Campium 5.0: **View PAD payments**). Opens Payments with **ACH** checked (Canadian Campium 5.0: **PAD**). Classic still says **ACH**.
 </ParamField>
 
 ## By period
 
-Each row is one time bucket (day, month, or year, per your **Group by** choice). A line chart above the table plots card and ACH amounts over the same periods.
+Each row is one time bucket (day, month, or year, per your **Group by** choice). A line chart above the table plots card and bank amounts over the same periods.
 
 <ParamField body="Period" param-type="text" required="true" deprecated="false">
   The time bucket. When grouped by month or year, select a period to drill into its days.
 </ParamField>
 
 <ParamField body="Total" param-type="currency" required="true" deprecated="false">
-  Combined card and ACH volume for the period.
+  Combined card and bank volume for the period.
 </ParamField>
 
 <ParamField body="CC amount / CC # / CC txn %" param-type="mixed" required="true" deprecated="false">
@@ -61,7 +61,7 @@ Each row is one time bucket (day, month, or year, per your **Group by** choice).
 </ParamField>
 
 <ParamField body="ACH amount / ACH # / ACH txn %" param-type="mixed" required="true" deprecated="false">
-  ACH volume, ACH transaction count, and ACH transactions as a share of the period.
+  Bank volume, bank transaction count, and bank transactions as a share of the period. On Campium 5.0, Canadian camps see **PAD amount**, **PAD #**, and **PAD txn %**. Classic still says **ACH**.
 </ParamField>
 
 A footer row totals the columns across all periods.
