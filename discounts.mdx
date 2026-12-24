@@ -35,6 +35,8 @@ Use this page when you want to:
 
 The page lists your discounts. Beside the table search, use the **Active**, **Inactive**, and **Archived** pills (each with a count) to filter the list. The **Code Checker**, **Failed Tries**, **Multi-Session**, and **Pay In Full Default** buttons above the list each open a panel for that tool.
 
+On Campium 5.0, **Admin → Discounts** also has **See it first**. It opens a click-through of creating a discount (**Create a discount or discount code**). **Do it with me** starts the live walkthrough. On a phone, **See it first** is in the **Discount tools** menu. See [Walkthroughs](/walk-me-through).
+
 <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/discounts-toolbar.png" width="2080" height="270" alt="The Discounts page header with the Code Checker, Multi-Session, Pay In Full Default, Failed Tries and Add discount buttons" />
 
 **Failed Tries** opens **Codes parents tried that did not apply**. Helper: **Every discount code a parent typed at checkout in the last 90 days that did not apply, with the message they saw.** Columns: **When**, **Parent**, **Form**, **Typed**, **Result**, and **Closest code**.
@@ -175,13 +177,13 @@ Create a discount to run a promotion, offer financial aid, make a staff-only adj
     **Apply to all sessions** is on by default:
 
     - On: A percent discount applies to every eligible session for that child.
-    - Off: A percent discount applies only to the child's lowest-priced session.
+    - Off: A percent discount applies only to the child's cheapest eligible session. Checkout uses that same rule.
   </Step>
 
   <Step title="Choose how sessions are counted across children" icon="settings" title-type="p">
     For a **Code discount**, tick **Combine all children's sessions** (off by default) when a family has more than one child:
 
-    - On for a **Percent** discount: The percent is computed across all children's sessions combined. At portal checkout, that entire-sale code applies **once per cart**, not once per camper. Entering it again shows **Discount already applied.**
+    - On for a **Percent** discount: The percent is computed across all children's sessions combined. At portal checkout, that combined code applies **once per family per checkout**, not once per camper. Entering it again shows **Discount already applied.**
     - On for a **Fixed amount** discount: The flat amount credits **once per family per season** (not once per child), and Campium skips it if that sale already has the same discount for the season.
     - Off: The discount is computed separately for each child.
 
@@ -227,8 +229,8 @@ Create a discount to run a promotion, offer financial aid, make a staff-only adj
   <Step title="Choose calculation order" icon="settings" title-type="p">
     **Apply after other discounts** is off by default:
 
-    - On: Calculate this discount after other discounts.
-    - Off: Use standard calculation order with other discounts.
+    - On: A percent comes off after that camper's earlier credits. For a combined code, it comes off after the family's earlier credits.
+    - Off: A percent comes off the full price.
   </Step>
 
   <Step title="Add optional date window" icon="calendar" title-type="p">

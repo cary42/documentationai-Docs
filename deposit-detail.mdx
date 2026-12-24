@@ -10,9 +10,9 @@ The **Deposit Detail** report is the payment-by-payment drill-down behind your d
 
 You reach Deposit Detail two ways:
 
-- **Overview** – with no batch selected, it lists individual credit card and ACH payments for a season and date range.
+- **Overview** – with no batch selected, it lists individual credit card and ACH payments for a season and date range. On Campium 5.0, Canadian camps see **PAD** instead of **ACH**. Classic still says **ACH**.
 
-- **Batch view** – opened from a specific processor batch (for example **AMEX**, **Visa/MC**, **Visa/MC/Discover**, **ACH**, or **ACH Return**), showing only the payments in that batch, with a **Generate PDF** button.
+- **Batch view** – opened from a specific processor batch (for example **AMEX**, **Visa/MC**, **Visa/MC/Discover**, **ACH**, or **ACH Return**), showing only the payments in that batch, with a **Generate PDF** button. On Campium 5.0, Canadian camps see **PAD** and **PAD Return** instead. Classic still says **ACH**.
 
 If your camp uses a newer processor (such as Finix or Payabli), Deposit Detail has no overview: opening it without a batch shows **Pick a batch to see its payments.** with a **Go to Deposit Summary** button.
 
@@ -74,13 +74,15 @@ Each row is one payment.
   The payment total.
 </ParamField>
 
-For **Payabli** batches, Deposit Detail can show estimated **Fees** and **Net** with a note such as: **Fees are estimated from your rates: card [rate], ACH [rate]. Payabli bills actual processing fees monthly, not per batch.** Finix camps continue to show settlement fees from the processor.
+For **Payabli** batches, Deposit Detail can show estimated **Fees** and **Net** with a note such as: **Fees are estimated from your rates: card [rate], ACH [rate]. Payabli bills actual processing fees monthly, not per batch.** On Campium 5.0, Canadian camps see **PAD** in that rate note. Classic still says **ACH**. Finix camps continue to show settlement fees from the processor.
 
 On a Finix batch, when Finix has not posted fees yet, **Fees** and **Net** (including KPI tiles and footer totals) can show a **Pending** badge instead of a dash. Hover: **Finix has not posted fees for this settlement yet. They usually appear a few days after it closes, once Finix approves it.** Use the back arrow beside the page title to return to the summary list.
 
 On a closed Finix batch that is not pending, when the fee lines inside the batch do not add up to the fee total, a note under the **Fees** KPI and the Fees footer can read **Rows add to** that amount (the same wording and hover as [Deposit Summary](/deposit-summary)).
 
 On a Finix batch, when settlement fees exist that are not tied to any payment row (for example card authorizations or the bank payout), Deposit Detail adds a `$0` row with reason **Finix fees not tied to a payment (card authorizations, bank payout)**. That row carries the leftover fee amount so the **Fees** column adds up to the settlement total. Like other unmatched settlement rows, it has no **Reconcile** button.
+
+When a batch has bank returns, a **ACH returns** tile can appear (Canadian camps on Campium 5.0: **PAD returns**). Classic still says **ACH returns**.
 
 The **Subproduct** column appears on Deposit Detail (and on Deposit Summary **All transactions**) only when at least one row has a subproduct.
 
