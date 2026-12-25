@@ -47,7 +47,7 @@ The **Families** table lists **Guardian 1**, **Enrollee Name** (source-season en
 Above the table, the export toolbar offers **Copy**, **Excel**, **CSV**, **PDF**, **Print**, and **Email**. Exports omit the **Actions** column.
 
 <Callout kind="alert" collapsed="false">
-  Transferring balances creates real **Balance Transfer** ledger rows and zeros the source season balance for each family that moves. Review the preview carefully before you confirm.
+  Transferring balances creates real **Balance Transfer** ledger rows and zeros the source season balance for each family that moves. Review the preview carefully before you confirm. If a transfer cannot finish, neither season's balance changes for that family. Both halves save, or neither does.
 </Callout>
 
 ## Run the transfer
@@ -55,13 +55,14 @@ Above the table, the export toolbar offers **Copy**, **Excel**, **CSV**, **PDF**
 ### All ready families
 
 1. Click **Transfer balances**.
-2. Confirm the dialog (it names the seasons, how many families will move, **Credit to move**, and **Balance owed to carry**). The confirm button is labeled **Transfer balances**.
-3. When it finishes, Campium reports how many families transferred and how many were skipped.
+2. Confirm **Transfer balances**. The dialog names what moves: how many families, the source and destination seasons, credit total, and amounts owed. If you typed in the family search, it adds **This includes all N families, not only the ones in your search.** It also says **Families already transferred are skipped.** and **There is no undo button. To reverse one, use Transfer balance on that family's profile.**
+3. On Campium 5.0, a large run shows progress **Transferring: N of N families. Keep this page open.** Leave the page open until it finishes.
+4. When it finishes, Campium reports how many families transferred and how many were skipped.
 
 ### One family
 
 1. On that family's row, click **Transfer**.
-2. Confirm: **Transfer [amount] credit/owed for [family] from [source] to [destination]?**
+2. Confirm **Transfer**. The dialog names what moves, for example **Move the $80.00 Sam Rivera owes from Summer 2025 to Summer 2026?** or **Move the $250.00 credit Avery Nguyen has from Summer 2025 to Summer 2026?** It adds **There is no undo button. To reverse it, use Transfer balance on the family's profile.**
 3. Campium posts the transfer for that family only.
 
 Afterward, you can review individual transfers on [Credits](/negative-balance), in **Financials → Payments** filtered to **Balance Transfer**, or with [Balance Transfer Utilization](/balance-transfer-utilization).

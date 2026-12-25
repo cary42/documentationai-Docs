@@ -38,7 +38,7 @@ Summary tiles:
 
 | Tile | Meaning |
 | --- | --- |
-| **Emails to send** (or **People** when the send is not due yet) | How many reminder emails are waiting |
+| **Emails that will send** | How many reminder emails are waiting. A note can read **N people have no email address** (or **1 person has no email address**). In the classic layout, this tile is **Emails to send**, or **People** when the send is not due yet. |
 | **Scheduled payments** | Payments those emails cover |
 | **No payment method** | Rows where the email will say there is no payment method |
 
@@ -56,12 +56,14 @@ The **Upcoming charge emails** table columns:
 | **Family** | Family name (links to the profile when available) |
 | **Recipient** | Person and email. **Will not send** when there is no email address, with a **Fix** link to that person's profile |
 | **Reminder** | Which reminder day this is |
-| **Amount** | Payment amount. When several payments for the same person share that send day, the amount cell can show **One email, N payments, $X** so you see they ride in one combined message. |
+| **Amount** | Payment amount. When several payments for the same person share that send day, the amount cell can show **One email, N payments, $X** so you see they ride in one combined message. The amount footer counts each payment once, even when two guardians share it. |
 | **Season** | Season for the payment |
 | **Payment method** | Method on file, or **No payment method** with a **Fix** link to the family profile at **Payment Methods on File** |
 | **Preview** | Eye button opens **Email preview** with the subject and message for that row (including combined same-day lines when they apply). Footer: **Close** and **Send test to me**. |
 
 Each guardian gets at most one upcoming charge email per send day. When more than one payment for that person shares the send day, Campium combines them into that one email.
+
+The table footer counts **N people, N payments** for the rows on screen.
 
 If payments were scheduled after today's email already went out, a note titled **Added after today's email** explains that nothing has been sent for them yet and that this page does not queue the overnight send.
 

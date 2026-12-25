@@ -107,6 +107,8 @@ On **Online Attendance – All Sessions**, use the **Session** dropdown to narro
 
 When you open a session from **Online Attendance – By Session**, the **Session** dropdown appears with that session selected so you can switch groups without going back to the list. Choosing **All Sessions** from there stays within that session's season. Seasons that track attendance by profile weeks do not show this dropdown.
 
+On Campium 5.0, if the date is not today, a banner reads **Recording for `{date}`, not today.** Use **Switch to today** to return.
+
 </Step>
 
 <Step title="Record check-in, check-out, or absence" icon="check-circle">
@@ -116,15 +118,19 @@ Use the action buttons in each camper row.
 | Action | How it works |
 |---|---|
 | **Check-in** | Click **Check-in** to record arrival. The system adds a timestamp immediately. After a **Check-out**, **Check-in** appears again so a camper who left can return the same day. |
-| **Check-out** | Click **Check-out** to record departure. If **Pickup Popup** is on, select who is picking up the camper. **Check-out** stays unavailable while the row shows **Absent**. |
+| **Check-out** | Click **Check-out** to record departure. If **Pickup Popup** is on, Campium 5.0 opens **Check out `{name}`** and asks you to **Choose who is picking up**. You need an approved pickup person. If nobody is approved, the dialog says **No one is approved to pick up `{name}`. Call the office before releasing them.** **Check-out** stays unavailable while the row shows **Absent**. |
 | **Absent** | Click **Mark Absent** when the camper is not coming that day. |
-| **Undo** | Use **undo** beside the recorded action to reverse a mistake. |
+| **Undo** | Use **undo** beside the recorded action to reverse a mistake. On Campium 5.0, undoing a check-out that recorded a pickup person (or a signature) asks first and names the camper and pickup, for example **Undo `{name}`'s 3:02 PM check-out?** Confirm with **Yes, undo check-out**. |
 
 You can record more than one check-in and check-out on the same day, unless you turned off **Multiple Check-Ins Per Day** (see [Before you start](#before-you-start)). Times list in order (for example `8:02 AM, 1:15 PM`). Those times, including in the Campium mobile app, follow your camp **Time zone** from **Admin → Business Info & Logo → Time zone**. The Campium mobile app follows the same rules. See [Mobile App](/mobile-app#my-groups).
 
 A day cannot be both **Absent** and have check-in or check-out times. See [Absent and check-in cannot both apply](#absent-and-check-in-cannot-both-apply).
 
-A summary line at the top shows totals for checked in, checked out, absent, and total enrollment.
+On Campium 5.0, a summary line for today reads **N still here / N checked out / N absent / N campers** (your camper label). Another day's line says **not checked out** instead of **still here**.
+
+On Campium 5.0, the roster refreshes every 60 seconds while this tab is in front.
+
+If a save fails, the message can name the camper, for example that they are already checked out.
 
 </Step>
 
@@ -139,6 +145,8 @@ Use notes for front-desk details that staff may need later the same day, such as
 <Step title="Adjust roster display" icon="monitor">
 
 Click **Display Columns** to choose which profile fields appear on the roster, such as bunk, grade, or allergies.
+
+On Campium 5.0, an allergy chip can appear by the camper's name: **Allergy:** plus the allergy, or **EpiPen**. Answers like none, n/a, or no allergies do not show. An EpiPen how-many answer shows as **EpiPen**, not a number.
 
 Your organization's selection is saved for future attendance views. On some rosters, you can also use **Show Photos** or **Hide Photos** for faster visual identification.
 
@@ -203,9 +211,9 @@ Select the **season** and **date range** you want to review. The default range o
 
 The table typically includes:
 
-- **Session name** — click the session name to drill into daily detail.
-- **Unique Check-Ins** — distinct campers who checked in at least once during the selected range.
-- **Total Absences** — absence records during the selected range.
+- **Session name**: click the session name to drill into daily detail.
+- **Unique Check-Ins**: distinct campers who checked in at least once during the selected range.
+- **Total Absences**: absence records during the selected range.
 
 Footer totals summarize all listed sessions.
 
@@ -296,6 +304,8 @@ Use this report for front-desk binders, dismissal review, reminder emails, or ex
 ### Pickup selection at check-out
 
 When **Pickup Popup** is enabled, staff choose the pickup person during check-out. That selection appears on the roster and in related reporting. Guardians marked **Not allowed** do not appear in the list.
+
+On Campium 5.0, the check-out dialog is titled **Check out `{name}`**. The pickup list placeholder is **Choose who is picking up**. Changing the pickup person clears a signature that was already drawn, so the new person is not recorded with someone else's signature. If nobody is approved, you see **No one is approved to pick up `{name}`. Call the office before releasing them.** and cannot finish check-out.
 
 ### Pickup signature at check-out
 
@@ -423,6 +433,7 @@ Check your access and the current record state:
 - Refresh the page and try again.
 - If a partial record appears, use **undo** and then retry the action.
 - If the row shows **Absent**, click **undo** next to **Absent** before using **Check-in**.
+- On Campium 5.0, an error can name the camper (for example that they are already checked in or already checked out).
 
 </Expandable>
 

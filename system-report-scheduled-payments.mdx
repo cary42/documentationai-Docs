@@ -37,7 +37,7 @@ The Scheduled Payments Report includes season and payment type filters, a month 
 
 ### Season and Payment type
 
-Use the season picker under the page title and the payment type buttons above the table to narrow the list. Payment type buttons are **All**, **Card**, **Bank (ACH)** (Canadian camps: **Bank (PAD)**), **No account**, **Held by pending camper**, and **Cleared**, each with a count. Changes update the table right away. The chart shows every type.
+Use the season picker under the page title and the payment type buttons above the table to narrow the list. Payment type buttons are **All**, **Card**, **Bank (ACH)** (Canadian camps: **Bank (PAD)**), **No account**, **Held by pending camper**, **Skipped as possible duplicate**, and **Cleared**, each with a count. Changes update the table right away. The chart shows every type. In the classic layout, the payment type dropdown does not include **Skipped as possible duplicate**.
 
 **Cleared** lists missed charges that a later successful payment covered in the last week. Those rows can show a **Cleared by a payment** badge with the date.
 
@@ -48,6 +48,18 @@ Open **Held by pending camper** from the dashboard **Payment Issues** card (with
 Those rows wait when **Admin → Site Settings → Payment Info** has **Run scheduled payments normally when there is a pending enrollee** turned off, and every camper the installment pays for is still pending. A payment for an approved camper still runs even if a sibling is pending. They show a **Held by pending camper** badge, who they are **Waiting on**, plus **Approve camper** and **Open profile**. After you approve the camper, the row can show **Camper approved** / **Not charged yet** with **Charge now**. Approving a pending camper can also open **Charge the held payment?** (or **Charge the N held payments?**) with **Charge now**, **Remove it** / **Remove them**, or **Decide later**. Helper text: **Remove keeps the amount owed and moves it to the remaining payments.** You need **Sales** tab access and **Process Payments** for those charge actions. Held rows do not re-run on their own until you charge them.
 
 Open ACH returns of plan charges can also appear on this report as display-only failed rows with an **ACH returned** badge. Their email icon opens the ACH return notice.
+
+### Skipped as possible duplicate
+
+On Campium 5.0, open **Skipped as possible duplicate** from the payment type buttons when a scheduled charge was not run because a matching payment already existed.
+
+Those rows show:
+
+- Badge **Skipped: possible duplicate**
+- Detail **Skipped** and the date and time
+- Reason **Already paid: $X on** the earlier payment date**, card ending** (or **bank account ending**) the last four, or **Earlier payment not found. Check the profile.**
+
+**Retry** stays available. Use **Remove** (not **Dismiss**) to take the skipped charge off the schedule. Confirm **Remove the skipped $X charge for** the family name **?** Body: **It comes off the schedule and is not charged. Remove it only if the earlier payment covers it.** The confirm button is **Remove**. Toast: **The skipped charge was removed.**
 
 ### Decline reminder timeline and Pause reminders
 
@@ -88,7 +100,7 @@ The main table lists one row per scheduled payment. Each row includes an **Actio
 
 #### Actions
 
-Use this first column for row-level actions: the email icon (**Send a payment email**), the retry icon (**Retry payment**) on a declined charge, and **Charge now** on a held charge whose campers are approved. **Dismiss** sits in the **Payment Since** column when a later successful payment covers a declined charge.
+Use this first column for row-level actions: the email icon (**Send a payment email**), the retry icon (**Retry payment**) on a declined or skipped charge, **Remove** on a skipped possible-duplicate charge, and **Charge now** on a held charge whose campers are approved. **Dismiss** sits in the **Payment Since** column when a later successful payment covers a declined charge.
 
 #### Payment Since
 
@@ -166,7 +178,7 @@ Use these steps to configure and view the Scheduled Payments Report for your cur
   </Step>
 
   <Step title="Pick a payment type" icon="settings" titleType="p">
-    Click a payment type button (**All**, **Card**, **Bank (ACH)**, and so on) to choose which scheduled payments you want to review. The table below updates to show only payments that match. The **Expected Income** chart keeps showing every type.
+    Click a payment type button (**All**, **Card**, **Bank (ACH)**, **Skipped as possible duplicate**, and so on) to choose which scheduled payments you want to review. The table below updates to show only payments that match. The **Expected Income** chart keeps showing every type. In the classic layout, the dropdown does not include **Skipped as possible duplicate**.
   </Step>
 
   <Step title="Choose profile fields to display" icon="users" titleType="p">

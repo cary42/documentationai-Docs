@@ -34,7 +34,20 @@ A **Notice of Change** is different: the bank accepted the payment but sent upda
 
 If the family has a payment plan with a balance but no primary method, they can see **Your payment plan needs a payment method** instead (one banner at a time; ACH return wins when both apply). Custom plans and plans you exclude from **Families Without Primary Payment Method** do not trigger that plan banner. See [Payment Methods](/payment-methods#payment-method-alerts-on-the-parent-portal).
 
-On US camps, after a bank return because the account number was wrong, the family must confirm the numbers before they add another bank account. They use **Check your bank account first** with **Photo of a check**, or they tick **I don't have a check** and type the account number twice. They can still pay with a card. Campium does not store the photo. Canadian camps are not affected. Cards, accounts already on file, and staff screens are unchanged.
+On US camps, after a bank return because the account number was wrong, the family must confirm the numbers before they add another bank account. They use **Check your bank account first** with **Photo of a check**, or they tick **I don't have a check** and type the account number twice. They can still pay with a card. Campium does not store the photo. Canadian camps are not affected. Cards and accounts already on file are unchanged.
+
+## What staff see when the account number was wrong
+
+On US camps in Campium 5.0, staff see a **Needs to confirm bank account** badge when the bank said the account number was wrong and the parent still needs to confirm it. Title: **The bank said the account number was wrong. The parent must add a check photo, or type the number twice, before adding another bank account.**
+
+You see it:
+
+- In the **Reason** cell on **Financials → ACH Returns & Rejects** (Canadian camps: **PAD Returns & Rejects**; this check is US only)
+- Above the **Payments** list on the family's profile
+
+After they confirm, a muted line can read **Confirmed by check photo on** the date**, account ending** the last four, or **Confirmed by typing the account number twice on** the date**, account ending** the last four. The profile helper adds: **The bank said the account number was wrong. To add another bank account, the parent must add a check photo or type the number twice. Each check is good for one hour. Cards are not affected.**
+
+The classic ACH returns table may not show this badge. See [ACH Returns and Rejects](/ach-returns#needs-to-confirm-bank-account).
 
 ## Optional: email the family
 
