@@ -35,7 +35,7 @@ Use this page when you want to:
 
 The page lists your discounts. Beside the table search, use the **Active**, **Inactive**, and **Archived** pills (each with a count) to filter the list. The **Code Checker**, **Failed Tries**, **Multi-Session**, and **Pay In Full Default** buttons above the list each open a panel for that tool.
 
-On Campium 5.0, **Admin → Discounts** also has **See it first**. It opens a click-through of creating a discount (**Create a discount or discount code**). **Do it with me** starts the live walkthrough. On a phone, **See it first** is in the **Discount tools** menu. See [Walkthroughs](/walk-me-through).
+On Campium 5.0, the **Walkthroughs** control on this page can offer **Create a discount or discount code** for a live step-by-step guide. See [Walkthroughs](/walk-me-through).
 
 <Image src="https://raw.githubusercontent.com/cary42/documentationai-Docs/main/images/ui/discounts-toolbar.png" width="2080" height="270" alt="The Discounts page header with the Code Checker, Multi-Session, Pay In Full Default, Failed Tries and Add discount buttons" />
 
@@ -430,8 +430,8 @@ The **Preview** calculator in the **New discount** and edit windows shows how a 
     Click **Calculate**. For each person you see their sessions total, each discount line applied (the discount you are editing, sibling discounts, and multi-session tier discounts), and the **Net:** amount after discounts. Click **show details** for the line-by-line breakdown. An **Order total:** line shows the combined totals.
   </Step>
 
-  <Step title="Check for warnings" icon="alert-triangle" title-type="p">
-    The preview flags problems such as a discount outside its start and end dates, a discount skipped as a duplicate for the family, an archived discount, or sessions the discount does not match. Fix these before you save.
+  <Step title="Check why a discount did not apply" icon="alert-triangle" title-type="p">
+    On Campium 5.0, Preview shows a reason on each camper when the discount you are editing did not apply. The line starts with **Not applied:** (when no discounts applied to that child) or **This discount isn't applied:** (when other discounts applied but this one did not), then the reason: it starts or ended on a date, it reached its usage limit or **Maximum total**, sibling rank (for example the highest-priced child pays full price), session count for a multi-session tier, **Allow Discount** is **No** on the session, the session is on the wait list, the session has no price, or the session is not one this discount covers. Classic CampiumDB still shows the older date warning (**This discount is outside its start/end dates, so it would not apply today.**) instead of those per-camper reason lines. Fix the cause before you save.
   </Step>
 
   <Step title="Adjust and re-preview" icon="refresh-cw" title-type="p">

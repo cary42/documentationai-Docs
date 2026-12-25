@@ -37,21 +37,23 @@ The summary cards show:
 | --- | --- |
 | **Ready to zero out** | Families with a credit, plus the credit total. Click the card to sort the table by season balance (largest credit first, then flip to smallest). Helper: **Sorted by season balance, largest credit first. Click Ready to zero out to flip.** |
 | **Zero balance** | Families already at $0.00 (**Already at $0.00**) |
+| **Skipped: owes money** | Families with a balance owed. Note: **Left as they are**. Expand **N families skipped because they owe money** (or **1 family skipped because it owes money**) to see **Guardian 1** and the amount owed. |
 
 The **Credits to zero out** table lists **Guardian 1**, **Season Balance**, and **Adjustment**, with a **Total** row for the balances. Money columns sort as numbers. The table shows up to **300** rows by default (you can choose 25, 50, 100, 300, or All). Seasons in the dropdown are ordered by season end date, newest first.
 
 Above the table, the export toolbar offers **Copy**, **Excel**, **CSV**, **PDF**, **Print**, and **Email**.
 
 <Callout kind="alert" collapsed="false">
-  Zeroing out credits posts real adjustments and sets each family's season balance to $0.00. Review the preview before you confirm.
+  Zeroing out credits posts real adjustments and sets each family's season balance to $0.00. There is no undo button. Review the preview before you confirm.
 </Callout>
 
 ## Run the zero-out
 
 1. Click **Zero out credits**.
-2. Confirm the dialog (it names the season, how many families will be adjusted, and the total credit to clear). The confirm button is labeled **Zero out credits**.
-3. When it finishes, Campium reports how many families were adjusted and how many were skipped.
-4. Families that fail appear under **Families not adjusted** above the table, each with a profile link, id, and reason. The summary notes that they **could not be adjusted. They are listed above the table.** Later chunks of the same run skip those families instead of retrying them first every call.
+2. Confirm **Zero out credits**. The dialog names the season, how many families will be adjusted, and the total credit to clear. If you typed in the family search, it adds **This includes all N families, not only the ones in your search.** It also says **There is no undo button.**
+3. On Campium 5.0, a large run can show **Large run:** how many families are ready, then **The run goes in steps and shows how many are done. Keep this page open until it finishes.**
+4. When it finishes, Campium reports how many families were adjusted and how many were skipped.
+5. Families that fail appear under **Families not adjusted** above the table. Each line names **Guardian 1**, with a profile link, and the reason. The summary notes that they **could not be adjusted. They are listed above the table.** Later chunks of the same run skip those families instead of retrying them first every call.
 
 ## Related pages
 

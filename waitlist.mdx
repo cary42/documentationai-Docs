@@ -58,11 +58,13 @@ When you change a dropdown, the page reloads to show only the campers waiting fo
 
 ## What you will see on the list
 
-Each row on the Waitlist Report shows one wait-listed registration, oldest first.
+Each row on the Waitlist Report shows one wait-listed registration, oldest first (the first person who joined a session is first in that session's line).
 
 The columns are:
 
 - **User**: The camper, linked to their profile.
+
+- **Position** (Campium 5.0): Place in that session's wait list, such as `2 of 26`. Each session has its own line. Classic has no **Position** column.
 
 - **Status**: The current situation for that session:
 
@@ -82,7 +84,7 @@ The columns are:
 
 - **Season**, **Sibling** (Yes or No), and **Email** (the family's primary email).
 
-- **Registration Date**: When the camper joined the wait list, so you can see who has been waiting longest.
+- **Joined** (Campium 5.0): When the camper joined the wait list, so you can see who has been waiting longest. Classic still labels this **Registration Date**.
 
 To add profile fields as extra columns, click **Display Columns**, check the fields you want under **Profile Fields Display Settings**, and click **Save Profile Field Settings**.
 
@@ -144,7 +146,7 @@ Use the **Email me when someone joins a wait list** checkbox in the report toolb
 
 ### Accept or invite someone when a spot opens
 
-When the status shows **Open Spot**, use the **Wait List** pop-up to accept, invite, or remove someone from the wait list.
+Use the **Wait List** pop-up to accept, invite, or remove someone from the wait list. You can still add or invite when the session is full. Campium 5.0 asks you to confirm.
 
 <Steps>
   <Step title="Open the Wait List pop-up" icon="check-circle" title-type="p">
@@ -152,7 +154,7 @@ When the status shows **Open Spot**, use the **Wait List** pop-up to accept, inv
 
     - Find the camper you want to work with.
 
-    - Click the arrow icon (tooltip **Accept / Reject User Into Session**) on that camper's row to open the **Wait List** pop-up.
+    - On Campium 5.0, click **Accept or reject** on that row. The dialog title is **Wait list:** plus the camper's name. In the classic layout, click the arrow icon (tooltip **Accept / Reject User Into Session**) to open the **Wait List** pop-up.
   </Step>
 
   <Step title="Choose an action" icon="settings" title-type="p">
@@ -188,7 +190,9 @@ When the status shows **Open Spot**, use the **Wait List** pop-up to accept, inv
 
     - The checkbox is hidden when you choose a response window, because the invite email always goes out, and when you choose **Remove / Reject**.
 
-    - Click **Save** to apply your choices, or **Close** to leave without changes.
+    - On Campium 5.0, if the session has no room, a banner in the dialog reads **`{session}` is full.** plus how many spots are taken (for example **40 of 40 spots are taken.**). Confirming then asks **`{session}` is full. Add `{name}` anyway?** or **Invite `{name}` anyway?** Use **Add to session** when you are moving them in now, **Send invitation** when you chose a response window, or **Remove from wait list** when the action is **Remove / Reject**.
+
+    - In the classic layout, click **Save** to apply your choices, or **Close** to leave without changes.
   </Step>
 </Steps>
 
@@ -226,9 +230,9 @@ If a family tells you they are no longer interested, or you want to clean up old
 
     - Find the camper you want to remove.
 
-    - Click the trash icon (tooltip **Remove User From Wait List**) on that row.
+    - On Campium 5.0, open the row menu and choose **Remove from the wait list**. Campium asks **Remove `{name}` from the wait list?** and names the session. Click **Remove** to confirm. You can also choose **Remove / Reject** in **Accept or reject** and confirm with **Remove from wait list**.
 
-    - Campium asks **Remove this user from the wait list?** Click **Remove** to confirm.
+    - In the classic layout, click the trash icon (tooltip **Remove User From Wait List**). Campium asks **Remove this user from the wait list?** Click **Remove** to confirm.
   </Step>
 </Steps>
 

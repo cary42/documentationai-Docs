@@ -44,8 +44,7 @@ When **Enable Kiosk Mode** is on, families see a **Show QR Code** option on the 
 
 <Step title="Open the Attendance Kiosk" icon="folder">
 
-- Go to **Reports** in your menu.
-- Select the **System** reports group.
+- Go to **Reports → System Reports**.
 - Click **Attendance Kiosk**.
 
 </Step>
@@ -61,7 +60,7 @@ Staff use the Attendance Kiosk from the kiosk page to choose the right mode and 
 <Step title="Choose mode and display options" icon="monitor">
 
 - On the kiosk page, select **Check-in** or **Check-out** mode.
-- Turn **Display Profile Info** on if you want to show a quick camper or family summary after each scan.
+- Turn **Display Profile Info** on if you want to show a quick camper summary after each scan. On Campium 5.0, **Display Profile Info** starts off. The profile then shows **Camper** and **Parents** only (no **Family Balance**). In the classic layout, **Display Profile Info** starts on, and the profile also includes **Family Balance**.
 
 </Step>
 
@@ -83,6 +82,8 @@ Staff use the Attendance Kiosk from the kiosk page to choose the right mode and 
 </Steps>
 
 If a camper was already marked **Absent** for the day, a successful **Check-in** on the kiosk clears that **Absent** flag so the day does not show as absent alongside real check-in times. See [Attendance](/attendance#absent-and-check-in-cannot-both-apply).
+
+On Campium 5.0, if the kiosk date is not today, a banner reads **Recording for `{date}`, not today.** Use **Switch to today** to return.
 
 <Callout kind="tip">
 
@@ -106,7 +107,9 @@ You do not need to pre-select a session before scanning. The kiosk only asks for
 
 Pickup selection appears only when you use the pickup features and the kiosk is in Check-out mode.
 
-When you are in **Check-out** mode and **Pickup Popup** is turned on, the kiosk shows the list of approved pickup people for that camper after you scan. Staff select the correct pickup person and then tap **Check-out** to record who picked up the camper.
+When you are in **Check-out** mode and **Pickup Popup** is turned on, the kiosk shows the list of approved pickup people for that camper after you scan. On Campium 5.0 the prompt is **Who is picking up `{name}`?** Staff select the correct pickup person and then tap **Check-out** to record who picked up the camper. Changing the pickup person clears a signature that was already drawn.
+
+If nobody is approved to pick up the camper, kiosk check-out can say **Please see a staff member to check out `{name}`.**
 
 <Callout kind="alert">
 
@@ -140,7 +143,7 @@ Make **Undo** part of your front desk training so staff correct mistakes immedia
 Follow these practices to keep attendance accurate and lines moving quickly.
 
 - **Confirm the mode before scanning.** Always check that the kiosk is in **Check-in** or **Check-out** as needed before scanning the next camper.
-- **Keep Display Profile Info on during busy times.** The quick profile view helps staff confirm the right camper and avoid mix-ups when many families arrive at once.
+- **Turn Display Profile Info on during busy times.** It starts off on Campium 5.0. The quick profile view helps staff confirm the right camper and avoid mix-ups when many families arrive at once.
 - **Use QR as the default, PIN as backup.** QR codes are faster and reduce typing errors. Use PIN entry only when a QR code is not available.
 - **Use Undo immediately if something looks off.** If staff notice the wrong camper, session, or pickup person, tap **Undo** and redo the scan while the family is still present.
 

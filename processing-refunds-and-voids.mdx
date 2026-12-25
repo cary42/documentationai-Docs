@@ -88,7 +88,7 @@ When an ACH (bank) payment cannot be refunded yet, the profile **Sales** tab can
 3. Enter **Refund amount** and **Reason**.
 4. Click **Schedule refund for** that date, or **Add a credit instead** (opens **Add Payment** so you can post a credit now).
 
-After you schedule, the row shows a chip such as **Refund of $X.XX scheduled for** that date, with **Cancel**. Confirm **Cancel this scheduled refund? No money moves.** with **Yes, cancel it** or **Keep it**. Success: **Scheduled refund canceled.**
+After you schedule, the row shows a chip such as **Refund of $X scheduled for** that date, with **Cancel**. That $X is the full total that will go back, including any **ACH payment fee** returned with the payment. The confirm **Schedule a refund of $X?** uses that same fee-inclusive total. Confirm **Cancel this scheduled refund? No money moves.** with **Yes, cancel it** or **Keep it**. Success: **Scheduled refund canceled.**
 
 While a refund is scheduled or being sent for that payment, a manual **refund** on the same payment is refused so the money cannot go out twice. Cancel the schedule on the **Sales** tab first, or wait for the scheduled date. Campium can show the scheduled chip text plus **Cancel it on the Sales tab first, or let it go out on its date.** If the send is already in progress: **A scheduled refund of this payment is being sent right now. Reload the Sales tab in a minute.**
 
@@ -200,7 +200,9 @@ Campium stores each credit card payment as two separate parts so the camp balanc
 | Surcharge | Card processing fee added on top | $2.50 |
 | Total charged to card | Applied amount + surcharge | $102.50 |
 
-In the **Payments** list on the profile **Sales** tab, the main payment line shows the applied amount, and a **Surcharge:** line underneath shows the fee when one was charged. ACH and debit card payments are never surcharged, so the **Also Refund Surcharge** checkbox does not appear for them.
+In the **Payments** list on the profile **Sales** tab, the main payment line shows the applied amount, and a **Surcharge:** line underneath shows the fee when one was charged. Debit card payments are never surcharged, so the **Also Refund Surcharge** checkbox does not appear for them.
+
+A bank (ACH) payment is never charged the **credit card surcharge**. Some US camps on **Finix** can add a separate **ACH payment fee** instead. That fee is not a card surcharge. When you refund or void a bank payment that had an **ACH payment fee**, the amount sent back is the total you confirmed (the principal plus the fee). On Finix, bank refunds used to send the principal only; they now send that full total. The refund form note for a bank fee is **The ACH payment fee is refunded proportionally with the payment, so it is included automatically.**
 
 ## Refund vs void
 
@@ -220,7 +222,7 @@ The **Amount** you type is always the camp balance portion. Whether the surcharg
 
 ## Also Refund Surcharge: what it does
 
-The **Also Refund Surcharge** checkbox appears only on a refund, not a void, only if the original payment included a surcharge, and only on processors other than Finix. If the payment had no surcharge, there is no fee to return and the checkbox does not appear. ACH and debit card payments are never surcharged.
+The **Also Refund Surcharge** checkbox appears only on a refund, not a void, only if the original payment included a credit card surcharge, and only on processors other than Finix. If the payment had no surcharge, there is no card fee to return and the checkbox does not appear. Debit card payments are never surcharged. A bank **ACH payment fee** is a separate fee; it is included in the total automatically rather than with this checkbox.
 
 When the checkbox is checked (the default), Campium calculates an additional surcharge refund from the **original surcharge** on that payment, then credits the card for the entered **Amount** plus the surcharge refund. When you uncheck it (processors other than Finix), Campium refunds only the amount you enter and your organization keeps the surcharge.
 
@@ -308,7 +310,7 @@ Yes. A void cancels the entire original transaction and automatically reverses t
   </Expandable>
   <Expandable title="Why don't I see the checkbox?">
 
-The original payment probably did not include a surcharge. This is common for ACH, debit card, cash, check, or card payments processed without a fee. The checkbox appears only for refunds of credit card payments that recorded a surcharge. On Finix it never appears, because the surcharge is always refunded.
+The original payment probably did not include a credit card surcharge. This is common for debit card, cash, check, or card payments processed without a fee, and for ACH payments that did not have an **ACH payment fee**. The checkbox appears only for refunds of credit card payments that recorded a surcharge. On Finix it never appears, because the surcharge is always refunded. A bank payment with an **ACH payment fee** includes that fee in the refund total automatically.
 
   </Expandable>
 </ExpandableGroup>
@@ -326,6 +328,6 @@ The original payment probably did not include a surcharge. This is common for AC
 ## Related settings
 
 - **Credit Card Surcharge** on **Admin → Site Settings → Payment Info** ([Site Settings](/settings)): the percentage used when charging cards. Surcharge refunds use the fee recorded on the original payment, not a fresh percentage from settings.
-- Debit, prepaid, and HSA/FSA cards and ACH/e-check are never surcharged, so those payments do not show the checkbox.
+- Debit, prepaid, and HSA/FSA cards are never surcharged, so those payments do not show the checkbox. ACH/e-check is never charged the **credit card surcharge**. An **ACH payment fee**, when your camp uses one, is refunded with the payment as part of the total you confirm.
 - [Payment Methods](/payment-methods) for which methods families can use at checkout and which ones you record by hand.
 

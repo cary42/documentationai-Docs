@@ -89,7 +89,7 @@ Each column in the ACH Returns and Rejects table provides specific information t
 - **Amount**\
   The gross amount of the original ACH payment that was returned.
 - **Reason**\
-  A plain-language decline reason (not the raw processor text). Open it for staff next steps and **Processor said:** when available, then **Email parent**.
+  A plain-language decline reason (not the raw processor text). Open it for staff next steps and **Processor said:** when available, then **Email parent**. On US camps in Campium 5.0, this cell can also show **Needs to confirm bank account** when the bank said the account number was wrong (see [Needs to confirm bank account](#needs-to-confirm-bank-account)).
 - **Transaction Date**\
   The date the original ACH payment was attempted.
 - **Return Date**\
@@ -108,6 +108,14 @@ The table is configured for a large page size and can display up to roughly 1000
 <Callout kind="info" collapsed="false">
   Click the Transaction Date or Return Date column headers to resort the list. Pair this with the high page size to work oldest-first or newest-first depending on your workflow.
 </Callout>
+
+## Needs to confirm bank account
+
+On US camps in Campium 5.0, when a return is because the account number was wrong, the **Reason** cell can show a warning badge **Needs to confirm bank account**. Title: **The bank said the account number was wrong. The parent must add a check photo, or type the number twice, before adding another bank account.** After they confirm, a muted line can read **Confirmed by check photo on** the date**, account ending** the last four, or **Confirmed by typing the account number twice on** the date**, account ending** the last four.
+
+The same badge and confirmed line appear above **Payments** on the family's profile, with helper text: **The bank said the account number was wrong. To add another bank account, the parent must add a check photo or type the number twice. Each check is good for one hour. Cards are not affected.**
+
+Canadian camps see **PAD Returns & Rejects** and do not get this check. The classic ACH returns table may not show the badge. Families confirm on the parent portal (see [What is an ACH return?](/what-is-an-ach-return#what-families-see-on-the-portal)); this is the staff view of that same check.
 
 ## Row actions
 
