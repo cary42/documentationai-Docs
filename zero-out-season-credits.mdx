@@ -41,6 +41,8 @@ The summary cards show:
 
 The **Credits to zero out** table lists **Guardian 1**, **Season Balance**, and **Adjustment**, with a **Total** row for the balances. Money columns sort as numbers. The table shows up to **300** rows by default (you can choose 25, 50, 100, 300, or All). Seasons in the dropdown are ordered by season end date, newest first.
 
+On Campium 5.0, ready families start with a tick box (**Include**). Use **Include every family shown** in the header, or untick a row to leave that family out of the run. Skipped and already-cleared rows have no box. Unticks stay for that season; changing season reticks everyone. The **Ready to zero out** card counts only ticked families, and can note **N left out**. Classic still runs every ready family with no tick boxes.
+
 Above the table, the export toolbar offers **Copy**, **Excel**, **CSV**, **PDF**, **Print**, and **Email**.
 
 <Callout kind="alert" collapsed="false">
@@ -49,10 +51,10 @@ Above the table, the export toolbar offers **Copy**, **Excel**, **CSV**, **PDF**
 
 ## Run the zero-out
 
-1. Click **Zero out credits**.
-2. Confirm **Zero out credits**. The dialog names the season, how many families will be adjusted, and the total credit to clear. If you typed in the family search, it adds **This includes all N families, not only the ones in your search.** It also says **There is no undo button.**
+1. Click **Zero out credits**. On Campium 5.0 the button stays disabled until at least one family is ticked.
+2. Confirm **Zero out credits**. The dialog names the season, how many families will be adjusted, and the total credit to clear. On Campium 5.0, when some are left out it can say **Zero out credits for N of M families in** the season **?** with **N left out.** If you typed in the family search, it adds **This includes all N families, not only the ones in your search.** (or **This includes all N ticked families, not only the ones in your search.** when ticks and search both apply). It also says **There is no undo button.**
 3. On Campium 5.0, a large run can show **Large run:** how many families are ready, then **The run goes in steps and shows how many are done. Keep this page open until it finishes.**
-4. When it finishes, Campium reports how many families were adjusted and how many were skipped.
+4. When it finishes, Campium reports how many families were adjusted and how many were skipped. On Campium 5.0 it can also say **N families left out.**
 5. Families that fail appear under **Families not adjusted** above the table. Each line names **Guardian 1**, with a profile link, and the reason. The summary notes that they **could not be adjusted. They are listed above the table.** Later chunks of the same run skip those families instead of retrying them first every call.
 
 ## Related pages

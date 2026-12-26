@@ -107,6 +107,8 @@ On **Online Attendance – All Sessions**, use the **Session** dropdown to narro
 
 When you open a session from **Online Attendance – By Session**, the **Session** dropdown appears with that session selected so you can switch groups without going back to the list. Choosing **All Sessions** from there stays within that session's season. Seasons that track attendance by profile weeks do not show this dropdown.
 
+On Campium 5.0, the season comes from the sidebar season picker (including **All seasons**). When **All seasons** is selected, the **Session** dropdown stays visible but disabled with **Pick a season to filter by session**. Empty: **No campers are in a session on this day. Pick another date.**
+
 On Campium 5.0, if the date is not today, a banner reads **Recording for `{date}`, not today.** Use **Switch to today** to return.
 
 </Step>
@@ -118,7 +120,7 @@ Use the action buttons in each camper row.
 | Action | How it works |
 |---|---|
 | **Check-in** | Click **Check-in** to record arrival. The system adds a timestamp immediately. After a **Check-out**, **Check-in** appears again so a camper who left can return the same day. |
-| **Check-out** | Click **Check-out** to record departure. If **Pickup Popup** is on, Campium 5.0 opens **Check out `{name}`** and asks you to **Choose who is picking up**. You need an approved pickup person. If nobody is approved, the dialog says **No one is approved to pick up `{name}`. Call the office before releasing them.** **Check-out** stays unavailable while the row shows **Absent**. |
+| **Check-out** | Click **Check-out** to record departure. If **Pickup Popup** is on, Campium 5.0 opens **Check out `{name}`** with **Picked up by** (placeholder **Choose who is picking up**) and primary **Check out** the camper's first name. The person must be on that camper's approved pickup list. If the pick is not approved: **That person is not on the approved pickup list. Choose who is picking up.** If nobody is approved: **No one is approved to pick up `{name}`. Call the office before releasing them.** **Check-out** stays unavailable while the row shows **Absent**. |
 | **Absent** | Click **Mark Absent** when the camper is not coming that day. |
 | **Undo** | Use **undo** beside the recorded action to reverse a mistake. On Campium 5.0, undoing a check-out that recorded a pickup person (or a signature) asks first and names the camper and pickup, for example **Undo `{name}`'s 3:02 PM check-out?** Confirm with **Yes, undo check-out**. |
 
@@ -126,7 +128,7 @@ You can record more than one check-in and check-out on the same day, unless you 
 
 A day cannot be both **Absent** and have check-in or check-out times. See [Absent and check-in cannot both apply](#absent-and-check-in-cannot-both-apply).
 
-On Campium 5.0, a summary line for today reads **N still here / N checked out / N absent / N campers** (your camper label). Another day's line says **not checked out** instead of **still here**.
+On Campium 5.0, use the **Show** pills above the roster to filter by status. Counts sit on each pill: **Everyone**, **Not arrived**, **Still here** (today) or **Not checked out** (another day), **Checked out**, and **Absent**. Empty pill copy: **Nobody is left to arrive.** / **Nobody is still here.** / **Nobody is checked out.** / **Nobody is marked absent.** After you mark a row, it can stay visible for a few seconds (and while its note box is open) even when the pill would hide it.
 
 On Campium 5.0, the roster refreshes every 60 seconds while this tab is in front.
 
@@ -136,7 +138,7 @@ If a save fails, the message can name the camper, for example that they are alre
 
 <Step title="Add notes if needed" icon="edit">
 
-Click in the **Notes** column to add or edit a note for that camper on that day, then click **Save**.
+Click in the **Notes** column to add or edit a note for that camper on that day, then click **Save**. On Campium 5.0, **Cancel** discards the note without saving. Leaving the box still saves unless you click **Cancel**.
 
 Use notes for front-desk details that staff may need later the same day, such as arrival context or dismissal reminders.
 
@@ -305,7 +307,7 @@ Use this report for front-desk binders, dismissal review, reminder emails, or ex
 
 When **Pickup Popup** is enabled, staff choose the pickup person during check-out. That selection appears on the roster and in related reporting. Guardians marked **Not allowed** do not appear in the list.
 
-On Campium 5.0, the check-out dialog is titled **Check out `{name}`**. The pickup list placeholder is **Choose who is picking up**. Changing the pickup person clears a signature that was already drawn, so the new person is not recorded with someone else's signature. If nobody is approved, you see **No one is approved to pick up `{name}`. Call the office before releasing them.** and cannot finish check-out.
+On Campium 5.0, the check-out dialog is titled **Check out `{name}`**. The field is **Picked up by**, with placeholder **Choose who is picking up**, and the primary button is **Check out** the camper's first name. Changing the pickup person clears a signature that was already drawn, so the new person is not recorded with someone else's signature. The person must be on that camper's approved list (Attendance page and **My Groups**; the mobile app follows its own rules). If the pick is not approved: **That person is not on the approved pickup list. Choose who is picking up.** If nobody is approved: **No one is approved to pick up `{name}`. Call the office before releasing them.** and you cannot finish check-out.
 
 ### Pickup signature at check-out
 

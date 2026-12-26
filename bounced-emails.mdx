@@ -28,7 +28,7 @@ Access the report directly from the Data Check reports area.
   - Under **Data Check**, choose **Bounced Email Addresses**.
   - Confirm the page title reads `Bounced Email Addresses`.
 
-  When the page loads, you see the **Active** and **Resolved** tabs above a table with the columns **Name**, **Email**, **Subject**, **Reason**, and **Bounced**.
+  When the page loads, you see the **Active** and **Resolved** tabs above a table with the columns **Name**, **Email**, **Subject**, **Reason**, and **Bounced**. System Reports description: **Email addresses that permanently bounced. Fix the address on the profile and the row moves to Resolved.**
 
   </Step>
 
@@ -36,6 +36,7 @@ Access the report directly from the Data Check reports area.
 
   - Stay on the **Active** tab to work the bounces that still need attention.
   - Select a **Name** to open the profile, then confirm and correct the email address with the contact, or use the **Bounced** badge on the profile to see why and **Clear bounce** when the address is fixed.
+  - On Campium 5.0, **Active** rows with a profile also show **Fix email** under the address. It opens that profile so you can correct the address. Rows with **(no account)** have no link. **Fix email** is hidden on **Resolved**. Classic still opens the profile from **Name** only and shows the raw delivery error in **Reason**.
   - Switch to the **Resolved** tab to see bounces that have already cleared, along with the date each was archived.
 
   When an address is updated, that bounce moves to **Resolved** on its own. A green banner tells you how many bounces were archived because the account owner has since updated their email address.
@@ -66,7 +67,7 @@ Subject line of the message that bounced, so you can tell which email failed to 
 
 ### Reason
 
-The delivery error reported back for the bounce, which helps you understand why the message could not be delivered.
+On Campium 5.0, **Reason** is plain wording such as **This address bounced before, so email to it is stopped**, **This mailbox is full**, **The mail server for this address did not answer**, **This mailbox is closed**, **This address does not exist**, or **Blocked by their email provider**. Hover the reason for the mail server's original text. Classic still shows the raw delivery error.
 
 ### Bounced
 
