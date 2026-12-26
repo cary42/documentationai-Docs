@@ -9,7 +9,7 @@ description: >-
 
 **Transfer Season Balances** moves eligible family season balances from a source season into a destination season. Use it when you are rolling leftover credits (or carrying balances owed) forward, instead of transferring only from [Credits](/negative-balance#transfer-a-credit-to-another-season).
 
-Campium shows a live preview as you change seasons or transfer type. You can transfer every ready family at once, or use **Transfer** on one family row. Families already transferred for that season pair are skipped on a re-run.
+Campium shows a live preview as you change seasons or transfer type. You can transfer every ready family at once (on Campium 5.0, untick families to leave them out), or transfer one family from its row menu (**Transfer balance** on Campium 5.0, **Transfer** in classic). Families already transferred for that season pair are skipped on a re-run.
 
 ## Who can open it
 
@@ -42,7 +42,7 @@ The summary cards show:
 | **Already transferred** | Families skipped because they already have a transfer for this season pair |
 | **Skipped** | Families outside the transfer type or with a **zero balance**. The note under the card breaks this into counts such as **outside transfer type** and **zero balance**. Families with a $0 source balance do not appear in the transfer preview table. |
 
-The **Families** table lists **Guardian 1**, **Enrollee Name** (source-season enrollees, linked to profiles), **Transfer Type**, **Source Balance**, **Transfer Amount**, **Status**, and **Actions** for the ready rows. Eligible rows show **Transfer** under **Actions**. A footer **Total (N families)** row sums the source and transfer amounts for the families currently listed.
+The **Families** table lists **Guardian 1**, **Enrollee Name** (source-season enrollees, linked to profiles), **Transfer Type**, **Source Balance**, **Transfer Amount**, **Status**, and **Actions** for the ready rows. On Campium 5.0, ready families start with a tick box (**Include**). Use **Include every family shown** in the header, or untick a row to leave that family out of a bulk run. The **Ready to transfer** card counts only ticked families, and can note **N left out**. Classic still runs every ready family with no tick boxes. Eligible rows show a first-column menu (**Actions for** that guardian) with **Transfer balance** on Campium 5.0, or **Transfer** under **Actions** in the classic layout. A footer **Total (N families)** row sums the source and transfer amounts for the families currently listed.
 
 Above the table, the export toolbar offers **Copy**, **Excel**, **CSV**, **PDF**, **Print**, and **Email**. Exports omit the **Actions** column.
 
@@ -54,14 +54,14 @@ Above the table, the export toolbar offers **Copy**, **Excel**, **CSV**, **PDF**
 
 ### All ready families
 
-1. Click **Transfer balances**.
-2. Confirm **Transfer balances**. The dialog names what moves: how many families, the source and destination seasons, credit total, and amounts owed. If you typed in the family search, it adds **This includes all N families, not only the ones in your search.** It also says **Families already transferred are skipped.** and **There is no undo button. To reverse one, use Transfer balance on that family's profile.**
+1. Click **Transfer balances**. On Campium 5.0 the button stays disabled until at least one family is ticked.
+2. Confirm **Transfer balances**. The dialog names what moves: how many families, the source and destination seasons, credit total, and amounts owed. On Campium 5.0, when some are left out it can say **Transfer balances for N of M families from** the source **to** the destination **?** with **N left out.** If you typed in the family search, it adds **This includes all N families, not only the ones in your search.** (or **This includes all N ticked families, not only the ones in your search.** when ticks and search both apply). It also says **Families already transferred are skipped.** and **There is no undo button. To reverse one, use Transfer balance on that family's profile.**
 3. On Campium 5.0, a large run shows progress **Transferring: N of N families. Keep this page open.** Leave the page open until it finishes.
-4. When it finishes, Campium reports how many families transferred and how many were skipped.
+4. When it finishes, Campium reports how many families transferred and how many were skipped. On Campium 5.0 it can also say **N families left out.**
 
 ### One family
 
-1. On that family's row, click **Transfer**.
+1. On that family's row, open the actions menu and choose **Transfer balance** (Campium 5.0) or click **Transfer** (classic).
 2. Confirm **Transfer**. The dialog names what moves, for example **Move the $80.00 Sam Rivera owes from Summer 2025 to Summer 2026?** or **Move the $250.00 credit Avery Nguyen has from Summer 2025 to Summer 2026?** It adds **There is no undo button. To reverse it, use Transfer balance on the family's profile.**
 3. Campium posts the transfer for that family only.
 

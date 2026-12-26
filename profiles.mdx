@@ -195,7 +195,7 @@ Use **Message** or **Actions** when you need to do something specific for this p
 
     Use this option when you want to send a one-off message related to this person, such as a question about a form, a reminder about a payment, or a follow-up after a conversation.
 
-    After you click **Email**, a composer opens where you choose the recipient, enter a subject and message, and send the email. Campium requires a subject (**Please enter a subject.**) before it sends. **From** offers your camp contact address, your primary address, and each additional address from [Manage emails](/managing-multiple-email-addresses) on your profile. An additional address that still needs verifying shows **(needs verifying)** in the list. When you pick one, a note reads **This address needs verifying before you can send from it.** with **Send verification email** · **Check again** (busy: **Sending…** / **Checking…**) (classic and Campium 5.0 **Email** / **Email Invoice**; classic **Send Account Balance Email** also shows the links). **Check again** refreshes the verified status in place and sends nothing. After verify: that address **is verified. You can send from it.** Not yet: that address **is not verified yet. Click the link in the email from Amazon Web Services, then check again.** Success on send-verify: **We sent a verification email to** that address **from Amazon Web Services. Click the link in it, then send your email.** **Preview** shows the **From** address, your camp logo centered on top when a logo is on file under **Admin → Business Info & Logo**, the message, and the same footer the send will attach (your camp footer, or your own Account Settings footer when From is your address). The logo is not repeated under the message. The message usually appears later in the Email history for the profile. Older rows with no subject show **(no subject)** as the history link text.
+    After you click **Email**, a composer opens where you choose the recipient, enter a subject and message, and send the email. Campium requires a subject (**Please enter a subject.**) before it sends. **From** offers your camp contact address, your primary address, and each additional address from [Manage emails](/managing-multiple-email-addresses) on your profile. An additional address that still needs verifying shows **(needs verifying)** in the list. When you pick one, a note reads **This address needs verifying before you can send from it.** with **Send verification email** · **Check again** (busy: **Sending…** / **Checking…**) (classic and Campium 5.0 **Email** / **Email Invoice**; classic **Send Account Balance Email** and Campium 5.0 **Email account balance** also show the links). **Check again** refreshes the verified status in place and sends nothing. After verify: that address **is verified. You can send from it.** Not yet: that address **is not verified yet. Click the link in the email from Amazon Web Services, then check again.** Success on send-verify: **We sent a verification email to** that address **from Amazon Web Services. Click the link in it, then send your email.** **Preview** shows the **From** address, your camp logo centered on top when a logo is on file under **Admin → Business Info & Logo**, the message, and the same footer the send will attach (your camp footer, or your own Account Settings footer when From is your address). The logo is not repeated under the message. The message usually appears later in the Email history for the profile. Older rows with no subject show **(no subject)** as the history link text.
 
     <Callout kind="info" collapsed="false">
       If the email has no recipient, check the contact info in the header. The profile needs at least one email address.
@@ -235,11 +235,11 @@ Use **Message** or **Actions** when you need to do something specific for this p
   </Expandable>
 
   <Expandable title="Send Account Balance Email" default-open="false">
-    **Send Account Balance Email** sends an email that summarizes the family’s current balance and related payment information.
+    **Send Account Balance Email** (classic) or **Email account balance** (Campium 5.0) sends an email that summarizes the family’s current balance and related payment information.
 
     Use this option when you want to remind a family about an outstanding balance, share an updated total after an adjustment, or give them a snapshot of what they owe without going through a full invoice.
 
-    After you click **Send Account Balance Email**, you see a confirmation window that shows which email address will receive the message and, in many setups, a preview of the balance summary. Once you confirm, the email goes out and should appear in the Email history for the profile.
+    After you click it, you see a confirmation window that shows which email address will receive the message and, in many setups, a preview of the balance summary. On Campium 5.0, the same unverified-**From** note as **Email** can appear (**This address needs verifying before you can send from it.** with **Send verification email** · **Check again**). Once you confirm, the email goes out and should appear in the Email history for the profile.
   </Expandable>
 
   <Expandable title="Change Family Status" default-open="false">
@@ -655,7 +655,7 @@ Each tab focuses on a different part of the person’s record. Use these section
 
     Act from the row when a charge still needs work:
 
-    - On an open **Not paid** row: **Pay now** (needs **Process Payments**), **Email parent**, and **Text parent** when a cell number is on file.
+    - On an open **Not paid** row: **Charge $X** on Campium 5.0 (classic still says **Pay now**; needs **Process Payments**), **Email parent**, and **Text parent** when a cell number is on file.
     - On a payment that took money: **View receipt**.
     - On the still-owed end row: **Add Payment for** the amount still owed (needs **Process Payments**).
 
@@ -846,7 +846,7 @@ Each tab focuses on a different part of the person’s record. Use these section
   <Tab title="Forms" icon="file-text">
     The **Forms** tab shows all forms connected to this person.
 
-    - See which forms are complete, pending, or missing.
+    - See which forms are complete, pending, or missing. On Campium 5.0, a missing-form chip on the summary (for example **Avery: Medical Form**) or a family card line such as **N forms missing** opens that child's **Forms** tab.
 
     - Click **View Responses** on a form row to open that response in a dialog over the profile so you stay on the person. Use **Save Only**, **Save & Pending Approval**, **Save & Approve**, or **Save & Reject**. Saving closes the dialog, reloads only the **Forms** tab (same season and scroll), and shows a toast such as **Saved.**, **Set to Pending Approval.**, **Approved.**, or **Rejected.** When the current table has more than one response, the dialog also shows **N of M**, **Previous**, and **Next** so you can walk those responses in table order. If the open response has unsaved edits, **Previous** / **Next** asks **Discard your changes to this response?** with **Discard** / **Keep editing**. Hold Ctrl, Cmd, or Shift (or middle-click) to open the full page in a new tab instead. **PDF** and **Parent link** still open in a new tab.
 
@@ -878,7 +878,7 @@ Each tab focuses on a different part of the person’s record. Use these section
   <Tab title="Files" icon="folder">
     The **Files** tab stores documents and uploads related to the person.
 
-    - Upload new files such as consent forms, medical letters, ID documents, or staff certifications. On Campium 5.0, **New File** accepts **GIF, PNG, JPG or PDF, up to 16MB**. Classic helper text is **Maximum size: 16MB**. A file that is too large shows **File is too large. Maximum size is 16MB.** While it uploads, progress reads **Uploading, N%**, then **Upload complete, saving…**. Closing the dialog or **Cancel** stops the upload. If the upload times out: **The upload took too long and didn't finish. Try again on a faster connection, or with a smaller file.**
+    - Upload new files such as consent forms, medical letters, ID documents, or staff certifications. On Campium 5.0, **New File** opens **Upload Files**. Drag files in or click to browse (**GIF, PNG, JPG or PDF, up to 16MB each. Images are compressed when they upload.**). You can pick or drop several files at once. Each file shows a status (**Waiting**, **Uploading…**, **Uploaded**, **Failed**, or **Not added**). Progress can read **Uploading, N%**, **saving…**, or **File N of M, N%**. Shared **For**, **Form**, and **Description** apply to the whole batch. A refused type shows **Only GIF, PNG, JPG and PDF files can be uploaded.** A file that is too large shows **File is too large. Maximum size is 16MB.** If some fail: **N of M files did not upload. Retry sends only what failed.** with **Retry**. Classic still uploads one file at a time (**Choose File**, helper **Maximum size: 16MB.**). Closing the dialog or **Cancel** stops the upload. If the upload times out: **The upload took too long and didn't finish. Try again on a faster connection, or with a smaller file.**
 
     - Edit file details like titles or notes so other staff understand what each document is.
 
