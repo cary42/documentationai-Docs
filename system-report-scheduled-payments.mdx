@@ -100,7 +100,7 @@ The main table lists one row per scheduled payment. Each row includes an **Actio
 
 #### Actions
 
-Use this first column for row-level actions. On Campium 5.0, open the menu **Actions for the $X payment for** that person: **Charge $X** on a held charge whose campers are approved, **Retry payment** on a declined or skipped charge, **Send payment email**, and **Remove** on a skipped possible-duplicate charge. Classic still uses the email icon (**Send a payment email**), the retry icon (**Retry payment**), **Remove**, and **Charge now**. **Dismiss** sits in the **Payment Since** column when a later successful payment covers a declined charge.
+Use this first column for row-level actions. On Campium 5.0, open the menu **Actions for the $X payment for** that person: **Charge $X** on a held charge whose campers are approved, **Retry payment** on a declined or skipped charge, **Send payment email**, and **Remove** on a skipped possible-duplicate charge. On Campium 5.0 you can also tick payments that can get a payment email (header: **Select every payment in the list**) and use **Email selected (N)** to send several at once. See [Email selected families](#email-selected-families). Classic still uses the email icon (**Send a payment email**), the retry icon (**Retry payment**), **Remove**, and **Charge now**. **Dismiss** sits in the **Payment Since** column when a later successful payment covers a declined charge.
 
 #### Payment Since
 
@@ -190,7 +190,17 @@ Use these steps to configure and view the Scheduled Payments Report for your cur
   </Step>
 </Steps>
 
-When the table and totals look correct, use the **Actions** column to send payment emails if needed.
+When the table and totals look correct, use the **Actions** column or **Email selected** to send payment emails if needed.
+
+## Email selected families
+
+On Campium 5.0, tick payments that can get a payment email (has an email, status not done; header: **Select every payment in the list**). Ticks stay through search and clear if you change season, type, or month. You need **Process Payments** to send.
+
+1. Click **Email selected (N)**. Dialog title: **Email N families** (or **1 family**). Description: **Send Payment Notification**.
+2. The list shows each family, amount, and email type, with **Preview**. When one family has several ticks: **A family with more than one ticked payment gets one email, about the earliest.**
+3. **Email type** starts on **The one that fits each payment**. A returned bank payment always keeps **ACH Payment Returned** / **PAD Payment Returned**. Other types: **No Payment Account on File**, **Payment Issue/Error**, **Card Billing Address Did Not Verify**, **Payment Reminder**.
+4. Optional **Add a note (optional)** helper: **Every family gets the same note, under the wording below. Plain text.** You do not edit the full wording here; the row menu still does that, including Guardian 2 copy.
+5. Confirm **Send the payment email to N families?** Body: **Each account holder gets one email about their own payment. Every email is saved in the email log.** Primary **Send N emails** / **Send email**. While sending: **Keep this window open until it finishes.** Failures stay listed; **Try again (N)** sends only those. Toast: **The payment email was sent to N families.** Classic still emails one row at a time.
 
 ## Send payment notifications
 
