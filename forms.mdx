@@ -385,6 +385,15 @@ On the responses table:
   - **Hide** → **Questions with no answer**: *Question numbers still match the form.*
   Campium saves your layout and hide choices to your admin account, so they follow you across browsers. Single-response print (**Print Responses** → **Open PDF**) uses the same **Layout** and **Hide** block, plus optional **Include uploaded files** / **Print files at full page size**. Profile **Forms** print and Staff Hub completed-form print use the same dialog. **Print In Progress** builds a PDF of unfinished responses; blank answers are expected.
 - Use the separate **Export** menu for **Excel**, **CSV**, **PDF**, **Print**, **Copy to clipboard**, and **Mailing labels** when that export is available. **Print Responses** stays outside **Export**.
+- On Campium 5.0, the row menu includes **Email Responses**. Dialog: **Send Email With Responses** with **From**, **To** (**Nobody**), **CC**, and **Message**. **CC** helper: **Separate addresses with commas.** Errors: **Choose who to send it to, or type an address in CC.** / **`{address}` is not a valid email address. Separate CC addresses with commas.** Confirm **Send these responses?** / **Send**. Success: **Email Successfully Sent.** Campium sends one email to **To** and copies **CC** (even when **To** is filled in). Needs form permission and access to that family's profile. Classic **Send Email With Responses** also copies **CC**, without the comma helper.
+
+#### Staff limited to certain families
+
+When a staff member is limited to certain sessions or groups (see [Limit staff to campers in certain sessions](/roles-and-permissions#limit-staff-to-campers-in-certain-sessions)):
+
+- On Campium 5.0 **Responses**, rows they cannot open show the name as plain text, the status badge, and **No access** (title **This family is outside the ones you can open.**), with no row menu and no status change. Opening one shows **You cannot open this response** with **You can only open responses from certain families: the ones in the sessions and groups you are assigned to. An admin can change your sessions under Staff in each session's settings.** and **Back to responses**.
+- Classic opening a response they cannot open says **You do not have access to this profile.** Classic list rows are not locked with **No access**; the open or action is refused instead.
+- **Print All** (and related bulk prints), **Bulk Approve**, status, note, email, deposit, and restore of one person's response from **Recently deleted** follow the same family rule. Skipped rows can note how many families were left out. Whole-form restore from **Recently deleted** still needs **Manage Forms**. An **Administrator** is never limited.
 
 When the form has reference submissions, the table also shows a **Reference For** column (the applicant, linked to their profile), and **Primary Email** shows the reference's invitation email.
 

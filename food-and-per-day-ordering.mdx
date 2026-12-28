@@ -145,12 +145,14 @@ As parents enter quantities, the portal updates the running total. This gives fa
 
 Important portal behaviors include:
 
-- **Closed days cannot be edited** once they are outside the allowed ordering window
+- **Closed days cannot be edited** once they are outside the allowed ordering window. A closed day stays visible with what was already bought, marked **closed**, and the quantity field is read-only (title **Ordering for this day has closed**).
+- If a family changes a closed day on a page opened before cutoff and continues, Campium says **Ordering has closed for `{Item} on Wed Jan 20`. We reset that day and kept everything else.** (or **those days**), puts the bought quantity back, and locks the day.
+- Per-day food items follow the same sign-up deadline and form product list as sessions. When sign-up for a food item or session ends while the page is open, Continue says **Sign-up for `{name}` has ended. We took it off the list.** (or **them** / **and kept your other choices.**) and removes those choices from the page.
 - **"No weeks are open for ordering yet."** appears when no defined weeks are currently orderable
 - **Previously purchased quantities pre-fill** when a family returns to adjust unlocked future dates
 - **No waitlist appears** for food ordering in the usual session sense
 
-That last point matters for staff communication. If a family cannot order a day, the reason is usually the order window, availability setup, or form access—not a food waitlist.
+That last point matters for staff communication. If a family cannot order a day, the reason is usually the order window, availability setup, or form access, not a food waitlist.
 
 <Callout kind="info">
 

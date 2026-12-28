@@ -198,7 +198,7 @@ On Campium 5.0, tick payments that can get a payment email (has an email, status
 
 1. Click **Email selected (N)**. Dialog title: **Email N families** (or **1 family**). Description: **Send Payment Notification**.
 2. The list shows each family, amount, and email type, with **Preview**. When one family has several ticks: **A family with more than one ticked payment gets one email, about the earliest.**
-3. **Email type** starts on **The one that fits each payment**. A returned bank payment always keeps **ACH Payment Returned** / **PAD Payment Returned**. Other types: **No Payment Account on File**, **Payment Issue/Error**, **Card Billing Address Did Not Verify**, **Payment Reminder**.
+3. **Email type** starts on **The one that fits each payment**. A returned bank payment always keeps **ACH Payment Returned** / **PAD Payment Returned**. Other types follow the same rules as a single-row send (healthy upcoming → **Payment Reminder**, no method → **No Payment Account on File**, problem → **Payment Issue/Error**). A family with several ticks is emailed about the earliest payment **with a problem**, so a reminder does not hide a declined or at-risk one.
 4. Optional **Add a note (optional)** helper: **Every family gets the same note, under the wording below. Plain text.** You do not edit the full wording here; the row menu still does that, including Guardian 2 copy.
 5. Confirm **Send the payment email to N families?** Body: **Each account holder gets one email about their own payment. Every email is saved in the email log.** Primary **Send N emails** / **Send email**. While sending: **Keep this window open until it finishes.** Failures stay listed; **Try again (N)** sends only those. Toast: **The payment email was sent to N families.** Classic still emails one row at a time.
 
@@ -224,7 +224,7 @@ The **Send Payment Notification** modal loads the real email for the type you pi
 
 #### Email type
 
-Choose which notice to send in **Email type**. Options: **No Payment Account on File**, **Payment Issue/Error**, **Card Billing Address Did Not Verify** (Finix billing-address follow-up; steers the family to **Payment Methods** → **Edit**), **Payment Reminder**, and **ACH Payment Returned** (used for open ACH return rows). With **Site Settings** permission, **Edit this wording** opens the matching row on [Automated Emails](/automated-emails#sent-by-you-from-scheduled-payments).
+Choose which notice to send in **Email type**. Options: **No Payment Account on File**, **Payment Issue/Error**, **Card Billing Address Did Not Verify** (Finix billing-address follow-up; steers the family to **Payment Methods** → **Edit**), **Payment Reminder**, and **ACH Payment Returned** (used for open ACH return rows). On Campium 5.0, a healthy upcoming payment (pending, no problem badge) opens on **Payment Reminder**. No method opens on **No Payment Account on File**. A problem, decline, or at-risk row opens on **Payment Issue/Error**. A returned bank payment stays on **ACH Payment Returned** / **PAD Payment Returned**. Classic still opens problem-looking rows on **Payment Issue/Error** more often when an account is on file. With **Site Settings** permission, **Edit this wording** opens the matching row on [Automated Emails](/automated-emails#sent-by-you-from-scheduled-payments).
 
 #### Subject and Message
 

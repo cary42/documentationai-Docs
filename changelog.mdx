@@ -10,6 +10,41 @@ description: >-
   Campium releases updates regularly to enhance camp management features like registration, billing, attendance, and reporting. Check this page for the latest changes and migration guidance.
 </Callout>
 
+<Update label="2026-12-28" description="Webhooks, Health Documents follow-up, Attendance kiosk lock, Pickup refused check-outs, Approve someone now" tags={["feature","improvement","bugfix"]}>
+  ## New
+
+  - **Webhooks** - Paid add-on (**$29 a month**) on Campium 5.0 **Admin → Integrations**: endpoints, events, signing secret, **Recent deliveries**, **Send test**, **Resend**, missed events for 14 days, and **Send again** on a delivered event. See [Integrations](/integrations#webhooks).
+  - **Connect ChatGPT to Campium** - Connect ChatGPT beside Claude on **Admin → Integrations**. See [Connect Claude or ChatGPT to Campium](/claude-connector).
+  - **Health Documents Missing / Waiting on family** - Campium 5.0 **Documents** tab tracks **Required** types, **Remind** / **Remind all** / **Remind selected**, **Last reminded**, **Text them too**, and **New copy**. See [Health documents](/health-documents#health-center-documents-tab-campium-50).
+  - **Health Documents Download selected** - Tick reviewed or waiting files and download one zip. See [Health documents](/health-documents#health-center-documents-tab-campium-50).
+  - **Attendance Kiosk Lock kiosk** - Campium 5.0 lock with optional **Unlock code**, **Show code**, number pad exit, easy-code refuse, and 15-try code off. See [Attendance Kiosk](/system-report-attendance-kiosk#lock-the-kiosk-campium-50).
+  - **Approve someone now** - On Campium 5.0 Attendance and **My Groups** check-out, approve a pickup person on the spot with a staff-only reason. See [Attendance](/attendance#pickup-selection-at-check-out).
+  - **Pickup Report Refused check-outs** - Campium 5.0 fourth view for refused check-outs on the website, app, or kiosk. See [Pickup Report](/pickup-report#refused-check-outs-campium-50).
+  - **Transfer / Zero Out Download what moved** - Campium 5.0 finished window offers a CSV of families and amounts the run moved. See [Transfer Season Balances](/transfer-season-balances) and [Zero Out Season Credits](/zero-out-season-credits).
+  - **Wait List Position / Joined** - Campium 5.0 wait list columns, plus **Add onto the wait list** from **Add Session**. See [Wait List](/waitlist).
+
+  ## Updates
+
+  - **Webhooks deliveries** - Filter **Recent deliveries** by **Endpoint** and **Event**, **Load older**, **Failed only**, **Delivery details** with **Each try**, and **Resend** / **Send again** guards. See [Integrations](/integrations#webhooks).
+  - **Health Documents review** - **Mark selected reviewed**, **Remind again** with **Goes to** / **Won't reach**, **Export** Guardian 1 columns, and Missing 3-day warn that still sends. See [Health documents](/health-documents).
+  - **Surveys** - **Last emailed**, **Who gets it**, **Email these families** on **Low scores (0-6)**, staff **Email these staff**, and related Results follow-up. See [Surveys](/surveys).
+  - **Upcoming Charge Emails** - **Messaged** date on **No payment method**, **Message selected**, and ticks clear after send. See [Upcoming Charge Emails](/system-report-upcoming-charge-emails).
+  - **Scheduled Payments** - Healthy upcoming payments default to **Payment Reminder**; **Email selected** prefers the earliest problem. See [Scheduled Payments](/system-report-scheduled-payments).
+  - **Payment Follow-up** - ACH Settling after 7 bank days, excluded-plan declined badge, PAD wording for Canada, and Last contact from Upcoming Charge Emails. See [Payment Follow-up](/payment-issues).
+  - **Form Responses** - Family-limited staff see **No access** / **You cannot open this response**; **Email Responses** supports several **CC** addresses. See [Forms](/forms#responses-tab).
+  - **Attendance / My Groups** - **Show** pills, My Groups 60s refresh, classic kiosk **Display Profile Info** starts off with no **Family Balance**, and approved-list check-out refusal on web, app, and kiosk. See [Attendance](/attendance) and [Attendance Kiosk](/system-report-attendance-kiosk).
+  - **Parent registration** - Ended sessions and closed food days are named and removed or locked; charge day survives reload. See [Food and per-day ordering](/food-and-per-day-ordering) and [Payment Plans](/payment-plans#let-families-choose-their-charge-day).
+  - **Profiles / Staff Hub / Matrix / Discounts / Donor / Bus / Roles** - Multi-file **Upload Files**, Profile Files **Download selected**, **Hire Date**, Matrix click-through and **Send Message**, Discount Preview **Test as of** / **Not applied** reasons, Donor **Who gets it**, Bus **Mark on bus**, and Administrator family-limit exemption. See the linked pages for each.
+
+  ## Fixes
+
+  - **Charge day of the month** - Reloading parent checkout keeps the day the family picked. See [Payment Plans](/payment-plans#let-families-choose-their-charge-day).
+  - **Email Responses CC** - CC addresses receive the message when **To** is filled in too. See [Forms](/forms#responses-tab).
+  - **Food days past cutoff** - Closed days keep what was already bought instead of a stale cart change. See [Food and per-day ordering](/food-and-per-day-ordering).
+  - **Webhooks Resend** - Stays visible on the card at common widths; a single Resend cannot double-send or hit an Off endpoint.
+  - **Medication Report** encoding, Profile Health phone-as-doctor split, Finix dual-settlement fee uniqueness, and related billing polish from the week.
+</Update>
+
 <Update label="2026-12-21" description="Surveys add-on and Results follow-up, Zelle and Zelle Refund, ACH mail on Payment Follow-up, health document review" tags={["feature","improvement","bugfix"]}>
   ## New
 
