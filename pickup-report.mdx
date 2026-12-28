@@ -1,25 +1,27 @@
 ---
 title: Pickup Report
 description: >-
-  Review authorized pickup people, guardians blocked from pickup, and families
-  with no pickups listed, and send reminder emails when the Pickup Module is on.
+  Review authorized pickup people, guardians blocked from pickup, refused
+  check-outs, and families with no pickups listed, and send reminder emails when
+  the Pickup Module is on.
 ---
 
 ## Overview
 
-Use the **Pickup Report** to see who each family has authorized to pick up a camper, which guardians are blocked from pickup (with the staff-only reason), and which families still have no authorized pickup people listed. Needs Attendance report access. Reminder emails also need the **Pickup Module** on under **Admin → Site Settings → Modules**.
+Use the **Pickup Report** to see who each family has authorized to pick up a camper, which guardians are blocked from pickup (with the staff-only reason), check-outs that were refused because of who tried to pick up, and which families still have no authorized pickup people listed. Needs Attendance report access. Reminder emails also need the **Pickup Module** on under **Admin → Site Settings → Modules**.
 
 Open **Reports → System Reports**. Under **Attendance**, open **Pickup Report**.
 
-The report has three views:
+On Campium 5.0 the report has four views. Classic still has the first three only.
 
 | View | What it shows |
 | --- | --- |
 | **Authorized pickups** | People families listed as allowed to pick up each camper |
 | **Blocked guardians** | Guardians marked **Not allowed** for pickup, with staff reason and history |
+| **Refused check-outs** | Each refused check-out when the person was blocked or not on the approved list (Campium 5.0) |
 | **No pickups listed** | Families with a registered camper who has no authorized pickup person besides parents and guardians |
 
-Use the season and session filters at the top for any view.
+Use the season and session filters at the top for any view. On **Refused check-outs**, the session filter follows the refusal's own session.
 
 When the **Pickup Module** is on, the toolbar also shows **Remind everyone to check** (emails every family registered in the season to review their pickup list). When the module is off, reminder buttons stay hidden and the missing view explains that reminder emails are off because families cannot see **Pickup privileges** in the parent portal.
 
@@ -56,6 +58,23 @@ Click **Blocked guardians** to list guardians who may not pick up a camper in th
 Empty state: **No guardians are blocked from pickup.**
 
 To turn pickup off or back on for a guardian, use **More → Pickup Info** on the profile. See [Block a guardian from picking up a camper](/attendance#block-a-guardian-from-picking-up-a-camper).
+
+## Refused check-outs (Campium 5.0)
+
+Click **Refused check-outs** for every time someone tried to check out a camper to a person who is blocked or not on the approved pickup list, on the website, mobile app, or kiosk. Helper: **Each time someone tried to check out a `{camper}` to a person who is blocked or not on the approved pickup list, on the website, mobile app or kiosk. This list is for staff only.** Classic Pickup Report has no **Refused check-outs** view.
+
+| Column | What it shows |
+| --- | --- |
+| **When** | Date and time of the refusal |
+| Camper | The camper |
+| **Who tried to pick up** | The person named at check-out (**Unknown person** when the name is missing) |
+| **Result** | Badge **Refused** |
+| **Reason** | **Blocked from pickup** or **Not on the approved pickup list** |
+| **Session** | Session on the refusal |
+| **Staff member** | Who was signed in (**Unknown** when missing) |
+| **Where** | **Website**, **Mobile app**, or **Kiosk** |
+
+Empty: **No check-outs have been refused.** / **When a check-out is refused because of who is picking up, it appears here with the time, the person and the reason.** Leaving pickup blank (**Choose who is picking up.**) is not logged.
 
 ## No pickups listed
 

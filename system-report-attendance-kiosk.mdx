@@ -60,7 +60,7 @@ Staff use the Attendance Kiosk from the kiosk page to choose the right mode and 
 <Step title="Choose mode and display options" icon="monitor">
 
 - On the kiosk page, select **Check-in** or **Check-out** mode.
-- Turn **Display Profile Info** on if you want to show a quick camper summary after each scan. On Campium 5.0, **Display Profile Info** starts off. The profile then shows **Camper** and **Parents** only (no **Family Balance**). In the classic layout, **Display Profile Info** starts on, and the profile also includes **Family Balance**.
+- Turn **Display Profile Info** on if you want to show a quick camper summary after each scan. **Display Profile Info** starts off on Campium 5.0 and in the classic layout. When it is on, the profile shows **Camper** and **Parents** only (no **Family Balance**).
 
 </Step>
 
@@ -89,9 +89,9 @@ On Campium 5.0, if the kiosk date is not today, a banner reads **Recording for `
 
 On Campium 5.0, use **Lock kiosk** so the front-desk browser stays on the kiosk until a staff password or an unlock code you chose unlocks it. Classic has no lock control.
 
-1. Click **Lock kiosk**. Confirm **Lock this kiosk?** Body: **The kiosk fills the screen and the menu goes away. To leave it, enter your password or an unlock code you choose here.** Optional field: **Unlock code (optional)** (helper: **4 to 8 digits, for this lock only. Choose one if you sign in without a password.**). Invalid code: **The unlock code must be 4 to 8 digits.** Also: **Your other Campium tabs in this browser lock too.** Confirm with **Lock kiosk** (busy **Locking...**).
+1. Click **Lock kiosk**. Confirm **Lock this kiosk?** Body: **The kiosk fills the screen and the menu goes away. To leave it, enter your password or an unlock code you choose here.** Optional field: **Unlock code (optional)** with a **Show code** / **Hide code** control. Helper: **4 to 8 digits, for this lock only. Not an easy one like 1234. Choose one if you sign in without a password.** Invalid length: **The unlock code must be 4 to 8 digits.** Easy code (repeating digits or a run up or down such as **1234**): **That code is easy to guess. Choose one that does not repeat or count up or down.** Also: **Your other Campium tabs in this browser lock too.** Confirm with **Lock kiosk** (busy **Locking...**).
 2. While locked, the menu and Spotlight search are gone, the date box and **Display Profile Info** are hidden, and other Campium addresses in this browser bounce back to the kiosk. The header shows **Attendance Kiosk -** the date, optional **Full screen**, and **Exit kiosk**.
-3. Click **Exit kiosk**. If you set a code, the field is **Unlock code or password** (empty: **Enter your unlock code or password.**; wrong: **That code or password is not right.**). Either the code or the staff login password unlocks. If you skipped the code, enter **Password for** your staff name (or **Your password**). This is the staff login password or the unlock code, not the camper PIN. Primary: **Exit kiosk**. After five wrong tries: **Too many tries. Wait** N **seconds and try again.** If you forget the code: **Forgot your code?** **Sign out** and sign in again. If the account has no password and you did not set a code: **No password?** **Sign out** and sign in again.
+3. Click **Exit kiosk**. If you set a code, the field is **Unlock code** (empty: **Enter your unlock code.**). A **Number pad** sits under the field so a tablet keyboard stays down. Use **Use password instead** (or **Use unlock code instead**) to switch. Wrong code or password: **That code or password is not right.** If you skipped the code, enter **Password for** your staff name (or **Your password**). Wrong password only: **That password is not right.** Primary: **Exit kiosk** (busy **Checking...**). After five wrong tries: **Too many tries. Wait** N **seconds and try again.** After 15 wrong tries in one lock, the unlock code turns off: **Too many wrong tries, so the unlock code is off. Wait a minute and enter your password, or sign out.** Then only the staff password or **Sign out** ends the lock. If you forget the code: **Forgot your code?** **Sign out** and sign in again. If the account has no password and you did not set a code: **No password?** **Sign out** and sign in again.
 
 <Callout kind="tip">
 
@@ -151,7 +151,7 @@ Make **Undo** part of your front desk training so staff correct mistakes immedia
 Follow these practices to keep attendance accurate and lines moving quickly.
 
 - **Confirm the mode before scanning.** Always check that the kiosk is in **Check-in** or **Check-out** as needed before scanning the next camper.
-- **Turn Display Profile Info on during busy times.** It starts off on Campium 5.0. The quick profile view helps staff confirm the right camper and avoid mix-ups when many families arrive at once.
+- **Turn Display Profile Info on during busy times.** It starts off. The quick profile view helps staff confirm the right camper and avoid mix-ups when many families arrive at once.
 - **Use QR as the default, PIN as backup.** QR codes are faster and reduce typing errors. Use PIN entry only when a QR code is not available.
 - **Use Undo immediately if something looks off.** If staff notice the wrong camper, session, or pickup person, tap **Undo** and redo the scan while the family is still present.
 
