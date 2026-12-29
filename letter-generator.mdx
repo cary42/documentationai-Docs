@@ -66,7 +66,7 @@ Follow this workflow to create and send a letter efficiently.
   </Step>
 
   <Step title="Generate the PDF" title-type="p">
-    Create the output PDF for printing or download. Campium produces one letter per page, with one personalized letter for each matching person.
+    Create the output PDF for printing or download. Campium produces one letter per page, with one personalized letter for each matching person. On Campium 5.0, if a picture in the letter cannot be loaded, Campium asks before continuing (see [Troubleshooting](#troubleshooting)).
   </Step>
 </Steps>
 
@@ -137,6 +137,14 @@ Prefer `[logo]` in new templates so your letters stay aligned with the current b
 If the output PDF contains the wrong people, review the filters you applied in the Letter Generator. The PDF reflects the current matching set.
 
 If a merge field does not render as expected, check that the field name matches the data available for the selected people.
+
+### Pictures that will not print (Campium 5.0)
+
+When **Generate PDF** or a Matching Users row PDF finds a picture that cannot be loaded, Campium 5.0 opens **Some pictures will not print**. Body: **This picture cannot be loaded, so its place prints blank:** (or **These pictures… their places print blank:**) with the picture list, then **Check the address, or add the picture to the letter again.** Batch confirms with **Make letters anyway** or **Fix the letter**. A single-person PDF uses **Make letter anyway** or **Fix the letter**. Classic row PDF can name the pictures that will not load; classic batch Generate PDF does not show this confirm first.
+
+### Merge fields Campium does not know (Campium 5.0)
+
+Unknown merge tokens get a similar confirm titled **Some merge fields will not be filled in**, with **Make letters anyway** or **Fix the letter**. Check spelling against the Merge Fields list, or continue and accept blank or typed-as-written tokens.
 
 <Callout kind="alert" collapsed="false">
   Do not assume the Matching Users table is correct without reviewing it. A broad filter can generate letters for more people than you intended.
