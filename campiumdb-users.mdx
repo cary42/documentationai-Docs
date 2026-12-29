@@ -51,6 +51,10 @@ The main table lists staff members who already have a role. Each row shows what 
 | **Access** | A button for managing access to other organization accounts. This appears only if your organization has more than one account. |
 | **Payment Digest Email** | A per-user subscribe toggle (**Subscribed** / **Unsubscribed**) that controls whether this person receives the payment digest. The column info tip explains: a daily email of families with payment problems (charges 5 or 10 days out that may fail, ACH returns, a balance with no payment method on file, and cards missing or expiring). Administrators and financial roles get it unless you turn it off; anyone else gets it once you turn it on. This column appears only when the payment digest is available for your account. If the digest is off for your camp, a note says nobody gets it even when they are subscribed here. |
 
+### Limited to certain families (Campium 5.0)
+
+On Campium 5.0, when a staff member is limited to certain families (picked under **Staff** on a session or option, or through a My Groups answer), a **Limited to certain families** badge appears under their name. Open it to see how many families they can open (counting their own), **Picked under Staff on** (sessions, with season when relevant), and **Groups that add families**. Footer: **To remove the limit, take them off Staff in every session above.** Administrators are never limited. Classic **CampiumDB Users** has no badge. See [Limit staff to campers in certain sessions](/roles-and-permissions#limit-staff-to-campers-in-certain-sessions).
+
 The top right of the page includes **Add New User With Role**.
 
 ## Add a new user with a role
@@ -105,6 +109,12 @@ A role controls what the person can do after they sign in.
 <Callout kind="info">
 
 Changing a user's role requires the **Modify User Role** permission. This is a separate permission from the **Create Role** permission that controls who can open the CampiumDB Users page, so being able to see this page does not by itself mean you can change roles. If the role links do not save, ask an admin to grant you the Modify User Role permission.
+
+</Callout>
+
+<Callout kind="alert">
+
+Only an **Administrator** can change another **Administrator**'s role or status. Non-administrators see **Only an administrator can change an administrator's role or status.** when they try.
 
 </Callout>
 
