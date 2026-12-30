@@ -36,6 +36,8 @@ Campium supports these sign-in options:
 
 If sign-in fails, the app shows an error message on screen so the user can correct the issue and try again. After too many failed attempts, the app shows **Too many sign-in attempts. Try again in an hour.**
 
+When the person's account is locked, the app can show **Your account is locked. Contact your camp.** When the camp's account is locked: **Your camp's account is locked. Contact them.** (Older builds may still say **Sign in again.**)
+
 <Callout kind="info" collapsed="false">
   Campium is available on iOS, Android, and web. Apple sign-in is available only on iPhone and iPad.
 </Callout>
@@ -276,7 +278,7 @@ Staff can expand each camper row and set one of these statuses:
 
 You can check a camper in and out more than once on the same day. After a **Check Out**, **Check In** is available again so a camper who left can return. The row can show every check-in and check-out time for that day. Those times use your camp **Time zone** from **Admin → Business Info & Logo → Time zone**. If the camper is marked **Absent**, **Check Out** is not available until Absent is cleared. A successful **Check In** clears Absent. The website Attendance roster follows the same rules.
 
-When checking a child out, the staff member selects the authorized pickup person from a pop-up list. The person must be on that camper's approved pickup list. If the pick is not approved: **That person is not on the approved pickup list. Choose who is picking up.** If nobody is approved: **No one is approved to pick up `{name}`. Call the office before releasing them.** Leaving pickup blank still checks the camper out. When **Pickup Signature** is not **Off** under **Admin → Site Settings → Modules**, and the installed app build shows a signature pad, the pickup person can sign on screen before check-out finishes. Required modes refuse check-out until someone signs: *Have the person picking up sign before you check out.* Older app builds that do not send a signature are not asked to sign. Group details also show the names of staff assigned to that group.
+When checking a child out, the staff member selects the authorized pickup person from a pop-up list. The person must be on that camper's approved pickup list. If the pick is not approved: **That person is not on the approved pickup list. Choose who is picking up.** If nobody is approved: **No one is approved to pick up `{name}`. Call the office before releasing them.** When the app asks who is picking up (**Pickup Popup** on) and the pickup person is left blank: **Choose who is picking up.** and check-out does not finish. Older app versions that do not send a pickup field can still check out blank. Blank is not logged as a refused check-out. When **Pickup Signature** is not **Off** under **Admin → Site Settings → Modules**, and the installed app build shows a signature pad, the pickup person can sign on screen before check-out finishes. Required modes refuse check-out until someone signs: *Have the person picking up sign before you check out.* Older app builds that do not send a signature are not asked to sign. Group details also show the names of staff assigned to that group.
 
 ## Camper profiles
 

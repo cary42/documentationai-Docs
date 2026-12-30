@@ -142,6 +142,10 @@ If a merge field does not render as expected, check that the field name matches 
 
 When **Generate PDF** or a Matching Users row PDF finds a picture that cannot be loaded, Campium 5.0 opens **Some pictures will not print**. Body: **This picture cannot be loaded, so its place prints blank:** (or **These pictures… their places print blank:**) with the picture list, then **Check the address, or add the picture to the letter again.** Batch confirms with **Make letters anyway** or **Fix the letter**. A single-person PDF uses **Make letter anyway** or **Fix the letter**. Classic row PDF can name the pictures that will not load; classic batch Generate PDF does not show this confirm first.
 
+One person's picture never stops the whole batch. That place prints blank and the rest of the letters finish. Classic and Campium 5.0 share the same background job.
+
+When the ready email (**Your letter PDF is ready**) finishes and any picture was left blank, the body adds **Pictures left blank**. One picture: **This picture could not be loaded, so its place is blank in the letters for the people named:** Several: **These pictures could not be loaded, so their places are blank in the letters for the people named:** Each item lists the picture label and the people (or **every letter**; up to 10 names, then **and N more**; up to 20 pictures, then **and N more pictures**). Close: **To print it, check the address or add the picture again, then generate the PDF again.** (plural **them** when needed).
+
 ### Merge fields Campium does not know (Campium 5.0)
 
 Unknown merge tokens get a similar confirm titled **Some merge fields will not be filled in**, with **Make letters anyway** or **Fix the letter**. Check spelling against the Merge Fields list, or continue and accept blank or typed-as-written tokens.

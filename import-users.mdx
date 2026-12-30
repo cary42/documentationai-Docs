@@ -170,6 +170,9 @@ The Import Users tool decides whether a row belongs to an **existing family** or
 - **Error handling**\
   When the import cannot process a row because a required field is missing or invalid, the tool may skip that row and show it as an error or warning in the results. Use these messages to clean up your source data and rerun only the problematic rows if needed.
 
+- **Administrators**\
+  If a row matches an **Administrator** and the person who started the import is not an Administrator, the row is skipped. Name, email, and status stay unchanged (Inactive Administrators too). Row message: **This person is an administrator. Only an administrator can change an administrator, so this row was not imported.** Skip summary: **An administrator: only an administrator can change an administrator**. The background job uses the starter's permission, not the worker session.
+
 <Callout kind="alert" collapsed="false">
   Because family matching starts with Guardian 1 Email before falling back to Person ID and parent name, never guess or reuse email values. Include a Person ID whenever you can so re-imports match cleanly, and validate the behavior using a small test file that includes at least one existing family.
 </Callout>
