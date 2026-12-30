@@ -161,6 +161,14 @@ Standard plans give you full control over each charge. After you save the plan, 
 
 Even Split plans do not use schedule lines. Campium calculates the charge amounts from the balance, the date range, and the cadence you choose.
 
+### Leave pending campers out of scheduled payments
+
+Under **Admin → Site Settings → Payment Info**, turn on **Leave pending campers out of scheduled payments** when you want **Even Split** schedules to cover only approved campers while a sibling is still pending. Off by default. When the pending camper is approved, their share is added to the payments that are left. Each family updates the next time their schedule rebuilds. Standard and Custom plans ignore this setting.
+
+When it applies, staff and families can see a note such as **`$X` for Leah is not scheduled yet. It is added to the remaining payments when Leah is approved.** (two names: **Leah and Sam** / **they are**). On Campium 5.0 it appears on the profile **Sales** tab next to the plan, on **Modify Payment Plan** / **Scheduled Charges**, and on the parent **Account** and **Account pay** screens. Checkout schedule helpers can say **If one of your campers is waiting to be approved, their share is added to your remaining payments once they are.** Classic Sales does not print that note.
+
+After you approve a pending camper, **Charge the held payment?** / **Charge the N held payments?** can appear with **Charge now**, **Remove it** / **Remove them**, and **Decide later**. Extra line when the amount still covers a pending sibling: **The amount includes a sibling who is still pending. Remove it to leave them out until they are approved.** Helper: **Remove keeps the amount owed and moves it to the remaining payments.** Needs **View the 'Sales' tab** and **Process Payments**. Campium 5.0 Sales can show **Held while someone in the family was pending** and **Includes a sibling who is still pending. Remove it to leave them out until they are approved.** See [Site Settings → Payment Info](/settings#scheduled-payment-behavior) and [Scheduled Payments](/system-report-scheduled-payments#held-by-pending-camper).
+
 #### Let families choose their charge day
 
 On a **Monthly** Even Split plan, you can check **Let families choose their charge day** below **Day of month**.

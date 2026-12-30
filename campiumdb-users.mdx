@@ -50,6 +50,7 @@ The main table lists staff members who already have a role. Each row shows what 
 | **Last Login** | The last time the person signed in. A blank value means they have never signed in. |
 | **Access** | A button for managing access to other organization accounts. This appears only if your organization has more than one account. |
 | **Payment Digest Email** | A per-user subscribe toggle (**Subscribed** / **Unsubscribed**) that controls whether this person receives the payment digest. The column info tip explains: a daily email of families with payment problems (charges 5 or 10 days out that may fail, ACH returns, a balance with no payment method on file, and cards missing or expiring). Administrators and financial roles get it unless you turn it off; anyone else gets it once you turn it on. This column appears only when the payment digest is available for your account. If the digest is off for your camp, a note says nobody gets it even when they are subscribed here. |
+| **Campium Newsletter** | Campium 5.0 only. Starts hidden; turn it on from **Columns**. Values: **Subscribed** / **Unsubscribed** (blank when status is not Active). Help: **Campium news and product updates. Active staff with a role get them until they unsubscribe. Each person changes this in Account Settings, under Campium product emails.** Read only. Same visibility as **Payment Digest Email**: Administrator at this camp. Each person uses **Email me Campium product updates** under your name → **Settings → Email Notifications**. Classic has no column. |
 
 ### Limited to certain families (Campium 5.0)
 
@@ -114,9 +115,13 @@ Changing a user's role requires the **Modify User Role** permission. This is a s
 
 <Callout kind="alert">
 
-Only an **Administrator** can change another **Administrator**'s role or status. Non-administrators see **Only an administrator can change an administrator's role or status.** when they try.
+Only an **Administrator** can change another **Administrator**'s role or status. On Campium 5.0, **Role** and **Status** for an Administrator show as plain text with a lock (tooltip and screen-reader text: **Only an administrator can change an administrator's role or status.**) before you click. Classic still refuses on save with the same message and has no lock UI. The profile header on Campium 5.0 locks status and role badges the same way.
 
 </Callout>
+
+## Unused staff become Inactive
+
+Campium runs a nightly check for Active people with a role who have not used Campium for 1 year (account created, role given, last sign-in, and last note, audit, app, or two-step activity all older than a year; never signed in counts). It removes their role, sets **Inactive**, and records **Removed: not used for 1 year**. There is no email. Super users are never changed. If every Administrator at an active camp looks stale, Campium keeps the most recently seen Administrator. The job stops if more than 5 people and more than 20% of role holders look stale. People whose only role is at a second camp are left alone.
 
 <Steps>
   <Step title="Open the role editor" icon="edit" title-type="p">

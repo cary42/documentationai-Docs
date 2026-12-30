@@ -8,17 +8,18 @@ description: >-
 
 ## Overview
 
-Use the **Pickup Report** to see who each family has authorized to pick up a camper, which guardians are blocked from pickup (with the staff-only reason), check-outs that were refused because of who tried to pick up, and which families still have no authorized pickup people listed. Needs Attendance report access. Reminder emails also need the **Pickup Module** on under **Admin → Site Settings → Modules**.
+Use the **Pickup Report** to see who each family has authorized to pick up a camper, which guardians are blocked from pickup (with the staff-only reason), check-outs that were refused because of who tried to pick up, people staff approved on the spot at check-out, and which families still have no authorized pickup people listed. Needs Attendance report access. Reminder emails also need the **Pickup Module** on under **Admin → Site Settings → Modules**.
 
 Open **Reports → System Reports**. Under **Attendance**, open **Pickup Report**.
 
-On Campium 5.0 the report has four views. Classic still has the first three only.
+On Campium 5.0 the report has five views. Classic still has the first three only (**Authorized pickups**, **Blocked guardians**, **No pickups listed**).
 
 | View | What it shows |
 | --- | --- |
 | **Authorized pickups** | People families listed as allowed to pick up each camper |
 | **Blocked guardians** | Guardians marked **Not allowed** for pickup, with staff reason and history |
 | **Refused check-outs** | Each refused check-out when the person was blocked or not on the approved list (Campium 5.0) |
+| **Approved at check-out** | People staff approved from the check-out window, with the staff-only reason (Campium 5.0) |
 | **No pickups listed** | Families with a registered camper who has no authorized pickup person besides parents and guardians |
 
 Use the season and session filters at the top for any view. On **Refused check-outs**, the session filter follows the refusal's own session.
@@ -70,11 +71,26 @@ Click **Refused check-outs** for every time someone tried to check out a camper 
 | **Who tried to pick up** | The person named at check-out (**Unknown person** when the name is missing) |
 | **Result** | Badge **Refused** |
 | **Reason** | **Blocked from pickup** or **Not on the approved pickup list** |
-| **Session** | Session on the refusal |
+| **Session** | Session on the refusal. When blank: muted **No session recorded** |
 | **Staff member** | Who was signed in (**Unknown** when missing) |
 | **Where** | **Website**, **Mobile app**, or **Kiosk** |
 
 Empty: **No check-outs have been refused.** / **When a check-out is refused because of who is picking up, it appears here with the time, the person and the reason.** Leaving pickup blank (**Choose who is picking up.**) is not logged.
+
+## Approved at check-out (Campium 5.0)
+
+Click **Approved at check-out** for people staff approved from the check-out window in the last 12 months, for each camper in the season and sessions above. Helper: **People staff approved from the check-out window in the last 12 months, for each `{camper}` in the season and sessions above. The reason is for staff only. Open a `{camper}`'s history to see every change.** Classic Pickup Report has no **Approved at check-out** view.
+
+| Column | What it shows |
+| --- | --- |
+| **When** | Date and time of the approval |
+| Camper | The camper |
+| **Person approved** | Who staff approved on the spot |
+| **Reason** | The staff-only reason from **Approve someone now** |
+| **Staff member** | Who approved them (**Unknown** when missing) |
+| **History** | **Pickup history** (opens the profile **Pickup changes** table) |
+
+Empty: **No one has been approved at check-out.** / **When staff approve someone from the check-out window, they appear here with the time, the reason and the staff member.**
 
 ## No pickups listed
 
