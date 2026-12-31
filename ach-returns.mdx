@@ -141,6 +141,22 @@ Sending the email does **not** remove or hide the row. The return stays visible 
   You can send again for follow-up. On Campium 5.0, Campium asks before a repeat send. Dismiss is a separate action so you keep a clear separation between communication attempts and final resolution.
 </Callout>
 
+### Email selected (Campium 5.0)
+
+On Campium 5.0 **Active**, you can email several returns in one send. Open **Financials → ACH Returns & Rejects** (Canadian camps: **Financials → PAD Returns & Rejects**). You need **Access To financial reports and financials in profiles** or **Process Payments**. Classic still emails one return at a time with the row **Send Email** control.
+
+- The header checkbox is **Select every return in the list**. Tick a row to select that return.
+- When at least one return is ticked, **Email selected (N)** appears, with N the number of ticked returns.
+- **Dismissed** has no tick boxes. A row with no email address on file also has no tick box, so it cannot be included.
+
+Click **Email selected (N)**. The dialog title is **Email about N ACH returns** (Canadian camps: **Email about N PAD returns**). Description: **Send Payment Notification**. The list is **Returns to email**. Each line shows the account holder, the amount, and the return date. **Preview** shows that return's email.
+
+When a ticked return was already emailed, the dialog shows a line such as **1 was already emailed about this return.** (or **N were already emailed about these returns.**), and that return's line can repeat the mailed note such as **Emailed Dec 18 by Pat Lee**.
+
+Confirm with **Send the return email for N ACH returns?** (Canadian camps: **Send the return email for N PAD returns?**). When some were already emailed, the confirm adds that they will be emailed again. The confirm also says **Each return is its own email to the account holder.** Confirm with **Send email** when one return is left, or **Send N emails** when more than one is left. Success: **The return email was sent for N ACH returns.** (Canadian camps: **The return email was sent for N PAD returns.**).
+
+Each return is its own email to the account holder. Two returns for the same family are two emails, because each one's wording names its own amount, date, and reason.
+
 ### Dismiss
 
 Use **Dismiss** when you have resolved a return that is not already clearing itself (for example you wrote it off, or you collected a replacement outside the cover rules). Confirm with **Dismiss this ACH return for** the person's name **?** (Canadian camps: **Dismiss this PAD return for** …). Toast examples: **The ACH return was dismissed.** / **The PAD return was dismissed.**

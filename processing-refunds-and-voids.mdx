@@ -53,6 +53,7 @@ When your camp uses **Finix**, refunds from a profile **Sales** payment (card an
 - Mid-send: **This refund is being sent right now. Try again in a few minutes.**
 - Not queued: a partial refund of a card charge that has not settled (goes at once); a full refund of an unsettled card still goes as a void; canteen and tip refunds go at once.
 - If the original payment is returned while the refund waits, the refund is not sent.
+- On Campium 5.0, the refund confirm dialog appends the queued note. Before today's send that note is **This refund goes to Finix today at 7 PM Eastern. Until then, Void cancels it and no money moves.** Success can read **Refund queued.** plus that queued title.
 
 Campium can turn this queue off for a camp; when it is off, Finix refunds go out at once again. Needs **Process Payments**.
 
@@ -67,6 +68,8 @@ When your camp uses **Payabli**, refunds (card and bank) do not go to Payabli at
 - If Payabli declines or does not confirm the refund at that send, the staff member who issued it gets an email (**A refund you issued was declined** or **A refund you issued is not confirmed**) with **Open the Sales tab**, and Campium leaves a note on the family's profile. A declined refund puts the money back on the balance so you can refund again another way. An unconfirmed refund stays off the balance until you check Payabli, then choose **Confirm** or **Clear** on the refund in the Sales tab.
 
 The queued refund counts against the family's balance right away (the original charge shows as refunded). After the evening send, the row behaves like a normal Payabli refund. Campium can turn this queue off for a camp; when it is off, Payabli refunds go out at once again.
+
+On Campium 5.0, the refund confirm dialog appends the queued note. Before today's send that note is **This refund goes to Payabli today at 4:30 PM Eastern. Until then, Void cancels it and no money moves.** Success can read **Refund queued.** plus that queued title.
 
 Before settlement, the payment is pending. On card payments, and on ACH while **void** is still offered, the row shows **void**. Voiding cancels the payment before it completes. A card payment can show **void** and **refund** side by side while it is still voidable. A full refund of a still-voidable card is submitted as a void.
 

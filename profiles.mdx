@@ -151,6 +151,8 @@ When Campium CRM is on, you have the **Leads** permission, and someone in this f
 
 On Campium 5.0, the profile header can show an **urgent family note** (or **urgent note** when it is not family-wide). Empty state: **No urgent family note.** with **Add note**. Hover help: **For something your staff should see right away, like who may not pick up. It shows at the top of every profile in this family. Only staff see it, never parents. It saves as you type. To remove it, clear the text.** After a save, a line can show **Updated by** the staff first name and the date (or **Updated** the date when the author is unknown), the same pattern as the billing **Family Note**. That line also appears in the hint under **Shows on every profile in this family.** Clearing a saved note asks **Remove the urgent note?** with **Remove note** / **Keep note**. Classic still uses the red urgent note box at the top of the profile and does not show who changed it.
 
+When Campium has kept earlier wording, a **History** link appears with the note (including after you clear it, and on the empty **Add note** state). The dialog title is **Urgent family note history** (or **Urgent note history** when the note is not family-wide). Description: **The last 10 versions, newest first. To bring back old wording, copy it into the note.** Empty: **No changes kept yet.** A cleared version shows **Note removed**. Classic has no **History** dialog.
+
 On Campium 5.0, when you are not an Administrator, another Administrator's status and role badges in the header show with a lock. Tooltip: **Only an administrator can change an administrator's role or status.** Classic still refuses on save without that lock UI. See [CampiumDB Users](/campiumdb-users#change-someones-role).
 
 ### Family Note
@@ -164,6 +166,16 @@ When you can see financials on profiles and the camp is not on a free plan, the 
 - **Payment Methods on File**: Shows the family's primary payment method (or the first method if none is marked primary). When more methods exist, use **Show N more** / **Show less** to expand or collapse the rest. While the list is collapsed, **Change primary** opens **Other methods on file** so you can **Set Primary**, open **Payment method settings**, or **Remove** a non-primary method without expanding the list. The visible primary row also has remove (title **Remove this payment method**). Confirm: **Remove [method] from this family? This can not be undone.** Success starts with **Payment method removed.** If another method stays on file, Campium keeps or promotes a primary and moves pending scheduled payments to it (for example, **The card ending #### is now the primary payment method, and N scheduled payments will use it.**). If nothing remains, the message explains that scheduled payments will not charge until you add a method and set it as primary. Empty state: **No payment methods on file.**
 
   Open **Payment method settings** (gear) on a method to set **This card is a debit card** and, when the processor allows it, edit **Billing address** (**Street address**, optional **Apt, suite**, **City**, region and postal fields, **Country**). Helper: **Use the address the card statement goes to. It is checked when this card is charged.** On **Finix**, saving verifies the address with the issuer without charging. Success: **Payment method updated.** or **Debit flag updated.** On **Paysafe**, address edits are blocked with **This address is shared. Update it under Billing Address on File.** Bank accounts cannot change address here. See [Payment Methods](/payment-methods#saved-methods-on-the-parent-portal).
+
+### Alumni (Campium 5.0)
+
+When Alumni is on for your camp and your role has **Create New User**, a Campium 5.0 profile can show alumni controls. Classic profiles have none.
+
+When the person is already on your alumni list, the header shows an **Alumni:** line (camper or staff wording, years, **Back at camp** when they are signed up again, and what they do now and city when those are set), with **Edit** and **Remove**.
+
+When they are not on the list and are not known to be under 18, **Actions → Add to alumni** opens **Add [name] to alumni**. Dialog: **For someone 18 or older. Their profile stays as it is.**
+
+See [Alumni](/alumni) for the list, suggestions, and alumni email.
 
 When you change fields in the header or on many tabs, Campium often saves as you go. If a save is needed, you may see a button or message next to the field or section.
 
@@ -618,6 +630,8 @@ Each tab focuses on a different part of the person’s record. Use these section
     </Callout>
 
     Pick a season button at the top of the tab to see that season's sessions, payments, and balance.
+
+    On Campium 5.0, **Payments** has **Applied** and **All activity**. Hover **Applied**: **What each payment comes to after refunds. Voided payments are hidden**. Hover **All activity**: **Every payment in this season, with each refund and void on its own row**.
 
     When a payment plan is set but the family has no primary card or bank account, a red card can read **Next charge will fail: no primary account on file** (with the next payment date and amount) or **No primary account on file**. On Campium 5.0 the detail line can name the season: the season name **has a payment plan. Next payment** the date **:** the amount. If you are looking at a different season, **Go to** that season name switches to that season's Sales view. A muted line under the card shows when they were last contacted about it: **Emailed** or **Texted** plus the date and who sent it (or **automatically**), **Not contacted yet**, or **Emailed just now by you** / **Texted just now by you** right after you send. That line uses the same contact history as [Payment Follow-up](/payment-issues#next-charge-and-last-contact), so **Send Email** / **Send Text** from this card, and texts from the profile, count on both screens. Use **Message** for **Email** and, when a cell number is on file, **Text**. The **Text** preset includes your camp's short link to the parent payment method page (for example **Add one:** plus the link) so a parent on a phone can open it in one tap.
 
