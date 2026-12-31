@@ -502,6 +502,11 @@
                 "icon": "search"
               },
               {
+                "title": "Alumni",
+                "path": "alumni",
+                "icon": "users"
+              },
+              {
                 "title": "Sex Offender Registry Check",
                 "path": "sex-offender-registry-check"
               },
