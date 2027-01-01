@@ -23,8 +23,9 @@ Use the **Show** pills:
 | **Suggested** | Former campers and staff who have been away long enough to suggest |
 | **Age unknown** | Former campers with no birth date on file |
 | **Removed** | Only when Campium has turned this on for your camp (camps that mark leavers as Removed) |
+| **Dismissed** | People you dismissed from suggestions or removed from the list, so you can put them back |
 
-Toolbar buttons include **Settings** and **Add alum**. On the **Alumni** view, **Email alumni** appears when your role also has **Manage Email**.
+Toolbar buttons include **Settings** and **Add alum**. On the **Alumni** view, **Email alumni** appears when your role also has **Manage Email**. With people ticked, that button becomes **Email selected (N)** for the ticked people who have an emailable address of their own. Tick boxes also unlock **Remove N** on **Alumni**, **Add N to alumni** / **Dismiss** on **Suggested**, and **Put back N** on **Dismissed**.
 
 House list tools (**Search**, **Columns**, **Export**) work like other Campium 5.0 tables. On a phone, each cell stays on one line and the table scrolls sideways.
 
@@ -35,7 +36,7 @@ House list tools (**Search**, **Columns**, **Export**) work like other Campium 5
 1. Open **Suggested**.
 2. Tick the people you want (or use select all).
 3. Click **Add N to alumni**.
-4. Or **Dismiss** to stop suggesting them. Confirm: **Stop suggesting N people? You can still add them by name with Add alum.** with **Yes, dismiss them**.
+4. Or **Dismiss** to stop suggesting them. Confirm title **Dismiss suggestions**, body **Stop suggesting N people? You can put them back from Dismissed.**, with **Yes, dismiss them**. After dismiss, a toast such as **N people dismissed.** offers **Undo** for about 10 seconds.
 
 Columns include **Name**, **At camp as**, **Seasons at camp**, **Last season**, and **Email**.
 
@@ -59,7 +60,7 @@ Under-18 profiles are refused: **Alumni must be 18 or older. The birth date on t
 
 ## Your alumni list
 
-Empty: **No alumni yet. Open Suggested to add former campers and staff.** or **No alumni yet. Use Add alum to add someone by name.**
+Empty: **No alumni yet. Open Suggested to add former campers and staff.** or **No alumni yet. Use Add alum to add someone by name.** When filters leave no rows: **No alumni match these filters.**
 
 | Column | What it shows |
 | --- | --- |
@@ -72,19 +73,45 @@ Empty: **No alumni yet. Open Suggested to add former campers and staff.** or **N
 
 A **Back at camp** badge appears when they are signed up again. Row menu: **Edit**, **Remove from alumni**.
 
+### Filter the list
+
+On the **Alumni** view only:
+
+1. Use **At camp as** to keep **Camper**, **Staff**, or both (empty label **Camper or staff**).
+2. Under **Years at camp**, use **At camp** from / **to** (each blank option is **Any**).
+3. The year range keeps anyone whose years overlap that span. People with no years on file are left out of a year filter.
+4. Search, export, and email follow the filtered rows still on screen. Tick boxes only cover those rows.
+
 ### Edit and remove
 
 **Edit** opens **Edit** plus the name, with **First year**, **Last year**, **What they do now**, and **City**. Hint: **Leave a year blank to use their seasons in Campium.** Save with **Save**.
 
-**Remove from alumni** asks **Remove [name] from your alumni list? Their profile stays as it is, and they will not be suggested again.** Confirm with **Yes, remove them**.
+**Remove from alumni** asks **Remove [name] from your alumni list? Their profile stays as it is, and they will not be suggested again. You can put them back from Dismissed on the Alumni page.** Confirm with **Yes, remove them**.
+
+With several people ticked, use **Remove N**. Confirm **Remove N people from your alumni list? Their profiles stay as they are, and they will not be suggested again. You can put them back from Dismissed.** with **Yes, remove them**.
 
 ### Years
 
 Years come from the season name when it includes a year (for example **Summer 2026** stays **2026** even if sign-up opened the fall before). When the name has no year, Campium uses the start date's year, then the stored season year.
 
+## Dismissed
+
+**Dismissed** lists people you dismissed from **Suggested** or removed from **Alumni**. Description: **People you dismissed or removed from alumni. Put back returns a dismissed person to your suggestions and a removed person to your alumni list.** Empty: **No one has been dismissed or removed from alumni.**
+
+| Column | What it shows |
+| --- | --- |
+| **Name** | The person |
+| **What happened** | **Suggestion dismissed** or **Removed from alumni** |
+| **By** | Who did it |
+| **Date** | When |
+
+1. Open **Dismissed**.
+2. Tick the people you want (or use select all).
+3. Click **Put back N**. There is no confirm. Toast: **1 person put back** or **N people put back**.
+
 ## Email alumni
 
-On the **Alumni** view, click **Email alumni**. You need **Manage Email**. The button stays unavailable when nobody on screen can be emailed.
+On the **Alumni** view, click **Email alumni**, or tick people and use **Email selected (N)**. You need **Manage Email**. The button stays unavailable when nobody on screen can be emailed. Ticks and filters limit who is emailed to the rows still shown.
 
 Campium opens the same group email window as other lists:
 
@@ -96,7 +123,9 @@ Campium opens the same group email window as other lists:
 - **Show names** / **Hide names**
 - **Subject**, **Message**, **Preview**, **Send email**, **Send me a sample**, **Open in full editor**, then **Yes, send it**
 
-There is no **Text**, and you cannot add this list to a sequence. Search on the Alumni view limits who is emailed to the rows still shown.
+Under **Insert merge field**, alumni years include **First year at camp**, **Last year at camp**, **Number of years at camp**, and **Years since their last year at camp** (`[alumni_first_year]`, `[alumni_last_year]`, `[alumni_years_at_camp]`, `[alumni_years_since]`). Hint: those tokens **fill in for each person when it sends.** Plus: **A field is left blank for anyone whose years are not on file, so check the Alumni list first.** Years you typed under **Edit** win over seasons when they are set.
+
+There is no **Text**, and you cannot add this list to a sequence.
 
 ## Settings
 
