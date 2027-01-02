@@ -1,11 +1,12 @@
 ---
 title: Alumni
 description: >-
-  Keep a list of former campers and staff 18 and older, review suggestions, add
-  people by name, and email alumni at their own addresses.
+  Keep a list of former campers and staff 18 and older, import a spreadsheet,
+  edit people in bulk, filter by email or years, and email alumni a link to
+  update their own details.
 ---
 
-Alumni is a Campium 5.0 list of former campers and staff who are 18 or older. Being on the list does not change anyone's profile, type, or status.
+Alumni is a Campium 5.0 list of former campers and staff who are 18 or older. Being on the list does not change anyone's status. **Add alum** for someone who already has a profile leaves that profile as it is. **Someone new** and **Import** create a profile so you can keep their email, city, and what they do now.
 
 Open **People → Alumni**. You need **Create New User** (the same permission as the rest of the **People** menu). Alumni is on for every camp. It is not a switch under **Admin → Site Settings → Modules**. If you do not see **Alumni**, ask an administrator to update your role, or ask Campium if your camp has it turned off.
 
@@ -25,7 +26,7 @@ Use the **Show** pills:
 | **Removed** | Only when Campium has turned this on for your camp (camps that mark leavers as Removed) |
 | **Dismissed** | People you dismissed from suggestions or removed from the list, so you can put them back |
 
-Toolbar buttons include **Settings** and **Add alum**. On the **Alumni** view, **Email alumni** appears when your role also has **Manage Email**. With people ticked, that button becomes **Email selected (N)** for the ticked people who have an emailable address of their own. Tick boxes also unlock **Remove N** on **Alumni**, **Add N to alumni** / **Dismiss** on **Suggested**, and **Put back N** on **Dismissed**.
+Toolbar buttons include **Settings**, **Import**, and **Add alum**. On the **Alumni** view, **Email alumni** appears when your role also has **Manage Email**. With people ticked, that button becomes **Email selected (N)** for the ticked people who have an emailable address of their own. Tick boxes also unlock **Edit selected (N)** and **Remove N** on **Alumni**, **Add N to alumni** / **Dismiss** on **Suggested**, and **Put back N** on **Dismissed**.
 
 House list tools (**Search**, **Columns**, **Export**) work like other Campium 5.0 tables. On a phone, each cell stays on one line and the table scrolls sideways.
 
@@ -40,27 +41,64 @@ House list tools (**Search**, **Columns**, **Export**) work like other Campium 5
 
 Columns include **Name**, **At camp as**, **Seasons at camp**, **Last season**, and **Email**.
 
+**Suggested**, **Age unknown**, and **Removed** can filter by **At camp as** (**Camper**, **Staff**, or empty **Camper or staff**) and by **Last season** from / **to** (each blank option is **Any**). Those views do not offer **Years not on file** or **No email**. Empty after filters: **No one matches these filters.**
+
 ## Age unknown
 
 **Age unknown** is for former campers with no birth date on file. Why line: **Former campers with no birth date on file. Add only the ones you know are 18 or older.** Empty: **Everyone we would suggest has a birth date on file.**
 
 When you add someone with no birth date, Campium asks **There is no birth date on file for N person/people. Add them only if you know they are 18 or older.** Confirm with **Yes, they are 18 or older**.
 
-## Add alum by name
+## Add alum
 
-Use **Add alum** for someone 18 or older who already has a profile.
+Use **Add alum** for someone 18 or older.
 
 1. Click **Add alum**.
-2. Dialog: **For someone 18 or older who already has a profile.**
-3. Search under **Person** (**Search by name**). Results can show type, birth date, and age (never the account number). Empty: **No one matches that name, or they are already on your list.**
-4. Under **At camp as**, choose **Former camper**, **Former staff**, or both.
-5. Save. Errors: **Choose a person.** / **Choose former camper, former staff, or both.**
+2. Dialog title **Add alum**. Description: **For someone 18 or older.**
+3. Under **Who to add**, choose **Has a profile** or **Someone new**.
+
+**Has a profile**
+
+1. Search under **Person** (**Search by name**). Results can show type, birth date, and age (never the account number). Empty: **No one matches that name, or they are already on your list.**
+2. Under **At camp as**, choose **Former camper**, **Former staff**, or both.
+3. Under **Optional**, you can set **First year**, **Last year**, **What they do now**, and **City**. Hint: **Leave a year blank to use their seasons in Campium.**
+4. Save with **Add alum** (busy **Adding...**). Toast: **Alum added**.
 
 Under-18 profiles are refused: **Alumni must be 18 or older. The birth date on this profile says they are younger.**
 
+**Someone new**
+
+1. Enter **First name** and **Last name**.
+2. Optionally enter **Email** (hint: **Their own address, not a parent's. Leave it blank if you do not have one.**). An invalid address shows **Enter an email address like name@example.com, or leave it blank.** under the field.
+3. If that email already belongs to someone, choose **Same person: add that profile to alumni** or **Someone else: make a new profile** (with **See their profile** when offered).
+4. Under **At camp as**, choose **Former camper**, **Former staff**, or both.
+5. Check **They are 18 or older**.
+6. Under **Optional**, you can set **First year**, **Last year**, **What they do now**, and **City**.
+7. Save with **Add alum**.
+
+Errors include **Choose a person.** / **Choose former camper, former staff, or both.** / **Confirm that they are 18 or older.** / **Enter a four-digit year, or leave it blank.** / **The first year must be before the last year.**
+
+## Import alumni
+
+Use **Import** to add many people from a spreadsheet.
+
+1. Click **Import**.
+2. Dialog title **Import alumni**. Description: **From a spreadsheet saved as a CSV file. You check every row before anyone is added.**
+3. Choose **Your file**. Hint: **Only a name is needed. We also read email, first and last year, camper or staff, city, what they do now and birth date.**
+4. Optionally **Download a template** (CSV headings **First name**, **Last name**, **Email**, **First year**, **Last year**, **Camper or staff**, **City**, **Now**, **Birth date**).
+5. Click **Check the file** (busy **Checking...**).
+6. Review the preview table (**Add**, **Name**, **Email**, **Years**, **What we found**). Badges can include **New profile**, **Has a profile**, **Check**, **On your list**, **Repeated**, **Under 18**, **Email in use**, **Left out**, and **Fix**. For a **Check** row, choose **Skip**, **Same person** / **Add them back**, or **Make a new profile**.
+7. If the file has no camper or staff column, choose **When the file does not say, they were**: **Former camper** or **Former staff**.
+8. Check **Everyone I am adding is 18 or older**.
+9. Click **Add N people**. Progress shows **N of M done.** with **Keep this page open until it finishes.**
+
+Done: **N people added to alumni.** plus any not added, then **Close**. If the run stops partway: **The import stopped. Choose Try again to add the rest.** with **Try again**.
+
+Common refusals: **Save the spreadsheet as a CSV file first…** / **This file has N people. Import 2,000 or fewer at a time.** / **We could not find the names. The first row needs the headings First name and Last name, or Name.** / **There are no people in this file.** / **Choose a CSV file.** / **Say whether they were campers, staff, or both.** / **Confirm that everyone you add is 18 or older.** / **The first year must be before the last year.**
+
 ## Your alumni list
 
-Empty: **No alumni yet. Open Suggested to add former campers and staff.** or **No alumni yet. Use Add alum to add someone by name.** When filters leave no rows: **No alumni match these filters.**
+Empty: **No alumni yet. Open Suggested to add former campers and staff.** or **No alumni yet. Use Add alum to add one person, or Import to add a spreadsheet.** When filters leave no rows: **No alumni match these filters.**
 
 | Column | What it shows |
 | --- | --- |
@@ -68,27 +106,30 @@ Empty: **No alumni yet. Open Suggested to add former campers and staff.** or **N
 | **At camp as** | Former camper, former staff, or both |
 | **Years** | First and last year on the list |
 | **Email** | Their own address only (a shared parent address stays blank) |
+| **Phone** | Their own cell only (a shared parent number stays blank). Hidden on a phone-sized screen. Empty when your role cannot see Cell Phone |
 | **Now** | What they do now |
 | **City** | City |
 
-A **Back at camp** badge appears when they are signed up again. Row menu: **Edit**, **Remove from alumni**.
+A **Back at camp** badge appears when they are signed up again. A **No alumni emails** badge appears when they turned alumni emails off from their update link. Row menu: **Edit**, **Remove from alumni**.
 
 ### Filter the list
 
-On the **Alumni** view only:
+On the **Alumni** view:
 
 1. Use **At camp as** to keep **Camper**, **Staff**, or both (empty label **Camper or staff**).
-2. Under **Years at camp**, use **At camp** from / **to** (each blank option is **Any**).
-3. The year range keeps anyone whose years overlap that span. People with no years on file are left out of a year filter.
-4. Search, export, and email follow the filtered rows still on screen. Tick boxes only cover those rows.
+2. Under **Years at camp**, use **At camp** from / **to** (each blank option is **Any**). Choose **Years not on file** under from when you want people with no years set (the to control is then unused).
+3. Click **No email** (with a count) to keep only people with no email of their own. Title when pressed: **Alumni with no email of their own. They are left out of alumni emails.** Click again to clear it.
+4. The year range keeps anyone whose years overlap that span. **Years not on file** keeps only people with no years. Search, export, and email follow the filtered rows still on screen. Tick boxes only cover those rows.
 
 ### Edit and remove
 
-**Edit** opens **Edit** plus the name, with **First year**, **Last year**, **What they do now**, and **City**. Hint: **Leave a year blank to use their seasons in Campium.** Save with **Save**.
+**Edit** opens **Edit** plus the name. Fields: **Email** when your role has **Edit User Data** (hint: **Their own address, not a parent's. Leave it blank if you do not have one.**), plus **First year**, **Last year**, **What they do now**, and **City**. Hint on years: **Leave a year blank to use their seasons in Campium.** A parent's address is refused: **This is a parent's email address. Enter their own address, or leave it blank.** Save with **Save**. Toast: **Alum updated**.
 
-**Remove from alumni** asks **Remove [name] from your alumni list? Their profile stays as it is, and they will not be suggested again. You can put them back from Dismissed on the Alumni page.** Confirm with **Yes, remove them**.
+With several people ticked on **Alumni**, use **Edit selected (N)**. Dialog title **Edit N people**. Description: **Sets the same details for everyone you ticked. Anything you leave alone stays as it is.** Fields: **At camp as** (placeholder **Leave as is**, options **Former camper**, **Former staff**, **Former camper and staff**), **First year**, **Last year**, and **City** (placeholder **Leave as is**). It does not set email or what they do now. After **Save**, confirm **Change N people?** with the details you chose and **This replaces what is on file for each of them.** Confirm with **Yes, change N people**. Empty choice: **Choose at least one detail to change.** Toast: **N people updated**.
 
-With several people ticked, use **Remove N**. Confirm **Remove N people from your alumni list? Their profiles stay as they are, and they will not be suggested again. You can put them back from Dismissed.** with **Yes, remove them**.
+**Remove from alumni** asks **Remove [name] from your alumni list? Their profile stays as it is, and they will not be suggested again. You can put them back from Dismissed on the Alumni page.** Confirm with **Yes, remove them**. Toast: **Removed from alumni.** with **Undo** for about 10 seconds (same as dismiss).
+
+With several people ticked, use **Remove N**. Confirm **Remove N people from your alumni list? Their profiles stay as they are, and they will not be suggested again. You can put them back from Dismissed.** with **Yes, remove them**. Toast: **N people removed from alumni.** with **Undo**. **Undo** puts them back on the list. After the toast ends, **Dismissed → Put back N** still works.
 
 ### Years
 
@@ -119,11 +160,14 @@ Campium opens the same group email window as other lists:
 - **Write the message once. Each person's details fill in when it sends.**
 - Count such as **2 alumni · 2 addresses** **on your alumni list**
 - **Each person gets it at their own address, never a parent's.**
-- Left-out line when needed (no valid email of their own, or **Back at camp**)
+- Left-out line when needed (no valid email of their own, **Back at camp**, or people who turned alumni emails off)
+- When some recipients have no years: **N of M have no years on file, so the years fields will be blank for them. To find them, choose Years not on file under At camp on the Alumni list.**
 - **Show names** / **Hide names**
 - **Subject**, **Message**, **Preview**, **Send email**, **Send me a sample**, **Open in full editor**, then **Yes, send it**
 
-Under **Insert merge field**, alumni years include **First year at camp**, **Last year at camp**, **Number of years at camp**, and **Years since their last year at camp** (`[alumni_first_year]`, `[alumni_last_year]`, `[alumni_years_at_camp]`, `[alumni_years_since]`). Hint: those tokens **fill in for each person when it sends.** Plus: **A field is left blank for anyone whose years are not on file, so check the Alumni list first.** Years you typed under **Edit** win over seasons when they are set.
+Under **Insert merge field**, alumni fields include **First year at camp**, **Last year at camp**, **Number of years at camp**, **Years since their last year at camp**, and **Link to update their own details** (`[alumni_first_year]`, `[alumni_last_year]`, `[alumni_years_at_camp]`, `[alumni_years_since]`, `[alumni_update_link]`). Hint: those tokens **fill in for each person when it sends.** Years you typed under **Edit** win over seasons when they are set.
+
+**Link to update their own details** becomes a link labeled **Update your details** in the email. That page needs no sign-in. The person can change **Email**, **City**, and **What you do now**, and can check **I no longer want alumni emails**. Saving shows **Your details are saved** / **Thank you. We saved your details.** Opting out also says **You will not get any more alumni emails from us.** Changing email first sends **Confirm your new email** with **Review the change**, then **Change your email?** / **Change my email**. A dead link shows **This link no longer works**. Preview of that merge field in the composer shows **This is a preview** and explains that each person gets their own link.
 
 There is no **Text**, and you cannot add this list to a sequence.
 
@@ -143,7 +187,7 @@ Without that view, Removed people are not suggested and cannot be added.
 
 ## On a profile (Campium 5.0)
 
-When someone is on your alumni list, the Campium 5.0 profile shows an **Alumni:** line (camper/staff wording, years, **Back at camp**, now, and city when set), with **Edit** and **Remove**.
+When someone is on your alumni list, the Campium 5.0 profile shows an **Alumni:** line (camper/staff wording, years, **Back at camp**, **No alumni emails** when they opted out, now, and city when set), with **Edit** and **Remove**. **Remove** uses the same toast and **Undo** as the list.
 
 When they are not on the list and are not known to be under 18, **Actions → Add to alumni** opens **Add [name] to alumni**. Dialog: **For someone 18 or older. Their profile stays as it is.**
 
