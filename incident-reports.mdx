@@ -21,7 +21,7 @@ Incident Reports gives your staff one place to write up injuries, illnesses, and
 The two permissions are separate on purpose, because filing a report should not let someone read every report about every camper:
 
 <ParamField body="File an incident report and edit your own drafts" param-type="permission" required="false" deprecated="false">
-  Lets a staff member write and file reports. They see only the reports they filed themselves, in the list, in printed lists, and in PDFs. They can add follow ups to their own reports but cannot change a report's status, see **Trends**, or open **Settings**.
+  Lets a staff member write and file reports. They see only the reports they filed themselves and the drafts they started, in the list, in printed lists, and in PDFs. They can add follow ups to their own reports but cannot change a report's status, see **Trends**, or open **Settings**.
 </ParamField>
 
 <ParamField body="Read all incident reports, close them, and change settings" param-type="permission" required="false" deprecated="false">
@@ -38,7 +38,7 @@ The list shows the reports you can see, newest incident first.
 
 - **Status buttons** across the top: **All**, **Drafts**, **Open**, **Under review**, and **Closed**, each with a count.
 - **Filters** in the page header: a type filter (**All types**, **Injury or accident**, **Illness**, **Behavioral**, **Other**), a severity filter (**Any severity**, **Minor**, **Moderate**, **Serious**, **Critical**), a from date and a to date. Select **Filter** to apply them.
-- **Columns**: the report number with a **Finish** button (drafts) or **View** button (filed reports), **Severity**, **Person** (linked to their profile when they were picked from your people), **What happened** (type, a short preview of the account, the place, and how many files are attached), **When**, and **Status**. A report with an open follow up shows its due date under the status.
+- **Columns**: the report number with a **Finish** button (drafts) or **View** button (filed reports), **Severity**, **Person** (linked to their profile when they were picked from your people), **What happened** (type, a short preview of the account, the place, and how many files are attached), **When**, and **Status**. A report with an open follow up shows its due date under the status. On Campium 5.0, the **Drafts** tab also shows **Started by** (empty: **Not known**) and **Last saved** (`today`, `yesterday`, or `N days ago`; hover for the full date and time). Classic keeps **Finish** / **View** only, without those draft columns.
 
 Buttons at the top of the page:
 
@@ -46,9 +46,9 @@ Buttons at the top of the page:
 - **Print** opens a PDF of the list as it is currently filtered.
 - **Trends** and **Settings** appear only for people who can read all reports.
 
-On Campium 5.0, a draft row menu includes **Delete draft**. Confirm **Delete this draft?** The body names the draft (for example **Draft IR-…**, and the person when the report is about someone) and says anything attached to it will be removed from your reports. Confirm with **Delete draft**. Success toast: **Draft deleted.** That toast offers **Undo** for about 10 seconds (**Draft restored.**). You can delete your own drafts. If you can manage all reports, you can delete any draft. Whoever deleted a draft (or a manager) can restore it with **Undo**. A filed report cannot be deleted; Campium answers **This report was already filed, so it cannot be deleted.**
+On Campium 5.0, a draft row menu includes **Delete draft**. Confirm **Delete this draft?** The body names the draft (for example **Draft IR-…**, and the person when the report is about someone) and says anything attached to it will be removed from your reports. When **Started by** is known, the confirm can add who started it and when. Confirm with **Delete draft**. Success toast: **Draft deleted.** That toast offers **Undo** for about 10 seconds (**Draft restored.**). From the list, **Undo** restores the draft and can offer **Open**. You can delete your own drafts. If you can manage all reports, you can delete any draft. Whoever deleted a draft (or a manager) can restore it with **Undo**. A filed report cannot be deleted; Campium answers **This report was already filed, so it cannot be deleted.**
 
-Inside an already-saved draft on Campium 5.0, the save bar also has **Delete draft** (beside **Leave for now** / **File this report**). Confirm **Delete this draft?** with body **This draft** (and **about** the person when set) **and anything attached to it will be removed from your reports.** Confirm with **Delete draft**. The same **Draft deleted.** toast with **Undo** appears. A brand-new draft that has never been saved has no **Delete draft** until the first save.
+Inside an already-saved draft on Campium 5.0, the save bar also has **Delete draft** (beside **Leave for now** / **File this report**). Confirm **Delete this draft?** with body **This draft** (and **about** the person when set) **and anything attached to it will be removed from your reports.** Confirm with **Delete draft**. The same **Draft deleted.** toast with **Undo** appears. **Undo** from inside a draft puts you back into that draft. A brand-new draft that has never been saved has no **Delete draft** until the first save.
 
 The classic list has **Finish** and **View** only, with no delete. If a health visit started the draft, that visit can start another report after you delete the draft. The Campium app follows the same rules when it offers delete or restore.
 

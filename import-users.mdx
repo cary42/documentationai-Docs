@@ -136,6 +136,8 @@ Follow these steps each time you use the Import Users tool. Adjust step names ac
 
     - Upload your full CSV file and apply the same mappings and options that worked during testing.
 
+    - On Campium 5.0 **Admin → Import & Export → Import → Users**, after **Map Fields**, click **Run Full Import**. Confirm **Run the full import?** with body **Import N rows from `{file}` into your camp?** When the file has preflight warnings (the same yellow banners as **Preview**, including **Check the import type:** when headers look like another roster), the confirm shows an **Import warnings** block so you can review them before you continue. Classic does not add that warnings block to the confirm.
+
     - Review any summary page carefully, including counts and behavior for existing users.
 
     - Confirm the import to start processing.
@@ -169,6 +171,9 @@ The Import Users tool decides whether a row belongs to an **existing family** or
 
 - **Error handling**\
   When the import cannot process a row because a required field is missing or invalid, the tool may skip that row and show it as an error or warning in the results. Use these messages to clean up your source data and rerun only the problematic rows if needed.
+
+- **Email with no name**\
+  Preview and **Run Full Import** can warn: **1 person has** / **N people have an email but no name in this file. Anyone not already in your camp will be added without a name, and lists will show their email instead.** (one count per email). On Campium 5.0 **People → All People** and **People → Search**, those profiles show the email as the name link (or **No name** when there is no email). A camper row never uses a guardian's email as the name.
 
 - **Administrators**\
   If a row matches an **Administrator** and the person who started the import is not an Administrator, the row is skipped. Name, email, and status stay unchanged (Inactive Administrators too). Row message: **This person is an administrator. Only an administrator can change an administrator, so this row was not imported.** Skip summary: **An administrator: only an administrator can change an administrator**. The background job uses the starter's permission, not the worker session.
